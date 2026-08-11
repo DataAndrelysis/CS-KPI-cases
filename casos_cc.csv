@@ -1,0 +1,1443 @@
+date,case#,type,contact reason,time,channel,cst mood,my mood,fault,transferred to L2,transferred to another team,found wiki,helpsies,helpful?,nationality,gender,age,location,EXTRA CARE,region
+2026-02-23,1,delay,transfer status,5.0,phones,worried,dismissive,no one,no,no,yes,no,kinda,british,M,,,,Western Europe
+2026-02-23,2,aml,deactivated,8.0,phones,worried,frustrated,cst,no,no,yes,no,no,romanian,M,,,,Eastern Europe
+2026-02-23,3,delay,fraud,12.0,phones,worried,guilt,company,yes,no,no,no,no,scottish,F,,,,Other / Unknown
+2026-02-23,4,tech issue,how to set up,7.0,phones,neutral,annoyed,company,no,no,no,no,no,indian,M,,,,South Asia
+2026-02-23,5,questions,how to set up,5.0,phones,annoyed,neutral,cst,no,no,yes,no,kinda,american,M,,,,North America
+2026-02-23,6,delay,top up status,5.0,phones,worried,neutral,no one,no,no,yes,no,yes,american,F,,,,North America
+2026-02-23,7,tech issue,duplicate acc,7.0,phones,worried,neutral,no one,no,no,yes,no,yes,spanish,F,,,,Southern Europe
+2026-02-23,8,questions,exceptions,4.0,phones,angry,neutral,cst,no,no,yes,no,yes,american,M,,,,North America
+2026-02-23,9,sanctions,cancel a transfer,4.0,phones,neutral,neutral,cst,no,no,yes,no,yes,irish,M,,,,Western Europe
+2026-02-23,10,delay,transfer status,3.0,phones,worried,neutral,company,no,no,yes,no,yes,mexican,M,,,,North America
+2026-02-23,11,refund,refund,14.0,phones,annoyed,annoyed,cst,yes,no,no,no,no,american,F,,,,North America
+2026-02-23,12,delay,transfer status,5.0,email,confused,neutral,company,no,no,yes,no,kinda,mexican,M,,,,North America
+2026-02-23,13,ccy specific,transfer status,30.0,email,angry,confused,company,no,yes,no,yes,no,bangladeshi,M,,,,South Asia
+2026-02-23,14,nta,transfer status,3.0,email,thankful,neutral,company,no,no,yes,no,kinda,mexican,M,,,,North America
+2026-02-23,15,sanctions,top up status,5.0,email,worried,neutral,cst,no,no,yes,no,yes,arab,M,,,,Middle East & North Africa
+2026-02-23,16,name mismatch,transfer status,5.0,email,annoyed,confused,company,yes,no,no,no,no,canadian,F,,,,North America
+2026-02-23,17,scam,fraud,6.0,email,worried,neutral,no one,no,no,yes,no,yes,french,M,,,,Western Europe
+2026-02-23,18,delay,transfer status,7.0,email,confused,annoyed,company,no,no,yes,no,no,pakistani,M,,,,South Asia
+2026-02-23,19,deactivation,refund,5.0,email,neutral,neutral,cst,no,no,yes,no,yes,brazilian,M,,,,South America
+2026-02-23,20,delay,get acc details,6.0,email,impatient,neutral,company,no,no,yes,no,no,chinese,M,,,,East Asia
+2026-02-23,21,total service,hvt,4.0,email,worried,annoyed,cst,no,yes,yes,no,kinda,german,F,,,,Western Europe
+2026-02-23,22,delay,transfer status,6.0,email,worried,neutral,no one,no,no,yes,no,kinda,turkish,M,,,,Middle East & North Africa
+2026-02-23,23,reactivation,fraud,,email,worried,neutral,cst,no,yes,yes,no,yes,brazilian,F,,,,South America
+2026-02-23,24,ccy specific,get acc details,9.0,email,frustrated,annoyed,company,no,no,yes,no,kinda,ukrainian,M,,,,Post-Soviet
+2026-02-23,25,refund,deactivated,9.0,email,neutral,confused,no one,no,no,no,no,no,italian,F,,,,Southern Europe
+2026-02-23,26,ato,fraud,,email,worried,annoyed,no one,no,yes,no,no,kinda,american,F,,,,North America
+2026-02-23,27,delay,transfer status,5.0,email,annoyed,neutral,company,no,no,no,no,no,pakistani,M,,,,South Asia
+2026-02-23,28,reactivation,deactivated,15.0,email,worried,neutral,cst,no,no,yes,no,yes,malaysian,M,,,,Southeast Asia
+2026-02-24,29,ccy specific,recipients,8.0,email,neutral,confused,no one,no,yes,no,no,no,pakistani,M,,,,South Asia
+2026-02-24,30,questions,deactivated,4.0,email,neutral,neutral,no one,yes,no,yes,no,yes,american,M,,,,North America
+2026-02-24,31,refund,deactivated,12.0,email,worried,annoyed,company,no,no,no,no,no,british,F,,,,Western Europe
+2026-02-24,32,reescalation,recipients,4.0,email,neutral,confused,no one,no,yes,no,no,no,pakistani,M,,,,South Asia
+2026-02-24,33,delay,deactivated,20.0,email,worried,annoyed,company,no,no,no,no,no,british,F,,,,Western Europe
+2026-02-24,34,reescalation,recipients,4.0,email,neutral,confused,no one,no,yes,no,no,no,pakistani,M,,,,South Asia
+2026-02-24,35,refund,edit transfer,10.0,email,neutral,neutral,cst,no,no,yes,no,kinda,german,M,,,,Western Europe
+2026-02-24,36,name mismatch,acc creation,10.0,email,confused,neutral,company,no,yes,yes,no,yes,turkish,F,,,,Middle East & North Africa
+2026-02-24,37,delay,transfer status,5.0,email,impatient,annoyed,company,no,no,yes,no,kinda,pakistani,F,,,,South Asia
+2026-02-24,38,refund,deactivated,10.0,email,neutral,confused,company,yes,no,no,no,no,british,F,,,,Western Europe
+2026-02-24,39,delay,transfer status,8.0,chats,neutral,annoyed,company,no,no,no,no,no,brazilian,F,,,,South America
+2026-02-24,40,address change,managing acc,8.0,chats,neutral,neutral,no one,no,no,yes,no,yes,colombian,M,,,,South America
+2026-02-24,41,limits,how to set up,11.0,chats,neutral,confused,no one,no,no,no,yes,no,colombian,M,,,,South America
+2026-02-24,42,deactivation,managing acc,10.0,chats,disatisfied,annoyed,cst,no,no,yes,no,no,nigerian,F,,,,Sub-Saharan Africa
+2026-02-24,43,delay,transfer status,10.0,chats,impatient,annoyed,company,no,no,no,no,no,brazilian,F,,,,South America
+2026-02-24,44,sow,transfer status,,chats,disatisfied,annoyed,cst,no,no,yes,no,kinda,polish,M,,,,Eastern Europe
+2026-02-24,45,questions,product card,10.0,chats,neutral,neutral,cst,no,no,yes,no,yes,indian,M,,,,South Asia
+2026-02-24,46,delay,transfer status,7.0,chats,worried,neutral,company,no,no,yes,no,yes,laotian,F,,,,Southeast Asia
+2026-02-24,47,atm,declined transaction,9.0,chats,worried,confused,company,yes,yes,yes,no,no,vietnamese,F,,,,Southeast Asia
+2026-02-24,48,limits,get acc details,16.0,chats,neutral,annoyed,cst,no,no,yes,no,yes,mexican,M,,,,North America
+2026-02-24,49,delay,transfer status,6.0,chats,neutral,annoyed,cst,no,no,yes,no,kinda,arab,M,,,,Middle East & North Africa
+2026-02-24,50,delay,top up status,5.0,chats,impatient,neutral,company,no,no,yes,no,yes,arab,M,,,,Middle East & North Africa
+2026-02-24,51,questions,how to set up,7.0,chats,neutral,neutral,cst,no,no,yes,no,yes,spanish,M,,,,Southern Europe
+2026-02-24,52,subscription,disputes,12.0,chats,worried,neutral,cst,no,yes,yes,no,yes,spanish,F,,,,Southern Europe
+2026-02-25,53,delay,how to set up,7.0,phones,confused,neutral,no one,no,no,yes,no,yes,canadian,M,,,,North America
+2026-02-25,54,aml,deactivated,9.0,phones,worried,neutral,cst,no,no,yes,no,yes,french,F,,,,Western Europe
+2026-02-25,55,delay,transfer status,7.0,phones,worried,guilt,company,no,no,yes,no,no,british,M,,,,Western Europe
+2026-02-25,56,questions,how to set up,8.0,phones,neutral,neutral,cst,no,no,yes,no,yes,american,M,,,,North America
+2026-02-25,57,address change,managing acc,8.0,phones,neutral,neutral,cst,no,no,yes,no,yes,indian,F,,,,South Asia
+2026-02-25,58,tech issue,how to set up,3.0,phones,impatient,neutral,company,yes,no,yes,no,yes,british,M,,,,Western Europe
+2026-02-25,59,questions,how to set up,4.0,phones,confused,neutral,cst,no,no,yes,no,kinda,canadian,F,,,,North America
+2026-02-25,60,address change,managing acc,6.0,chats,impatient,annoyed,cst,no,yes,yes,no,kinda,ukrainian,F,,,,Post-Soviet
+2026-02-25,61,rtr,verification,27.0,chats,frustrated,annoyed,cst,no,no,yes,no,yes,argentinian,F,,,,South America
+2026-02-25,62,uat,disputes,19.0,chats,angry,annoyed,cst,no,yes,yes,no,kinda,bulgarian,F,,,,Eastern Europe
+2026-02-25,63,deactivation,deactivated,9.0,chats,neutral,neutral,cst,no,no,yes,no,no,bangladeshi,M,,,,South Asia
+2026-02-25,64,uat,disputes,5.0,chats,angry,annoyed,cst,no,yes,yes,no,kinda,bulgarian,F,,,,Eastern Europe
+2026-02-25,65,limits,get acc details,7.0,chats,impatient,neutral,cst,no,no,yes,no,no,israeli,M,,,,Middle East & North Africa
+2026-02-25,66,delay,transfer status,8.0,chats,impatient,annoyed,company,no,no,yes,no,no,indian,M,,,,South Asia
+2026-02-26,67,questions,disputes,,phones,impatient,dismissive,no one,yes,no,yes,no,no,canadian,F,,,,North America
+2026-02-26,68,blocklisted,how to set up,18.0,phones,confused,neutral,company,yes,no,yes,no,kinda,mexican,F,,,,North America
+2026-02-26,69,delay,how to set up,15.0,phones,impatient,neutral,cst,no,no,yes,no,yes,american,F,,,,North America
+2026-02-26,70,fraud,review,6.0,phones,confused,neutral,cst,no,no,yes,no,yes,albanian,M,,,,Balkans
+2026-02-26,71,partner platform,edit transfer,22.0,phones,neutral,confused,cst,no,no,no,no,no,british,M,,,,Western Europe
+2026-02-26,72,logging in,duplicate acc,,phones,neutral,neutral,cst,no,no,yes,no,yes,british,M,,,,Western Europe
+2026-02-26,73,atm,declined transaction,10.0,phones,worried,neutral,cst,no,no,yes,no,yes,australian,F,,,,Oceania
+2026-02-26,74,tech issue,ach,17.0,phones,frustrated,confused,company,yes,no,no,no,no,american,F,,,,North America
+2026-02-26,75,tech issue,ach,9.0,phones,confused,confused,company,no,no,yes,no,yes,romanian,F,,,,Eastern Europe
+2026-02-26,76,logging in,duplicate acc,35.0,phones,confused,frustrated,cst,yes,no,yes,yes,no,french,M,,,,Western Europe
+2026-02-26,77,sanctions,review,7.0,phones,impatient,neutral,no one,no,no,no,no,kinda,maltese,M,,,,Southern Europe
+2026-02-26,78,tech issue,verification,,email,neutral,neutral,company,no,no,yes,no,kinda,italian,F,,,,Southern Europe
+2026-02-26,79,sanctions,review,5.0,email,neutral,neutral,cst,no,yes,yes,no,yes,american,F,,,,North America
+2026-02-26,80,refund,deactivated,,email,neutral,neutral,cst,no,yes,yes,no,yes,french,M,,,,Western Europe
+2026-02-26,81,address change,verification,7.0,email,worried,neutral,cst,no,no,yes,no,yes,filipino,F,,,,Southeast Asia
+2026-02-26,82,rtr,verification,26.0,email,frustrated,neutral,cst,no,no,yes,yes,yes,american,F,,,,North America
+2026-02-26,83,delay,transfer status,5.0,email,impatient,neutral,company,no,no,yes,no,kinda,pakistani,M,,,,South Asia
+2026-02-26,84,nta,transfer status,5.0,email,thankful,neutral,cst,no,no,yes,no,yes,turkish,F,,,,Middle East & North Africa
+2026-02-26,85,questions,get acc details,23.0,email,confused,confused,cst,no,no,yes,yes,yes,singaporean,M,,,,Southeast Asia
+2026-02-26,86,appeal,deactivated,5.0,email,neutral,neutral,cst,no,no,yes,no,kinda,ukrainian,M,,,,Post-Soviet
+2026-02-26,87,nta,managing acc,8.0,email,neutral,neutral,cst,no,no,yes,no,kinda,ethiopian,M,,,,Sub-Saharan Africa
+2026-02-26,88,aml,review,6.0,email,neutral,neutral,company,no,yes,yes,no,yes,arab,M,,,,Middle East & North Africa
+2026-02-26,89,rtr,verification,14.0,email,entitled,neutral,cst,no,no,yes,yes,yes,american,F,,,,North America
+2026-03-01,90,suspended card,product card,18.0,chats,neutral,neutral,cst,no,no,yes,no,yes,indonesian,M,,,,Southeast Asia
+2026-03-01,91,sow,verification,47.0,chats,angry,annoyed,cst,no,no,yes,no,kinda,latvian,M,,,,Northern Europe
+2026-03-01,92,delay,cancel a transfer,8.0,chats,impatient,annoyed,company,no,yes,yes,no,kinda,brazilian,M,,,,South America
+2026-03-01,93,delay,deposit status,9.0,chats,neutral,neutral,no one,no,no,yes,no,kinda,filipino,M,,,,Southeast Asia
+2026-03-01,94,tech issue,how to set up,14.0,chats,angry,confused,company,yes,no,yes,no,no,dutch,M,,,,Western Europe
+2026-03-01,95,uat,disputes,6.0,chats,worried,annoyed,cst,no,no,no,no,yes,belgian,M,,,,Western Europe
+2026-03-01,96,poa,verification,20.0,chats,neutral,neutral,no one,no,no,yes,no,yes,peruvian,M,,,,South America
+2026-03-01,97,delay,refund,26.0,chats,impatient,annoyed,company,no,no,no,no,no,arab,M,,,,Middle East & North Africa
+2026-03-01,98,delay,transfer status,7.0,chats,impatient,annoyed,no one,no,no,yes,no,yes,indian,M,,,,South Asia
+2026-03-01,99,delay,transfer status,8.0,chats,worried,neutral,company,no,no,yes,no,no,dominican,M,40.0,,,Caribbean
+2026-03-01,100,name mismatch,managing acc,18.0,chats,neutral,neutral,no one,no,no,yes,no,yes,brazilian,F,28.0,,,South America
+2026-03-01,101,refund,edit transfer,,chats,worried,annoyed,cst,no,no,yes,no,no,mexican,F,40.0,,,North America
+2026-03-01,102,fraud,declined transaction,16.0,chats,impatient,neutral,cst,yes,no,yes,no,no,romanian,M,25.0,,,Eastern Europe
+2026-03-01,103,tech issue,verification,13.0,chats,confused,guilt,company,no,no,yes,no,yes,swedish,M,24.0,,,Northern Europe
+2026-03-01,104,delay,transfer status,16.0,chats,frustrated,confused,company,no,no,no,no,no,pakistani,M,27.0,,,South Asia
+2026-03-01,105,nta,product card,7.0,chats,neutral,neutral,no one,no,no,no,no,no,african,F,34.0,,,Other / Unknown
+2026-03-01,106,name mismatch,verification,10.0,chats,confused,neutral,cst,no,yes,yes,no,yes,brazilian,F,63.0,,,South America
+2026-03-01,107,nta,managing acc,4.0,email,neutral,neutral,cst,no,no,yes,no,no,american,F,58.0,,,North America
+2026-03-01,108,name mismatch,managing acc,4.0,email,neutral,confused,company,no,yes,no,no,kinda,turkish,M,29.0,,,Middle East & North Africa
+2026-03-01,109,questions,product card,7.0,email,neutral,neutral,cst,no,no,yes,no,yes,australian,M,27.0,,,Oceania
+2026-03-01,110,refund,deactivated,10.0,email,worried,guilt,company,yes,no,no,no,no,chinese,M,65.0,,,East Asia
+2026-03-01,111,refund,deactivated,4.0,email,frustrated,neutral,company,no,yes,yes,no,kinda,pakistani,M,32.0,,,South Asia
+2026-03-01,112,scam,fraud,,email,worried,confused,cst,no,yes,no,yes,no,brazilian,F,42.0,,,South America
+2026-03-01,113,delay,product card,13.0,email,impatient,guilt,company,no,no,yes,no,no,brazilian,F,18.0,,,South America
+2026-03-01,114,delay,refund,5.0,email,impatient,annoyed,cst,no,no,yes,no,no,indian,F,36.0,,,South Asia
+2026-03-01,115,rtr,verification,6.0,email,neutral,neutral,cst,no,no,yes,no,kinda,chinese,F,37.0,,,East Asia
+2026-03-01,116,delay,transfer status,6.0,email,impatient,neutral,company,no,no,yes,no,no,polish,M,40.0,,,Eastern Europe
+2026-03-02,117,questions,cancel a transfer,8.0,email,neutral,neutral,cst,no,no,yes,no,yes,french,M,35.0,,,Western Europe
+2026-03-02,118,refund,transfer status,7.0,email,neutral,neutral,company,no,no,yes,no,yes,italian,M,31.0,,,Southern Europe
+2026-03-02,119,questions,how to set up,9.0,email,confused,neutral,cst,no,no,yes,no,yes,french,M,75.0,,,Western Europe
+2026-03-02,120,questions,transfer status,5.0,email,confused,neutral,company,no,no,yes,no,kinda,indian,M,50.0,,,South Asia
+2026-03-02,121,delay,transfer status,3.0,email,impatient,annoyed,company,no,no,yes,no,no,malaysian,M,30.0,,,Southeast Asia
+2026-03-02,122,delay,transfer status,4.0,email,worried,neutral,company,no,no,yes,no,no,mexican,F,26.0,,,North America
+2026-03-02,123,rtr,transfer status,6.0,email,neutral,neutral,cst,no,no,yes,no,yes,indonesian,M,35.0,,,Southeast Asia
+2026-03-02,124,fraud,transfer status,7.0,email,angry,guilt,company,yes,no,no,no,no,american,M,30.0,,,North America
+2026-03-02,125,tech issue,transfer status,7.0,chats,neutral,neutral,company,no,yes,no,no,no,indian,M,42.0,,,South Asia
+2026-03-02,126,name mismatch,managing acc,6.0,chats,neutral,neutral,cst,no,no,yes,no,yes,polish,F,18.0,,,Eastern Europe
+2026-03-02,127,deactivation,managing acc,13.0,chats,frustrated,neutral,cst,no,no,yes,no,kinda,nigerian,M,36.0,,,Sub-Saharan Africa
+2026-03-02,128,address change,managing acc,9.0,chats,annoyed,annoyed,cst,no,no,yes,no,kinda,swiss,M,35.0,,,Western Europe
+2026-03-02,129,tech issue,verification,26.0,chats,neutral,confused,company,no,yes,yes,no,yes,japanese,M,45.0,,,East Asia
+2026-03-02,130,total service,transfer status,12.0,chats,impatient,neutral,company,no,yes,yes,no,no,chinese,F,74.0,,,East Asia
+2026-03-02,131,tech issue,verification,7.0,chats,neutral,confused,company,no,no,no,no,no,brazilian,F,42.0,,,South America
+2026-03-02,132,chargeback,transfer status,13.0,chats,confused,neutral,cst,no,no,yes,no,yes,canadian,F,35.0,,,North America
+2026-03-02,133,delay,cancel a transfer,18.0,chats,confused,neutral,company,no,no,no,no,kinda,brazilian,F,65.0,,,South America
+2026-03-02,134,tech issue,deposit status,26.0,chats,confused,annoyed,company,no,yes,yes,no,kinda,filipino,F,27.0,,,Southeast Asia
+2026-03-02,135,questions,transfer status,8.0,chats,neutral,neutral,no one,no,no,yes,no,yes,argentinian,M,30.0,,,South America
+2026-03-02,136,refund,transfer status,7.0,chats,worried,neutral,no one,no,no,yes,no,kinda,american,F,59.0,,,North America
+2026-03-02,137,uat,disputes,16.0,chats,annoyed,neutral,cst,no,yes,yes,no,no,romanian,M,32.0,,,Eastern Europe
+2026-03-02,138,questions,how to set up,,chats,confused,neutral,cst,no,no,yes,no,yes,japanese,M,62.0,,,East Asia
+2026-03-02,139,refund,edit transfer,,chats,impatient,annoyed,cst,no,no,no,yes,kinda,turkish,F,22.0,,,Middle East & North Africa
+2026-03-02,140,ato,product card,,chats,neutral,neutral,company,no,yes,yes,no,yes,finnish,M,35.0,,,Northern Europe
+2026-03-03,141,delay,transfer status,9.0,email,impatient,neutral,cst,no,no,yes,no,kinda,turkish,M,40.0,,,Middle East & North Africa
+2026-03-03,142,tech issue,transfer status,5.0,email,neutral,neutral,cst,no,no,yes,no,yes,montenegrin,M,34.0,,,Balkans
+2026-03-03,143,delay,transfer status,4.0,email,disatisfied,neutral,company,no,no,yes,no,kinda,peruvian,M,40.0,,,South America
+2026-03-03,144,chargeback,transfer status,11.0,email,impatient,neutral,company,no,no,yes,no,yes,mexican,F,29.0,,,North America
+2026-03-03,145,questions,product card,6.0,email,neutral,neutral,cst,no,no,yes,no,yes,french,M,67.0,,,Western Europe
+2026-03-03,146,delay,top up status,4.0,email,impatient,annoyed,cst,no,no,yes,no,yes,turkish,F,19.0,,,Middle East & North Africa
+2026-03-03,147,tech issue,verification,,email,confused,confused,company,no,yes,yes,no,yes,turkish,M,50.0,,,Middle East & North Africa
+2026-03-03,148,delay,transfer status,6.0,email,impatient,neutral,cst,no,no,yes,no,yes,french,F,73.0,,,Western Europe
+2026-03-03,149,refund,deactivated,5.0,email,neutral,neutral,cst,no,no,yes,no,yes,argentinian,M,37.0,,,South America
+2026-03-03,150,poa,top up status,6.0,email,neutral,neutral,cst,no,no,yes,no,yes,dutch,M,28.0,,,Western Europe
+2026-03-03,151,tech issue,how to set up,17.0,phones,confused,neutral,company,yes,no,no,no,yes,american,F,46.0,,,North America
+2026-03-03,152,questions,how to set up,4.0,phones,neutral,neutral,no one,no,no,yes,no,yes,american,M,77.0,,,North America
+2026-03-03,153,fraud,transfer status,4.0,phones,impatient,annoyed,company,yes,no,yes,no,no,mexican,M,35.0,,,North America
+2026-03-03,154,password,logging in,,phones,confused,neutral,cst,yes,no,yes,no,yes,venezuelan,F,28.0,,,South America
+2026-03-03,155,phone number,duplicate acc,4.0,phones,neutral,neutral,cst,no,no,yes,no,no,argentinian,F,27.0,,,South America
+2026-03-03,156,uat,duplicate acc,30.0,phones,worried,confused,cst,no,no,yes,no,no,german,M,27.0,,,Western Europe
+2026-03-03,157,poa,transfer status,11.0,phones,worried,annoyed,cst,no,no,yes,no,no,brazilian,M,28.0,,,South America
+2026-03-03,158,ccy specific,how to set up,7.0,phones,confused,neutral,company,no,no,yes,no,yes,romanian,M,53.0,,,Eastern Europe
+2026-03-03,159,questions,fees,20.0,phones,confused,confused,company,yes,no,no,no,yes,arab,M,46.0,,,Middle East & North Africa
+2026-03-03,160,refund,transfer status,3.0,phones,neutral,neutral,no one,no,no,yes,no,no,indian,F,29.0,,,South Asia
+2026-03-03,161,uat,disputes,5.0,phones,worried,neutral,no one,no,yes,yes,no,kinda,canadian,M,31.0,,,North America
+2026-03-03,162,delay,transfer status,15.0,phones,worried,neutral,company,no,no,yes,no,kinda,mexican,M,58.0,,,North America
+2026-03-03,163,ato,fraud,12.0,phones,worried,guilt,company,yes,no,yes,no,kinda,swiss,M,36.0,,,Western Europe
+2026-03-03,164,phone number,duplicate acc,5.0,phones,confused,neutral,company,yes,no,yes,no,yes,american,M,29.0,,,North America
+2026-03-03,165,email address,logging in,3.0,phones,confused,annoyed,cst,yes,no,yes,no,no,french,M,,,,Western Europe
+2026-03-03,166,primary accounts,transfer status,9.0,phones,worried,confused,cst,no,no,yes,no,yes,american,F,32.0,,,North America
+2026-03-04,167,uat,fraud,19.0,email,confused,neutral,cst,no,no,yes,no,yes,australian,F,61.0,,,Oceania
+2026-03-04,168,refund,deactivated,3.0,email,neutral,neutral,cst,no,no,yes,no,kinda,turkish,M,26.0,,,Middle East & North Africa
+2026-03-04,169,email address,logging in,4.0,email,neutral,neutral,cst,no,no,yes,no,yes,unknown,unknown,,,,Other / Unknown
+2026-03-04,170,reactivation,how to set up,3.0,email,confused,neutral,cst,no,no,yes,no,yes,polish,F,40.0,,,Eastern Europe
+2026-03-04,171,uat,fraud,12.0,email,confused,annoyed,cst,no,no,yes,no,yes,australian,F,61.0,,,Oceania
+2026-03-04,172,sow,transfer status,11.0,email,neutral,guilt,company,no,no,yes,no,no,spanish,M,21.0,,,Southern Europe
+2026-03-04,173,delay,transfer status,7.0,email,neutral,neutral,company,no,no,yes,no,yes,german,M,58.0,,,Western Europe
+2026-03-04,174,delay,transfer status,5.0,email,worried,neutral,no one,no,no,yes,no,kinda,italian,F,35.0,,,Southern Europe
+2026-03-04,175,nta,verification,6.0,email,thankful,neutral,no one,no,no,yes,no,kinda,canadian,F,73.0,,,North America
+2026-03-04,176,delay,transfer status,4.0,email,worried,neutral,company,no,no,yes,no,yes,italian,F,35.0,,,Southern Europe
+2026-03-04,177,nta,refund,,email,impatient,confused,company,no,no,yes,no,no,german,F,31.0,,,Western Europe
+2026-03-04,178,tech issue,verification,8.0,email,confused,neutral,company,yes,yes,yes,no,yes,turkish,M,26.0,,,Middle East & North Africa
+2026-03-04,179,questions,fees,5.0,email,confused,neutral,cst,no,no,yes,no,kinda,brazilian,F,32.0,,,South America
+2026-03-04,180,tech issue,recipients,17.0,chats,confused,confused,company,no,yes,no,no,no,brazilian,M,47.0,,,South America
+2026-03-04,181,sanctions,review,,chats,impatient,annoyed,cst,no,no,yes,no,yes,indian,M,25.0,,,South Asia
+2026-03-04,182,tech issue,verification,16.0,chats,confused,neutral,company,no,no,yes,no,yes,brazilian,F,24.0,,,South America
+2026-03-04,183,address change,managing acc,20.0,chats,confused,neutral,company,no,yes,yes,no,yes,puertorican,M,53.0,,,Other / Unknown
+2026-03-04,184,password,managing acc,12.0,chats,confused,annoyed,cst,no,no,yes,no,yes,spanish,F,46.0,,,Southern Europe
+2026-03-04,185,delay,refund,19.0,chats,worried,neutral,cst,no,no,no,no,no,iranian,M,32.0,,,Middle East & North Africa
+2026-03-04,186,delay,deposit status,38.0,chats,frustrated,annoyed,cst,no,no,yes,no,no,canadian,F,69.0,,,North America
+2026-03-04,187,address change,managing acc,13.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,arab,M,28.0,,,Middle East & North Africa
+2026-03-04,188,address change,managing acc,8.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,indian,M,31.0,,,South Asia
+2026-03-04,189,address change,managing acc,11.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,german,F,31.0,,,Western Europe
+2026-03-05,190,delay,top up status,17.0,email,impatient,annoyed,company,no,no,yes,no,kinda,swedish,M,38.0,,,Northern Europe
+2026-03-05,191,sow,verification,21.0,email,confused,annoyed,cst,no,no,yes,no,yes,african,M,29.0,,,Other / Unknown
+2026-03-05,192,poa,verification,9.0,email,confused,confused,company,no,no,yes,no,yes,turkish,F,26.0,,,Middle East & North Africa
+2026-03-05,193,business,verification,13.0,email,confused,confused,cst,no,yes,no,no,kinda,swiss,F,41.0,,,Western Europe
+2026-03-05,194,ato,fraud,,email,worried,neutral,cst,no,yes,no,no,yes,indian,M,29.0,,,South Asia
+2026-03-05,195,delay,top up status,5.0,email,impatient,neutral,company,no,no,yes,no,yes,african,M,27.0,,,Other / Unknown
+2026-03-05,196,delay,transfer status,8.0,email,confused,confused,company,no,no,yes,no,yes,unknown,unknown,,,,Other / Unknown
+2026-03-05,197,delay,transfer status,2.0,email,confused,neutral,company,no,no,yes,no,yes,arab,M,26.0,,,Middle East & North Africa
+2026-03-05,198,delay,top up status,1.0,email,impatient,neutral,company,no,no,yes,no,yes,malaysian,F,20.0,,,Southeast Asia
+2026-03-05,199,delay,transfer status,2.0,email,worried,neutral,company,no,no,yes,no,yes,filipino,F,37.0,,,Southeast Asia
+2026-03-05,200,delay,top up status,1.0,email,impatient,neutral,company,no,no,yes,no,yes,dutch,M,33.0,,,Western Europe
+2026-03-05,201,delay,transfer status,6.0,email,impatient,neutral,company,no,no,yes,no,no,albanian,F,41.0,,,Balkans
+2026-03-05,202,delay,transfer status,7.0,email,worried,neutral,company,no,no,yes,no,no,american,M,29.0,,,North America
+2026-03-05,203,delay,transfer status,2.0,email,impatient,neutral,company,no,no,yes,no,yes,australian,M,58.0,,,Oceania
+2026-03-05,204,delay,transfer status,1.0,email,impatient,neutral,company,no,no,yes,no,yes,italian,M,49.0,,,Southern Europe
+2026-03-05,205,delay,top up status,13.0,email,worried,neutral,no one,no,no,yes,no,kinda,american,M,64.0,,,North America
+2026-03-05,206,scam,fraud,,chats,worried,neutral,cst,no,no,yes,no,kinda,chinese,M,37.0,,,East Asia
+2026-03-05,207,address change,managing acc,10.0,chats,worried,neutral,cst,no,no,yes,no,kinda,ukrainian,M,43.0,,,Post-Soviet
+2026-03-05,208,email address,managing acc,18.0,chats,neutral,neutral,no one,no,no,yes,no,yes,costa rican,F,28.0,,,Central America
+2026-03-05,209,sow,product card,11.0,chats,neutral,confused,company,no,no,yes,no,no,italian,M,59.0,,,Southern Europe
+2026-03-05,210,sow,product card,,chats,impatient,frustrated,company,no,no,yes,no,no,italian,M,59.0,,,Southern Europe
+2026-03-05,211,poa,transfer status,14.0,chats,angry,guilt,cst,no,no,yes,no,no,argentinian,F,22.0,,,South America
+2026-03-05,212,aml,review,9.0,chats,neutral,annoyed,cst,no,no,no,no,yes,portuguese,M,39.0,,,Southern Europe
+2026-03-05,213,name mismatch,managing acc,6.0,chats,neutral,neutral,cst,no,no,yes,no,yes,korean,M,44.0,,,East Asia
+2026-03-05,214,tech issue,declined transaction,6.0,chats,neutral,neutral,no one,no,no,yes,no,kinda,arab,M,42.0,,,Middle East & North Africa
+2026-03-05,215,address change,managing acc,4.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,swiss,M,35.0,,,Western Europe
+2026-03-05,216,poa,verification,39.0,chats,frustrated,neutral,cst,no,yes,yes,no,yes,filipino,M,37.0,,,Southeast Asia
+2026-03-05,217,questions,managing acc,30.0,chats,worried,neutral,cst,no,no,no,no,yes,british,M,53.0,,,Western Europe
+2026-03-05,218,delay,transfer status,11.0,chats,neutral,neutral,company,no,no,yes,no,kinda,indian,M,28.0,,,South Asia
+2026-03-05,219,delay,verification,7.0,chats,worried,neutral,cst,no,no,yes,no,yes,haitian,M,29.0,,,Caribbean
+2026-03-05,220,sow,verification,11.0,chats,impatient,annoyed,company,no,no,yes,no,no,chinese,M,21.0,,,East Asia
+2026-03-05,221,address change,managing acc,6.0,chats,neutral,annoyed,cst,no,no,yes,no,yes,american,F,40.0,,,North America
+2026-03-06,222,nta,transfer status,47.0,email,neutral,neutral,cst,no,no,yes,no,no,australian,F,33.0,,,Oceania
+2026-03-06,223,fraud,review,11.0,email,worried,neutral,company,no,no,no,no,no,colombian,F,73.0,,,South America
+2026-03-06,224,statements,deactivated,13.0,email,neutral,neutral,cst,no,no,yes,no,kinda,chinese,F,52.0,,,East Asia
+2026-03-06,225,refund,deactivated,5.0,email,neutral,neutral,company,no,no,no,no,no,peruvian,F,21.0,,,South America
+2026-03-06,226,reactivation,duplicate acc,3.0,email,neutral,neutral,cst,no,no,yes,no,yes,brazilian,M,45.0,,,South America
+2026-03-06,227,email address,logging in,6.0,email,confused,neutral,cst,no,no,yes,no,yes,unknown,unknown,,,,Other / Unknown
+2026-03-06,228,logging in,duplicate acc,5.0,email,neutral,neutral,cst,no,no,yes,no,yes,filipino,F,22.0,,,Southeast Asia
+2026-03-06,229,appeal,deactivated,5.0,email,worried,neutral,company,no,no,yes,no,yes,chinese,F,48.0,,,East Asia
+2026-03-06,230,questions,how to set up,7.0,email,confused,neutral,cst,no,no,yes,no,yes,swiss,M,71.0,,,Western Europe
+2026-03-06,231,appeal,deactivated,7.0,email,confused,annoyed,company,no,no,yes,no,yes,chinese,F,48.0,,,East Asia
+2026-03-06,232,delay,refund,8.0,chats,worried,neutral,company,no,no,yes,no,no,indian,M,21.0,,,South Asia
+2026-03-06,233,tech issue,2fa,8.0,chats,neutral,neutral,company,no,no,yes,no,kinda,british,F,43.0,,,Western Europe
+2026-03-06,234,aml,review,8.0,chats,impatient,neutral,company,no,no,yes,no,yes,peruvian,M,24.0,,,South America
+2026-03-06,235,delay,get acc details,9.0,chats,frustrated,neutral,company,yes,no,yes,no,yes,indian,M,34.0,,,South Asia
+2026-03-06,236,address change,managing acc,8.0,chats,neutral,confused,cst,no,yes,yes,no,yes,portuguese,M,49.0,,,Southern Europe
+2026-03-06,237,delay,get acc details,7.0,chats,impatient,neutral,company,yes,no,yes,no,yes,indian,M,34.0,,,South Asia
+2026-03-06,238,tech issue,declined transaction,46.0,chats,frustrated,confused,company,yes,no,yes,no,kinda,dutch,M,59.0,,,Western Europe
+2026-03-06,239,refund,fees,22.0,chats,frustrated,neutral,cst,no,no,yes,no,yes,ukrainian,M,21.0,,,Post-Soviet
+2026-03-06,240,sanctions,review,18.0,chats,impatient,guilt,company,no,no,yes,no,no,brazilian,M,47.0,,,South America
+2026-03-06,241,questions,how to set up,23.0,chats,confused,neutral,cst,no,no,yes,no,kinda,new zealander,F,64.0,,,Oceania
+2026-03-06,242,tech issue,ach,14.0,chats,frustrated,frustrated,company,yes,no,yes,no,no,canadian,F,28.0,,,North America
+2026-03-07,243,address change,managing acc,4.0,phones,neutral,neutral,no one,no,no,yes,no,yes,brazilian,M,28.0,,,South America
+2026-03-07,244,uat,transfer status,14.0,phones,angry,confused,no one,no,no,no,no,no,british,M,66.0,,,Western Europe
+2026-03-07,245,questions,fees,7.0,phones,neutral,annoyed,cst,no,no,no,no,kinda,american,M,69.0,,,North America
+2026-03-07,246,delay,transfer status,7.0,phones,worried,neutral,company,no,no,yes,no,no,israeli,M,46.0,,,Middle East & North Africa
+2026-03-07,247,refund,transfer status,4.0,phones,frustrated,confused,company,yes,no,yes,no,no,british,F,53.0,,,Western Europe
+2026-03-07,248,swift,transfer status,3.0,phones,frustrated,guilt,company,no,yes,yes,no,kinda,dutch,M,59.0,,,Western Europe
+2026-03-07,249,appeal,deactivated,11.0,phones,worried,annoyed,cst,no,no,yes,no,no,arab,M,27.0,,,Middle East & North Africa
+2026-03-07,250,ccy specific,verification,6.0,phones,worried,frustrated,cst,no,yes,yes,no,kinda,brazilian,F,21.0,,,South America
+2026-03-07,251,appeal,deactivated,6.0,phones,worried,annoyed,cst,no,no,yes,no,kinda,arab,M,24.0,,,Middle East & North Africa
+2026-03-07,252,sow,verification,7.0,phones,neutral,annoyed,cst,no,no,yes,no,kinda,indian,M,41.0,,,South Asia
+2026-03-07,253,tech issue,paying for transfer,19.0,phones,confused,frustrated,company,no,no,yes,no,no,peruvian,F,56.0,,,South America
+2026-03-07,254,sanctions,review,3.0,phones,confused,annoyed,cst,no,no,yes,no,no,guinean,M,35.0,,,Sub-Saharan Africa
+2026-03-07,255,questions,how to set up,3.0,phones,impatient,dismissive,cst,no,no,yes,no,no,american,F,54.0,,,North America
+2026-03-07,256,delay,deposit status,4.0,phones,worried,neutral,company,no,no,yes,no,yes,british,M,69.0,,,Western Europe
+2026-03-07,257,password,logging in,5.0,phones,confused,neutral,cst,no,no,yes,no,yes,south african,F,49.0,,,Sub-Saharan Africa
+2026-03-07,258,nta,verification,6.0,email,neutral,neutral,cst,no,no,yes,no,no,nigerian,M,18.0,,,Sub-Saharan Africa
+2026-03-07,259,business,managing acc,4.0,email,neutral,neutral,cst,no,yes,yes,no,no,czech,M,35.0,,,Eastern Europe
+2026-03-07,260,delay,deposit status,5.0,email,neutral,neutral,company,no,no,yes,no,kinda,arab,M,25.0,,,Middle East & North Africa
+2026-03-07,261,sanctions,transfer status,4.0,email,impatient,neutral,cst,no,no,yes,no,yes,indian,M,28.0,,#DIV/0!,South Asia
+2026-03-07,262,refund,transfer status,10.0,email,worried,neutral,cst,no,no,yes,no,yes,turkish,F,32.0,,,Middle East & North Africa
+2026-03-07,263,rtr,cancel a transfer,16.0,email,impatient,neutral,cst,no,no,no,no,kinda,ukrainian,F,63.0,,,Post-Soviet
+2026-03-07,264,address change,managing acc,4.0,email,neutral,neutral,cst,no,no,yes,no,yes,pakistani,M,29.0,,,South Asia
+2026-03-07,265,email address,duplicate acc,6.0,email,frustrated,neutral,cst,no,no,yes,no,kinda,french,F,39.0,,,Western Europe
+2026-03-07,266,sow,verification,39.0,chats,frustrated,frustrated,company,yes,no,yes,no,no,german,F,38.0,,,Western Europe
+2026-03-07,267,address change,managing acc,4.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,arab,M,29.0,,,Middle East & North Africa
+2026-03-07,268,address change,managing acc,4.0,chats,impatient,neutral,cst,no,no,yes,no,yes,american,F,35.0,,,North America
+2026-03-07,269,tech issue,recipients,19.0,chats,confused,neutral,company,no,no,no,no,no,british,M,39.0,,,Western Europe
+2026-03-07,270,delay,fraud,36.0,chats,frustrated,guilt,company,no,yes,no,no,no,new zealander,F,24.0,,,Oceania
+2026-03-07,271,scam,fraud,8.0,chats,worried,neutral,cst,no,no,yes,no,yes,estonian,M,40.0,,,Northern Europe
+2026-03-07,272,delay,transfer status,15.0,chats,angry,confused,company,yes,no,no,no,no,dutch,M,42.0,,,Western Europe
+2026-03-08,273,questions,get acc details,8.0,phones,frustrated,annoyed,cst,no,no,yes,no,yes,turkish,M,62.0,,,Middle East & North Africa
+2026-03-08,274,fraud,fraud,15.0,phones,worried,neutral,cst,yes,no,yes,no,yes,british,M,87.0,,,Western Europe
+2026-03-08,275,tech issue,paying for transfer,5.0,phones,offended,neutral,cst,no,no,yes,no,yes,african,M,40.0,,12.24144144,Other / Unknown
+2026-03-08,276,tech issue,top up status,2.0,phones,neutral,confused,cst,no,no,no,no,no,indian,M,26.0,,9.034482759,South Asia
+2026-03-08,277,fraud,review,,phones,confused,guilt,company,no,no,yes,no,no,australian,M,29.0,,7.687943262,Oceania
+2026-03-08,278,delay,ach,,phones,impatient,offended,company,no,no,yes,no,no,american,F,70.0,,,North America
+2026-03-08,279,chargeback,ach,19.0,phones,worried,confused,cst,no,no,yes,no,yes,latin,M,32.0,,,Other / Unknown
+2026-03-08,280,questions,cancel a transfer,9.0,phones,disatisfied,guilt,cst,no,no,yes,no,no,korean,F,36.0,,,East Asia
+2026-03-08,281,reactivation,managing acc,14.0,phones,neutral,guilt,cst,no,no,yes,no,no,italian,F,25.0,,,Southern Europe
+2026-03-08,282,statements,deactivated,5.0,phones,neutral,dismissive,cst,no,no,yes,no,yes,latvian,M,77.0,,,Northern Europe
+2026-03-08,283,address change,managing acc,6.0,phones,neutral,annoyed,cst,no,no,yes,no,kinda,indian,F,36.0,,,South Asia
+2026-03-09,284,fraud,review,5.0,chats,neutral,neutral,company,no,no,yes,no,yes,german,M,24.0,,,Western Europe
+2026-03-09,285,delay,transfer status,9.0,chats,impatient,neutral,company,no,no,yes,no,kinda,chilean,F,31.0,,,South America
+2026-03-09,286,tech issue,refund,17.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,british,M,69.0,,,Western Europe
+2026-03-09,287,address change,managing acc,5.0,chats,neutral,annoyed,cst,no,no,yes,no,yes,indian,M,18.0,,,South Asia
+2026-03-09,288,address change,managing acc,4.0,chats,impatient,annoyed,cst,no,yes,yes,no,yes,indian,M,18.0,,,South Asia
+2026-03-09,289,complaints,fees,,chats,disatisfied,offended,cst,no,no,yes,no,no,brazilian,F,67.0,,,South America
+2026-03-09,290,refund,deactivated,9.0,chats,frustrated,neutral,cst,no,no,yes,no,yes,spanish,M,21.0,,,Southern Europe
+2026-03-09,291,address change,managing acc,7.0,chats,neutral,neutral,no one,no,no,yes,no,yes,italian,M,33.0,,,Southern Europe
+2026-03-09,292,questions,how to set up,16.0,chats,disatisfied,neutral,company,no,yes,yes,no,yes,italian,M,33.0,,,Southern Europe
+2026-03-09,293,questions,exceptions,19.0,chats,angry,annoyed,cst,no,no,yes,no,kinda,romanian,M,31.0,,,Eastern Europe
+2026-03-09,294,sow,verification,25.0,chats,frustrated,guilt,company,no,no,yes,no,kinda,ukrainian,M,22.0,,,Post-Soviet
+2026-03-09,295,questions,referrals,8.0,chats,confused,neutral,cst,no,no,yes,no,yes,venezuelan,M,39.0,,,South America
+2026-03-09,296,statements,how to set up,13.0,chats,neutral,neutral,no one,no,no,yes,no,yes,angolan,M,25.0,,,Sub-Saharan Africa
+2026-03-09,297,delay,transfer status,4.0,phones,neutral,neutral,cst,no,no,yes,no,no,american,M,,,,North America
+2026-03-09,298,tech issue,paying for transfer,25.0,phones,worried,confused,company,yes,no,no,no,no,turkish,F,34.0,,,Middle East & North Africa
+2026-03-10,299,aml,review,32.0,email,neutral,confused,company,no,yes,yes,yes,kinda,pakistani,M,32.0,,,South Asia
+2026-03-10,300,delay,disputes,12.0,email,impatient,neutral,cst,no,no,yes,no,no,israeli,M,25.0,,,Middle East & North Africa
+2026-03-10,301,refund,deactivated,5.0,email,impatient,neutral,company,no,no,yes,no,kinda,romanian,M,31.0,,,Eastern Europe
+2026-03-10,302,questions,product card,6.0,email,confused,neutral,cst,no,no,yes,no,yes,portuguese,M,62.0,,,Southern Europe
+2026-03-10,303,reescalation,transfer status,6.0,email,confused,neutral,cst,no,no,no,yes,yes,australian,M,37.0,,,Oceania
+2026-03-10,304,delay,transfer status,9.0,phones,worried,guilt,company,no,no,yes,no,no,thai,F,39.0,,,Southeast Asia
+2026-03-10,305,delay,top up status,5.0,phones,worried,neutral,company,no,no,yes,no,yes,polish,F,24.0,,,Eastern Europe
+2026-03-10,306,questions,verification,2.0,phones,neutral,dismissive,cst,no,no,no,no,kinda,indian,M,21.0,,,South Asia
+2026-03-10,307,uat,fraud,10.0,phones,worried,neutral,no one,no,yes,yes,no,yes,australian,F,53.0,,,Oceania
+2026-03-10,308,address change,managing acc,18.0,chats,neutral,impatient,cst,yes,no,yes,no,kinda,thai,F,24.0,,,Southeast Asia
+2026-03-10,309,delay,verification,10.0,chats,neutral,confused,company,yes,no,no,no,kinda,american,F,52.0,,,North America
+2026-03-10,310,delay,transfer status,10.0,chats,angry,annoyed,cst,no,no,yes,no,yes,brazilian,F,18.0,,,South America
+2026-03-15,311,ccy specific,verification,54.0,email,frustrated,confused,company,no,no,yes,no,yes,danish,F,61.0,,,Northern Europe
+2026-03-15,312,fraud,fraud,26.0,email,worried,neutral,no one,no,no,yes,no,yes,italian,M,51.0,,,Southern Europe
+2026-03-15,313,aml,review,11.0,email,impatient,confused,company,no,no,no,no,no,german,M,47.0,,,Western Europe
+2026-03-15,314,delay,transfer status,7.0,email,impatient,neutral,company,no,no,yes,no,yes,indonesian,M,41.0,,,Southeast Asia
+2026-03-15,315,nta,transfer status,3.0,chats,neutral,confused,no one,no,no,no,no,no,indian,M,44.0,,,South Asia
+2026-03-15,316,tech issue,paying for transfer,14.0,chats,confused,confused,company,no,no,no,no,no,american,M,36.0,,,North America
+2026-03-15,317,questions,verification,9.0,chats,worried,neutral,cst,no,no,yes,no,no,russian,F,20.0,,,Post-Soviet
+2026-03-15,318,questions,exceptions,6.0,chats,worried,annoyed,cst,no,no,yes,no,no,pakistani,M,33.0,,,South Asia
+2026-03-15,319,tech issue,paying for transfer,4.0,chats,confused,confused,company,yes,no,no,no,no,american,M,36.0,,,North America
+2026-03-15,320,sow,verification,8.0,chats,worried,annoyed,no one,no,no,yes,no,kinda,venezuelan,F,36.0,,,South America
+2026-03-15,321,address change,managing acc,5.0,chats,neutral,neutral,no one,no,no,yes,no,yes,ukrainian,M,47.0,,,Post-Soviet
+2026-03-15,322,address change,managing acc,6.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,ukrainian,M,47.0,,,Post-Soviet
+2026-03-15,323,sow,verification,3.0,chats,neutral,neutral,no one,no,no,yes,no,no,italian,M,30.0,,,Southern Europe
+2026-03-15,324,poa,verification,7.0,chats,neutral,neutral,cst,no,no,yes,no,yes,georgian,M,19.0,,,Post-Soviet
+2026-03-15,325,nta,top up status,7.0,chats,neutral,neutral,cst,no,no,yes,no,no,swedish,M,21.0,,,Northern Europe
+2026-03-15,326,address change,managing acc,16.0,chats,neutral,neutral,cst,no,no,yes,no,no,ukrainian,F,22.0,,,Post-Soviet
+2026-03-15,327,questions,how to set up,4.0,chats,neutral,neutral,cst,no,no,yes,no,yes,georgian,M,19.0,,,Post-Soviet
+2026-03-15,328,delay,transfer status,6.0,chats,impatient,neutral,company,no,no,yes,no,no,indian,M,23.0,,,South Asia
+2026-03-15,329,name mismatch,managing acc,,chats,confused,confused,cst,no,yes,yes,no,kinda,filipino,F,34.0,,,Southeast Asia
+2026-03-15,330,business,managing acc,4.0,chats,impatient,neutral,cst,no,yes,no,no,no,indian,M,30.0,,,South Asia
+2026-03-15,331,delay,verification,27.0,chats,impatient,confused,company,no,no,yes,yes,kinda,brazilian,M,49.0,,,South America
+2026-03-15,332,subscription,disputes,7.0,chats,angry,annoyed,cst,no,no,yes,no,no,south african,F,58.0,,,Sub-Saharan Africa
+2026-03-15,333,poa,verification,9.0,chats,neutral,neutral,cst,no,no,yes,no,yes,uzbek,M,33.0,,,Post-Soviet
+2026-03-15,334,fraud,duplicate acc,6.0,chats,frustrated,neutral,cst,no,no,yes,no,no,american,M,25.0,,,North America
+2026-03-15,335,poa,verification,13.0,chats,impatient,annoyed,cst,no,no,yes,no,yes,uzbek,M,33.0,,,Post-Soviet
+2026-03-15,336,uat,disputes,9.0,chats,worried,neutral,cst,no,no,yes,no,no,indian,M,37.0,,,South Asia
+2026-03-15,337,tech issue,verification,30.0,chats,confused,neutral,company,no,no,no,no,no,brazilian,F,51.0,,,South America
+2026-03-15,338,tech issue,product card,18.0,chats,confused,neutral,cst,no,no,no,no,yes,italian,M,41.0,,,Southern Europe
+2026-03-15,339,tech issue,verification,30.0,chats,confused,neutral,company,yes,no,no,no,kinda,brazilian,F,51.0,,,South America
+2026-03-16,340,sanctions,review,34.0,email,impatient,annoyed,cst,no,no,yes,no,no,spanish,F,43.0,,,Southern Europe
+2026-03-16,341,complaints,verification,,email,angry,neutral,company,no,yes,yes,no,no,indonesian,F,36.0,,,Southeast Asia
+2026-03-16,342,reescalation,refund,7.0,email,neutral,neutral,cst,no,no,yes,no,yes,paraguayan,M,26.0,,,South America
+2026-03-16,343,tech issue,ach,21.0,phones,confused,guilt,company,yes,no,yes,no,yes,canadian,M,72.0,,,North America
+2026-03-16,344,refund,deactivated,,phones,frustrated,guilt,company,yes,no,no,yes,no,romanian,F,45.0,,,Eastern Europe
+2026-03-16,345,nta,duplicate acc,3.0,phones,neutral,confused,cst,no,no,yes,no,no,spanish,M,20.0,,,Southern Europe
+2026-03-16,346,address change,managing acc,3.0,phones,neutral,confused,cst,no,yes,yes,no,kinda,indian,F,55.0,,,South Asia
+2026-03-16,347,aml,review,9.0,phones,angry,neutral,company,no,no,no,no,no,american,M,40.0,,,North America
+2026-03-16,348,questions,deactivated,15.0,phones,neutral,annoyed,cst,no,no,yes,no,yes,pakistani,M,31.0,,,South Asia
+2026-03-16,349,delay,deposit status,4.0,phones,impatient,annoyed,no one,no,no,yes,no,yes,pakistani,M,25.0,,,South Asia
+2026-03-16,350,poa,verification,22.0,phones,neutral,confused,company,no,yes,yes,no,yes,british,M,61.0,,,Western Europe
+2026-03-16,351,delay,transfer status,59.0,phones,worried,annoyed,cst,no,no,yes,no,kinda,indonesian,F,35.0,,,Southeast Asia
+2026-03-16,352,delay,refund,8.0,phones,worried,neutral,company,no,no,yes,no,kinda,indonesian,M,20.0,,,Southeast Asia
+2026-03-16,353,fraud,review,8.0,phones,frustrated,annoyed,cst,no,no,yes,no,yes,chinese,M,69.0,,,East Asia
+2026-03-16,354,fraud,review,20.0,phones,disatisfied,annoyed,cst,no,no,yes,no,yes,american,M,75.0,,,North America
+2026-03-17,355,email address,logging in,7.0,phones,frustrated,annoyed,company,yes,no,yes,no,kinda,malaysian,M,32.0,,,Southeast Asia
+2026-03-17,356,refund,deactivated,5.0,phones,worried,neutral,cst,no,no,yes,no,yes,american,M,32.0,,,North America
+2026-03-17,357,questions,how to set up,5.0,phones,confused,neutral,cst,no,no,yes,no,yes,lithuanian,M,46.0,,,Northern Europe
+2026-03-17,358,name mismatch,verification,,phones,confused,neutral,cst,no,no,yes,no,yes,caribbean,F,55.0,,,Caribbean
+2026-03-17,359,rtr,verification,14.0,phones,neutral,neutral,cst,no,yes,yes,no,kinda,moroccan,M,35.0,,,Middle East & North Africa
+2026-03-17,360,tech issue,ach,7.0,phones,neutral,dismissive,company,no,no,no,no,no,indian,M,35.0,,,South Asia
+2026-03-17,361,delay,deposit status,20.0,phones,confused,confused,no one,yes,no,no,no,no,malaysian,M,47.0,,,Southeast Asia
+2026-03-17,362,phone number,duplicate acc,7.0,phones,confused,neutral,no one,yes,no,yes,no,yes,british,M,,,,Western Europe
+2026-03-17,363,questions,ach,,phones,confused,impatient,cst,yes,no,yes,no,yes,canadian,M,83.0,,,North America
+2026-03-17,364,sow,verification,1.0,phones,frustrated,dismissive,cst,no,no,no,no,no,arab,M,28.0,,,Middle East & North Africa
+2026-03-17,365,delay,transfer status,5.0,phones,angry,neutral,company,no,no,yes,no,yes,american,M,40.0,,,North America
+2026-03-17,366,tech issue,declined transaction,9.0,phones,worried,annoyed,company,no,no,yes,no,no,georgian,M,26.0,,,Post-Soviet
+2026-03-17,367,tech issue,declined transaction,6.0,phones,confused,neutral,company,no,no,yes,no,kinda,german,M,28.0,,,Western Europe
+2026-03-17,368,tech issue,declined transaction,3.0,phones,confused,neutral,company,no,no,yes,no,kinda,french,F,27.0,,,Western Europe
+2026-03-17,369,tech issue,declined transaction,4.0,phones,confused,neutral,company,no,no,yes,no,kinda,british,M,39.0,,,Western Europe
+2026-03-17,370,email address,logging in,21.0,email,neutral,neutral,cst,no,no,yes,no,yes,kosovian,M,33.0,,,Balkans
+2026-03-17,371,statements,transfer status,5.0,email,neutral,neutral,company,no,no,yes,no,yes,brazilian,M,44.0,,,South America
+2026-03-17,372,email address,duplicate acc,1.0,email,neutral,neutral,cst,no,no,yes,no,yes,french,F,33.0,,,Western Europe
+2026-03-17,373,business,verification,6.0,email,disatisfied,neutral,company,no,yes,yes,no,kinda,indian,M,44.0,,,South Asia
+2026-03-17,374,reescalation,how to set up,,email,disatisfied,neutral,no one,yes,no,yes,no,no,australian,M,68.0,,,Oceania
+2026-03-17,375,reescalation,cancel a transfer,8.0,email,neutral,annoyed,company,no,yes,yes,no,yes,singaporean,F,22.0,,,Southeast Asia
+2026-03-17,376,email address,logging in,5.0,phones,confused,neutral,cst,no,no,yes,no,kinda,american,F,61.0,,,North America
+2026-03-17,377,reactivation,logging in,12.0,email,neutral,neutral,cst,no,no,yes,no,yes,kosovian,M,33.0,,,Balkans
+2026-03-17,378,blocklisted,transfer status,8.0,email,frustrated,neutral,cst,no,no,yes,no,no,german,M,58.0,,,Western Europe
+2026-03-17,379,reescalation,transfer status,6.0,email,neutral,confused,company,yes,no,yes,no,no,american,M,49.0,,,North America
+2026-03-17,380,tech issue,verification,16.0,email,neutral,confused,company,no,yes,yes,no,kinda,brazilian,F,57.0,,,South America
+2026-03-17,381,address change,managing acc,6.0,email,frustrated,neutral,cst,yes,no,yes,no,no,thai,M,34.0,,,Southeast Asia
+2026-03-17,382,swift,transfer status,,email,frustrated,guilt,company,yes,no,no,yes,no,montenegrin,F,46.0,,,Balkans
+2026-03-18,383,password,logging in,7.0,email,neutral,confused,cst,no,no,yes,no,kinda,ukrainian,unknown,38.0,,,Post-Soviet
+2026-03-18,384,chargeback,ach,12.0,email,neutral,annoyed,cst,no,no,yes,no,yes,bulgarian,F,38.0,,,Eastern Europe
+2026-03-18,385,delay,transfer status,7.0,email,impatient,neutral,company,no,no,yes,no,no,thai,M,41.0,,,Southeast Asia
+2026-03-18,386,delay,ach,8.0,email,disatisfied,annoyed,company,no,no,yes,no,no,american,M,40.0,,,North America
+2026-03-18,387,nta,deposit status,3.0,email,neutral,neutral,cst,no,no,yes,no,no,turkish,F,22.0,,,Middle East & North Africa
+2026-03-18,388,delay,transfer status,3.0,email,impatient,neutral,cst,no,no,yes,no,kinda,turkish,M,28.0,,,Middle East & North Africa
+2026-03-18,389,rtr,verification,,email,worried,confused,company,no,no,no,yes,kinda,ukrainian,M,21.0,,,Post-Soviet
+2026-03-18,390,logging in,duplicate acc,6.0,email,frustrated,neutral,company,yes,no,yes,no,no,pakistani,M,32.0,,,South Asia
+2026-03-18,391,rtr,verification,10.0,phones,worried,annoyed,company,no,yes,yes,no,yes,mexican,F,27.0,,,North America
+2026-03-18,392,suspended card,product card,,phones,neutral,guilt,company,yes,no,yes,no,no,canadian,M,68.0,,,North America
+2026-03-18,393,delay,transfer status,2.0,phones,neutral,confused,cst,no,no,yes,no,kinda,nigerian,M,29.0,,,Sub-Saharan Africa
+2026-03-18,394,address change,managing acc,5.0,phones,neutral,neutral,no one,no,no,yes,no,yes,new zealander,F,23.0,,,Oceania
+2026-03-18,395,complaints,verification,2.0,phones,disatisfied,neutral,company,no,no,yes,no,kinda,american,M,71.0,,,North America
+2026-03-18,396,complaints,how to set up,2.0,phones,angry,offended,cst,no,no,no,no,no,british,M,,,,Western Europe
+2026-03-18,397,phone number,logging in,7.0,phones,neutral,guilt,company,yes,no,yes,no,no,unknown,F,,,,Other / Unknown
+2026-03-18,398,logging in,ach,6.0,phones,disatisfied,annoyed,cst,no,no,yes,no,yes,canadian,M,52.0,,,North America
+2026-03-18,399,tech issue,paying for transfer,6.0,phones,confused,neutral,cst,no,no,yes,no,kinda,brazilian,F,43.0,,,South America
+2026-03-18,400,suspended card,declined transaction,6.0,phones,worried,neutral,cst,no,no,yes,no,yes,korean,F,47.0,,,East Asia
+2026-03-18,401,total service,how to set up,6.0,phones,confused,neutral,no one,no,yes,yes,no,yes,mexican,M,38.0,,,North America
+2026-03-18,402,total service,deactivated,2.0,phones,worried,guilt,company,no,yes,yes,no,yes,american,F,75.0,,,North America
+2026-03-18,403,questions,fraud,6.0,phones,worried,neutral,cst,no,no,yes,no,yes,new zealander,F,22.0,,,Oceania
+2026-03-19,404,questions,transfer status,25.0,chats,neutral,confused,cst,no,no,yes,no,yes,lithuanian,M,40.0,,,Northern Europe
+2026-03-19,405,blocklisted,deposit status,15.0,chats,frustrated,dismissive,cst,no,no,yes,no,kinda,brazilian,F,38.0,,,South America
+2026-03-19,406,address change,verification,15.0,chats,impatient,annoyed,cst,no,no,no,no,no,colombian,M,18.0,,,South America
+2026-03-19,407,sow,refund,20.0,chats,frustrated,annoyed,cst,no,yes,yes,no,kinda,turkish,F,27.0,,,Middle East & North Africa
+2026-03-19,408,questions,duplicate acc,8.0,chats,neutral,neutral,cst,no,no,yes,no,yes,malaysian,M,24.0,,,Southeast Asia
+2026-03-19,409,uat,disputes,35.0,chats,neutral,annoyed,no one,yes,yes,yes,no,yes,brazilian,M,35.0,,,South America
+2026-03-19,410,address change,managing acc,3.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,singaporean,F,29.0,,,Southeast Asia
+2026-03-19,411,questions,disputes,3.0,chats,neutral,neutral,no one,no,no,yes,no,yes,brazilian,F,55.0,,,South America
+2026-03-19,412,delay,deposit status,18.0,chats,impatient,confused,cst,no,no,yes,no,kinda,romanian,F,28.0,,,Eastern Europe
+2026-03-19,413,address change,managing acc,6.0,chats,neutral,neutral,company,no,yes,yes,no,yes,ukrainian,F,37.0,,,Post-Soviet
+2026-03-19,414,tech issue,declined transaction,14.0,chats,impatient,annoyed,cst,no,no,no,no,no,colombian,M,18.0,,,South America
+2026-03-19,415,uat,product card,23.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,portuguese,M,30.0,,,Southern Europe
+2026-03-19,416,sanctions,deposit status,13.0,chats,worried,neutral,company,no,no,yes,no,no,arab,M,27.0,,,Middle East & North Africa
+2026-03-19,417,tech issue,verification,10.0,chats,confused,neutral,company,no,no,no,no,kinda,malaysian,M,33.0,,,Southeast Asia
+2026-03-19,418,statements,how to set up,6.0,chats,neutral,neutral,company,no,no,yes,no,kinda,estonian,M,29.0,,,Northern Europe
+2026-03-19,419,appeal,deactivated,12.0,chats,disatisfied,neutral,cst,no,no,yes,no,no,venezuelan,F,26.0,,,South America
+2026-03-19,420,rfi,review,4.0,email,impatient,neutral,cst,no,no,yes,no,kinda,brazilian,M,53.0,,,South America
+2026-03-19,421,appeal,deactivated,5.0,email,disatisfied,neutral,cst,no,no,yes,no,kinda,ecuadorian,M,32.0,,,South America
+2026-03-19,422,swift,refund,7.0,email,frustrated,guilt,no one,no,no,no,no,no,tunisian,M,24.0,,,Middle East & North Africa
+2026-03-19,423,password,product card,6.0,email,confused,neutral,cst,no,no,yes,no,yes,brazilian,F,38.0,,,South America
+2026-03-19,424,questions,how to set up,6.0,email,confused,neutral,cst,no,no,yes,no,yes,ukrainian,F,73.0,,,Post-Soviet
+2026-03-19,425,delay,transfer status,8.0,email,frustrated,neutral,company,no,no,yes,no,kinda,slovenian,M,65.0,,,Balkans
+2026-03-19,426,scam,fraud,,email,impatient,dismissive,cst,no,no,yes,yes,kinda,brazilian,F,65.0,,,South America
+2026-03-19,427,questions,cancel a transfer,38.0,email,confused,confused,company,yes,no,no,yes,kinda,british,F,50.0,,,Western Europe
+2026-03-19,428,questions,cancel a transfer,3.0,email,angry,confused,company,yes,no,no,no,no,australian,M,29.0,,,Oceania
+2026-03-19,429,reescalation,verification,15.0,email,frustrated,neutral,company,yes,no,no,no,no,thai,M,31.0,,,Southeast Asia
+2026-03-22,430,scam,fraud,8.0,chats,neutral,dismissive,cst,no,no,yes,no,yes,tunisian,F,35.0,,,Middle East & North Africa
+2026-03-22,431,address change,managing acc,9.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,israeli,M,49.0,,,Middle East & North Africa
+2026-03-22,432,delay,refund,16.0,chats,impatient,offended,cst,no,no,yes,no,yes,arab,M,20.0,,,Middle East & North Africa
+2026-03-22,433,delay,product card,8.0,chats,frustrated,neutral,company,no,no,yes,no,kinda,russian,F,43.0,,,Post-Soviet
+2026-03-22,434,scam,fraud,6.0,chats,neutral,neutral,cst,no,no,yes,no,yes,nigerian,M,25.0,,,Sub-Saharan Africa
+2026-03-22,435,questions,managing acc,8.0,chats,neutral,annoyed,cst,no,no,yes,no,no,brazilian,F,49.0,,,South America
+2026-03-22,436,address change,managing acc,7.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,bangladeshi,M,34.0,,,South Asia
+2026-03-22,437,email address,duplicate acc,11.0,chats,neutral,neutral,cst,no,no,yes,no,yes,syrian,M,31.0,,,Middle East & North Africa
+2026-03-22,438,questions,get acc details,16.0,chats,neutral,neutral,cst,no,no,yes,no,yes,romanian,M,42.0,,,Eastern Europe
+2026-03-22,439,questions,verification,9.0,chats,neutral,neutral,cst,no,no,yes,no,yes,japanese,F,52.0,,,East Asia
+2026-03-22,440,appeal,duplicate acc,15.0,chats,neutral,confused,company,no,no,yes,no,yes,vietnamese,F,24.0,,,Southeast Asia
+2026-03-22,441,questions,declined transaction,,chats,impatient,annoyed,cst,no,no,yes,no,yes,austrian,M,67.0,,,Western Europe
+2026-03-22,442,fraud,deactivated,27.0,email,neutral,neutral,company,no,no,yes,yes,yes,colombian,M,30.0,,,South America
+2026-03-22,443,swift,transfer status,5.0,email,neutral,neutral,no one,no,no,yes,no,yes,arab,F,54.0,,,Middle East & North Africa
+2026-03-22,444,questions,exceptions,,email,angry,neutral,cst,yes,no,no,no,no,canadian,F,70.0,,,North America
+2026-03-22,445,tech issue,refund,10.0,email,frustrated,confused,company,no,no,no,no,kinda,hungarian,M,55.0,,,Eastern Europe
+2026-03-23,446,fraud,deactivated,35.0,email,confused,neutral,company,no,no,yes,yes,yes,colombian,M,30.0,,,South America
+2026-03-23,447,delay,transfer status,9.0,email,impatient,neutral,company,no,no,yes,no,no,indian,M,39.0,,,South Asia
+2026-03-23,448,fraud,deactivated,16.0,email,neutral,frustrated,company,yes,no,no,yes,yes,colombian,M,30.0,,,South America
+2026-03-23,449,questions,exceptions,8.0,email,neutral,neutral,cst,no,no,yes,no,yes,british,M,85.0,,,Western Europe
+2026-03-23,450,tech issue,logging in,,phones,confused,frustrated,company,no,no,yes,no,no,portuguese,F,80.0,,,Southern Europe
+2026-03-23,451,swift,transfer status,11.0,phones,neutral,guilt,company,no,yes,yes,no,kinda,british,F,69.0,,,Western Europe
+2026-03-23,452,delay,top up status,,phones,confused,dismissive,cst,no,no,yes,no,kinda,british,F,67.0,,,Western Europe
+2026-03-23,453,tech issue,deactivated,5.0,phones,neutral,neutral,company,no,no,yes,no,yes,romanian,M,31.0,,,Eastern Europe
+2026-03-23,454,tech issue,logging in,3.0,phones,confused,neutral,cst,no,no,yes,no,yes,american,M,66.0,,,North America
+2026-03-23,455,questions,transfer status,4.0,phones,neutral,neutral,cst,no,no,yes,no,kinda,turkish,F,33.0,,,Middle East & North Africa
+2026-03-23,456,tech issue,ach,15.0,phones,confused,confused,company,yes,no,no,no,no,canadian,M,34.0,,,North America
+2026-03-23,457,questions,how to set up,,phones,confused,frustrated,cst,no,no,yes,no,yes,indian,F,47.0,,,South Asia
+2026-03-23,458,logging in,duplicate acc,6.0,phones,neutral,dismissive,cst,yes,no,yes,no,yes,indian,F,35.0,,,South Asia
+2026-03-23,459,password,logging in,4.0,phones,angry,dismissive,cst,yes,no,yes,no,no,unknown,F,,,,Other / Unknown
+2026-03-23,460,tech issue,ach,22.0,phones,frustrated,frustrated,company,no,no,yes,no,yes,canadian,M,59.0,,,North America
+2026-03-23,461,tech issue,paying for transfer,8.0,phones,neutral,neutral,no one,no,no,yes,no,kinda,american,M,23.0,,,North America
+2026-03-23,462,email address,duplicate acc,2.0,phones,confused,neutral,cst,no,no,yes,no,yes,american,M,19.0,,,North America
+2026-03-23,463,rfi,transfer status,9.0,phones,offended,annoyed,cst,no,no,yes,no,yes,mexican,F,48.0,,,North America
+2026-03-23,464,delay,ach,2.0,phones,neutral,neutral,company,no,no,yes,no,kinda,american,F,55.0,,,North America
+2026-03-24,465,nta,verification,3.0,chats,thankful,neutral,cst,no,no,yes,no,kinda,tunisian,M,29.0,,,Middle East & North Africa
+2026-03-24,466,delay,deposit status,6.0,chats,impatient,neutral,company,no,no,yes,no,no,brazilian,F,19.0,,,South America
+2026-03-24,467,questions,get acc details,7.0,chats,neutral,dismissive,cst,no,no,yes,no,no,indian,M,37.0,,,South Asia
+2026-03-24,468,delay,transfer status,,chats,angry,annoyed,company,no,yes,yes,no,no,indonesian,M,23.0,,,Southeast Asia
+2026-03-24,469,questions,transfer status,10.0,chats,neutral,neutral,cst,no,no,yes,no,yes,arab,M,39.0,,,Middle East & North Africa
+2026-03-24,470,questions,deposit status,6.0,chats,worried,neutral,cst,no,no,yes,no,yes,pakistani,M,33.0,,,South Asia
+2026-03-24,471,fraud,review,9.0,phones,worried,annoyed,cst,no,no,yes,no,kinda,indian,M,72.0,,,South Asia
+2026-03-24,472,delay,product card,5.0,phones,neutral,neutral,company,no,no,yes,no,yes,british,M,18.0,,,Western Europe
+2026-03-24,473,delay,deposit status,9.0,phones,neutral,neutral,company,no,no,yes,no,yes,canadian,M,56.0,,,North America
+2026-03-24,474,questions,declined transaction,10.0,phones,neutral,neutral,cst,no,no,yes,no,yes,american,F,78.0,,,North America
+2026-03-24,475,name mismatch,managing acc,5.0,phones,neutral,neutral,no one,no,no,yes,no,yes,american,F,33.0,,,North America
+2026-03-24,476,delay,ach,8.0,phones,neutral,neutral,company,no,no,yes,no,kinda,filipino,F,50.0,,,Southeast Asia
+2026-03-24,477,fraud,review,2.0,phones,disatisfied,dismissive,company,yes,no,no,no,no,african,F,19.0,,,Other / Unknown
+2026-03-24,478,phone number,logging in,3.0,phones,neutral,dismissive,cst,no,no,yes,no,yes,unknown,M,,,,Other / Unknown
+2026-03-24,479,questions,acc creation,10.0,phones,neutral,confused,company,no,no,no,no,no,indian,M,,,,South Asia
+2026-03-25,480,questions,product card,,chats,neutral,neutral,cst,no,no,yes,no,yes,brazilian,M,47.0,,,South America
+2026-03-25,481,statements,refund,18.0,chats,neutral,confused,company,yes,no,no,no,kinda,arab,M,19.0,,,Middle East & North Africa
+2026-03-25,482,questions,declined transaction,4.0,chats,frustrated,annoyed,cst,no,no,yes,no,yes,american,M,61.0,,,North America
+2026-03-25,483,statements,transfer status,5.0,chats,neutral,neutral,company,no,no,yes,no,yes,polish,M,27.0,,,Eastern Europe
+2026-03-25,484,email address,duplicate acc,13.0,chats,frustrated,neutral,cst,no,no,yes,no,yes,albanian,F,25.0,,,Balkans
+2026-03-25,485,address change,managing acc,13.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,indian,F,30.0,,,South Asia
+2026-03-25,486,rfi,transfer status,7.0,chats,neutral,neutral,cst,no,no,yes,no,yes,pakistani,M,34.0,,,South Asia
+2026-03-25,487,delay,deposit status,9.0,chats,neutral,neutral,cst,no,no,yes,no,no,new zealander,F,47.0,,,Oceania
+2026-03-25,488,address change,managing acc,12.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,ukrainian,M,20.0,,,Post-Soviet
+2026-03-25,489,tech issue,product card,16.0,chats,neutral,neutral,company,no,no,yes,yes,yes,brazilian,M,42.0,,,South America
+2026-03-25,490,questions,referrals,10.0,email,impatient,neutral,cst,no,no,yes,yes,yes,arab,F,27.0,,,Middle East & North Africa
+2026-03-25,491,address change,managing acc,5.0,email,neutral,neutral,no one,no,no,yes,no,yes,african,M,32.0,,,Other / Unknown
+2026-03-25,492,sanctions,transfer status,4.0,email,neutral,neutral,cst,no,no,yes,no,yes,czech,M,43.0,,,Eastern Europe
+2026-03-25,493,reactivation,duplicate acc,5.0,email,neutral,neutral,cst,no,no,yes,no,yes,bangladeshi,M,21.0,,,South Asia
+2026-03-25,494,poa,managing acc,5.0,email,confused,annoyed,no one,no,no,yes,no,yes,african,M,32.0,,,Other / Unknown
+2026-03-25,495,delay,transfer status,19.0,email,neutral,confused,cst,no,no,yes,no,yes,indian,M,38.0,,,South Asia
+2026-03-25,496,delay,refund,4.0,email,neutral,neutral,company,no,no,yes,no,kinda,brazilian,F,63.0,,,South America
+2026-03-25,497,questions,cancel a transfer,16.0,email,neutral,confused,company,yes,no,no,no,no,british,M,38.0,,,Western Europe
+2026-03-25,498,complaints,verification,10.0,email,angry,confused,company,yes,no,no,yes,no,australian,M,38.0,,,Oceania
+2026-03-26,499,business,managing acc,2.0,email,neutral,neutral,no one,no,yes,yes,no,yes,australian,M,37.0,,,Oceania
+2026-03-26,500,email address,duplicate acc,5.0,email,angry,confused,cst,yes,no,yes,no,no,chinese,M,44.0,,,East Asia
+2026-03-26,501,scam,fraud,,email,neutral,neutral,cst,no,yes,yes,no,yes,arab,M,19.0,,,Middle East & North Africa
+2026-03-26,502,delay,deposit status,6.0,email,disatisfied,guilt,company,no,no,yes,no,no,arab,M,32.0,,,Middle East & North Africa
+2026-03-26,503,sow,declined transaction,7.0,email,neutral,neutral,company,no,no,yes,no,yes,bosnian,F,32.0,,,Balkans
+2026-03-26,504,sanctions,transfer status,4.0,phones,neutral,annoyed,cst,no,no,yes,no,yes,sri lankan,M,34.0,,,South Asia
+2026-03-26,505,nta,deactivated,,phones,neutral,neutral,cst,no,no,yes,no,no,nigerian,F,25.0,,,Sub-Saharan Africa
+2026-03-26,506,phone number,logging in,5.0,phones,neutral,neutral,company,yes,no,yes,no,yes,american,M,28.0,,,North America
+2026-03-26,507,tech issue,paying for transfer,,phones,confused,frustrated,company,no,yes,yes,no,yes,italian,M,71.0,,,Southern Europe
+2026-03-26,508,questions,how to set up,,phones,neutral,neutral,cst,no,no,yes,no,yes,canadian,M,59.0,,,North America
+2026-03-26,509,tech issue,ach,13.0,phones,confused,neutral,company,no,no,yes,no,kinda,mexican,M,43.0,,,North America
+2026-03-26,510,questions,paying for transfer,3.0,phones,worried,neutral,no one,no,no,yes,no,yes,american,M,56.0,,,North America
+2026-03-26,511,aml,transfer status,21.0,phones,impatient,guilt,company,no,no,yes,yes,no,american,F,45.0,,,North America
+2026-03-26,512,reactivation,logging in,25.0,phones,thankful,neutral,cst,no,no,yes,no,yes,argentinian,F,26.0,,,South America
+2026-03-26,513,rfi,transfer status,,phones,impatient,annoyed,company,no,no,no,yes,no,mexican,M,36.0,,,North America
+2026-03-26,514,poa,verification,5.0,phones,offended,annoyed,cst,no,no,yes,no,no,australian,M,61.0,,,Oceania
+2026-03-26,515,sanctions,product card,14.0,phones,neutral,confused,company,no,yes,no,no,kinda,malaysian,F,59.0,,,Southeast Asia
+2026-03-26,516,tech issue,ach,,phones,disatisfied,annoyed,no one,no,no,yes,no,kinda,canadian,F,40.0,,,North America
+2026-03-29,517,reactivation,duplicate acc,4.0,email,worried,annoyed,cst,no,no,yes,no,yes,indian,M,23.0,,,South Asia
+2026-03-29,518,sanctions,cancel a transfer,6.0,email,neutral,neutral,cst,no,no,yes,no,yes,indian,M,26.0,,,South Asia
+2026-03-29,519,appeal,deactivated,5.0,email,neutral,dismissive,cst,no,no,yes,no,no,african,F,26.0,,,Other / Unknown
+2026-03-29,520,refund,transfer status,7.0,email,neutral,neutral,cst,no,no,yes,no,yes,german,M,26.0,,,Western Europe
+2026-03-29,521,nta,deactivated,3.0,email,neutral,neutral,no one,no,no,yes,no,yes,austrian,M,61.0,,,Western Europe
+2026-03-29,522,fraud,review,,email,impatient,dismissive,company,no,no,yes,no,yes,romanian,M,36.0,,,Eastern Europe
+2026-03-29,523,swift,transfer status,22.0,email,neutral,neutral,company,no,no,yes,no,yes,nigerian,M,30.0,,,Sub-Saharan Africa
+2026-03-29,524,tech issue,transfer status,4.0,email,neutral,neutral,no one,no,no,yes,no,yes,german,M,61.0,,,Western Europe
+2026-03-29,525,phone number,duplicate acc,6.0,email,neutral,neutral,no one,no,no,yes,no,yes,filipino,F,31.0,,,Southeast Asia
+2026-03-29,526,complaints,deactivated,8.0,email,neutral,neutral,cst,yes,no,yes,no,no,german,F,,,,Western Europe
+2026-03-29,527,email address,duplicate acc,5.0,email,neutral,neutral,cst,no,no,yes,no,yes,ukrainian,M,47.0,,,Post-Soviet
+2026-03-29,528,uat,disputes,12.0,phones,worried,neutral,cst,no,yes,yes,no,yes,british,F,30.0,,,Western Europe
+2026-03-29,529,email address,logging in,,phones,confused,neutral,cst,yes,no,yes,no,yes,indian,F,84.0,,,South Asia
+2026-03-29,530,questions,ach,6.0,phones,neutral,neutral,cst,no,no,yes,no,yes,american,M,82.0,,,North America
+2026-03-29,531,ccy specific,transfer status,6.0,phones,worried,neutral,cst,yes,no,yes,no,yes,canadian,F,44.0,,,North America
+2026-03-29,532,email address,logging in,7.0,phones,neutral,neutral,cst,yes,no,yes,no,yes,arab,M,32.0,,,Middle East & North Africa
+2026-03-29,533,uat,disputes,12.0,phones,neutral,neutral,cst,no,yes,yes,no,yes,american,M,19.0,,,North America
+2026-03-29,534,ato,fraud,5.0,phones,neutral,guilt,company,yes,no,yes,no,yes,new zealander,M,43.0,,,Oceania
+2026-03-29,535,tech issue,ach,16.0,phones,confused,neutral,no one,no,no,yes,no,no,canadian,M,68.0,,,North America
+2026-03-30,536,delay,deposit status,4.0,email,neutral,neutral,company,no,no,yes,no,yes,romanian,M,48.0,,,Eastern Europe
+2026-03-30,537,tech issue,ach,,email,confused,neutral,company,no,no,yes,no,yes,american,M,76.0,,,North America
+2026-03-30,538,uat,direct debits,15.0,email,confused,neutral,cst,no,no,yes,no,yes,indian,M,29.0,,,South Asia
+2026-03-30,539,phone number,logging in,6.0,email,neutral,neutral,cst,no,no,yes,no,yes,turkish,M,32.0,,,Middle East & North Africa
+2026-03-30,540,reactivation,how to set up,10.0,email,neutral,neutral,cst,no,no,yes,no,yes,russian,F,28.0,,,Post-Soviet
+2026-03-30,541,fraud,product card,7.0,email,impatient,neutral,no one,no,no,yes,no,yes,malaysian,F,55.0,,,Southeast Asia
+2026-03-30,542,tech issue,deactivated,17.0,email,neutral,guilt,company,no,no,no,no,yes,singaporean,F,35.0,,,Southeast Asia
+2026-03-30,543,delay,referrals,3.0,email,neutral,neutral,company,no,no,yes,no,kinda,chinese,F,31.0,,,East Asia
+2026-03-30,544,ccy specific,deposit status,25.0,chats,confused,confused,no one,no,no,yes,yes,yes,brazilian,M,34.0,,,South America
+2026-03-30,545,questions,hvt,11.0,chats,neutral,neutral,no one,no,no,yes,no,yes,bulgarian,M,48.0,,,Eastern Europe
+2026-03-30,546,address change,managing acc,8.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,french,F,33.0,,,Western Europe
+2026-03-30,547,tech issue,transfer status,35.0,chats,confused,annoyed,cst,no,no,yes,yes,yes,indonesian,F,32.0,,,Southeast Asia
+2026-03-30,548,tech issue,declined transaction,,phones,worried,annoyed,no one,no,no,yes,no,kinda,german,F,67.0,,,Western Europe
+2026-03-30,549,delay,ach,,phones,frustrated,annoyed,cst,no,no,yes,no,kinda,chilean,F,52.0,,,South America
+2026-03-30,550,phone number,logging in,3.0,phones,neutral,neutral,cst,yes,no,yes,no,kinda,indian,M,,,,South Asia
+2026-03-30,551,questions,paying for transfer,,phones,confused,frustrated,cst,no,no,no,no,no,spanish,M,40.0,,,Southern Europe
+2026-03-30,552,fraud,review,,phones,frustrated,guilt,company,yes,no,no,no,kinda,canadian,M,24.0,,,North America
+2026-03-30,553,phone number,ach,,phones,angry,frustrated,cst,no,no,yes,no,yes,canadian,M,84.0,,,North America
+2026-03-31,554,questions,declined transaction,11.0,email,neutral,neutral,cst,no,no,yes,no,kinda,hungarian,F,46.0,,,Eastern Europe
+2026-03-31,555,refund,edit transfer,14.0,email,neutral,neutral,cst,no,no,yes,no,yes,german,M,53.0,,,Western Europe
+2026-03-31,556,questions,recipient asking,4.0,email,neutral,neutral,cst,no,no,yes,no,yes,american,M,20.0,,,North America
+2026-03-31,557,reescalation,edit transfer,4.0,email,worried,neutral,cst,no,yes,yes,no,yes,german,M,53.0,,,Western Europe
+2026-03-31,558,reescalation,edit transfer,1.0,email,worried,neutral,cst,no,no,yes,no,yes,german,M,53.0,,,Western Europe
+2026-03-31,559,nta,fees,2.0,email,thankful,neutral,company,no,no,no,no,kinda,japanese,M,49.0,,,East Asia
+2026-03-31,560,tech issue,deposit status,26.0,email,neutral,confused,no one,no,no,yes,yes,kinda,british,M,60.0,,,Western Europe
+2026-03-31,561,name mismatch,transfer status,11.0,email,frustrated,neutral,company,no,yes,no,no,yes,mexican,M,23.0,,,North America
+2026-03-31,562,name mismatch,verification,29.0,email,neutral,confused,cst,no,no,yes,no,yes,german,M,40.0,,,Western Europe
+2026-03-31,563,nta,deposit status,4.0,email,neutral,confused,no one,no,no,yes,yes,kinda,british,M,60.0,,,Western Europe
+2026-03-31,564,tech issue,verification,,email,frustrated,guilt,company,no,no,yes,no,no,austrian,F,44.0,,,Western Europe
+2026-03-31,565,tech issue,verification,,email,frustrated,guilt,company,no,no,yes,no,no,austrian,F,44.0,,,Western Europe
+2026-03-31,566,nta,transfer status,,chats,confused,annoyed,company,no,no,yes,no,no,brazilian,M,50.0,,,South America
+2026-03-31,567,sow,review,10.0,chats,frustrated,neutral,cst,no,no,yes,no,kinda,lithuanian,F,31.0,,,Northern Europe
+2026-03-31,568,address change,managing acc,7.0,chats,impatient,annoyed,cst,no,no,yes,no,yes,indian,M,42.0,,,South Asia
+2026-03-31,569,ccy specific,verification,10.0,chats,neutral,guilt,company,no,no,yes,no,yes,brazilian,F,54.0,,,South America
+2026-03-31,570,delay,cancel a transfer,8.0,chats,impatient,neutral,cst,no,no,yes,no,kinda,thai,F,46.0,,,Southeast Asia
+2026-03-31,571,name mismatch,verification,,chats,neutral,neutral,cst,no,yes,yes,no,yes,algerian,F,47.0,,,Middle East & North Africa
+2026-03-31,572,name mismatch,verification,,chats,impatient,neutral,cst,no,yes,yes,no,yes,algerian,F,47.0,,,Middle East & North Africa
+2026-03-31,573,delay,deposit status,23.0,chats,neutral,neutral,cst,no,no,yes,no,kinda,canadian,M,58.0,,,North America
+2026-03-31,574,address change,managing acc,8.0,chats,impatient,neutral,cst,no,no,yes,no,yes,arab,M,21.0,,,Middle East & North Africa
+2026-04-01,575,rfi,cancel a transfer,7.0,email,impatient,annoyed,cst,no,no,yes,no,yes,turkish,M,24.0,,,Middle East & North Africa
+2026-04-01,576,reescalation,fraud,2.0,email,neutral,neutral,company,no,yes,yes,no,no,indian,M,72.0,,,South Asia
+2026-04-01,577,tech issue,how to set up,12.0,email,neutral,confused,cst,no,no,no,no,no,indian,F,29.0,,,South Asia
+2026-04-01,578,email address,logging in,5.0,email,neutral,neutral,cst,no,no,yes,no,yes,estonian,F,45.0,,,Northern Europe
+2026-04-01,579,tech issue,how to set up,12.0,email,neutral,confused,cst,no,no,no,no,no,indian,F,29.0,,,South Asia
+2026-04-01,580,questions,edit transfer,22.0,email,neutral,neutral,cst,no,no,yes,no,yes,venezuelan,M,32.0,,,South America
+2026-04-01,581,limits,how to set up,12.0,email,neutral,confused,cst,no,no,yes,no,kinda,ukrainian,M,36.0,,,Post-Soviet
+2026-04-01,582,address change,how to set up,3.0,email,neutral,neutral,no one,no,yes,yes,no,yes,american,M,29.0,,,North America
+2026-04-01,583,name mismatch,transfer status,5.0,email,impatient,neutral,cst,no,no,yes,no,yes,german,M,58.0,,,Western Europe
+2026-04-01,584,reactivation,fraud,,email,neutral,neutral,no one,no,no,yes,no,yes,filipino,M,27.0,,,Southeast Asia
+2026-04-01,585,questions,edit transfer,2.0,email,thankful,neutral,cst,no,yes,yes,no,yes,venezuelan,M,32.0,,,South America
+2026-04-01,586,rfi,cancel a transfer,,email,impatient,annoyed,cst,no,yes,yes,no,yes,turkish,M,24.0,,,Middle East & North Africa
+2026-04-01,587,delay,top up status,7.0,email,worried,neutral,cst,no,no,yes,no,yes,british,M,32.0,,,Western Europe
+2026-04-01,588,tech issue,edit transfer,5.0,email,neutral,neutral,company,no,no,yes,no,yes,pakistani,M,40.0,,,South Asia
+2026-04-01,589,delay,recipient asking,6.0,email,impatient,neutral,company,no,no,yes,no,kinda,pakistani,M,40.0,,,South Asia
+2026-04-01,590,delay,refund,5.0,email,frustrated,neutral,company,no,no,yes,no,no,russian,M,50.0,,,Post-Soviet
+2026-04-01,591,uat,fraud,3.0,email,worried,neutral,no one,no,yes,yes,no,kinda,turkish,F,51.0,,,Middle East & North Africa
+2026-04-01,592,fraud,review,17.0,phones,frustrated,guilt,company,yes,no,no,yes,kinda,british,M,67.0,,,Western Europe
+2026-04-01,593,questions,how to set up,7.0,phones,confused,neutral,cst,no,no,yes,no,yes,canadian,F,22.0,,,North America
+2026-04-01,594,sanctions,review,7.0,phones,frustrated,neutral,company,no,no,yes,no,yes,american,M,54.0,,,North America
+2026-04-01,595,questions,edit transfer,8.0,phones,worried,neutral,cst,no,no,yes,no,yes,caribbean,M,33.0,,,Caribbean
+2026-04-01,596,delay,refund,12.0,phones,frustrated,guilt,company,yes,no,no,no,no,arab,M,36.0,,,Middle East & North Africa
+2026-04-01,597,delay,refund,11.0,phones,confused,neutral,company,no,no,yes,no,kinda,malaysian,M,37.0,,,Southeast Asia
+2026-04-01,598,phone number,logging in,20.0,phones,neutral,neutral,cst,no,no,yes,no,yes,german,M,29.0,,,Western Europe
+2026-04-01,599,fraud,review,,phones,angry,neutral,company,no,yes,yes,no,kinda,british,F,40.0,uk,,Western Europe
+2026-04-01,600,fraud,declined transaction,9.0,phones,frustrated,neutral,company,no,no,yes,no,yes,american,M,35.0,usa,,North America
+2026-04-01,601,questions,paying for transfer,,phones,confused,neutral,cst,no,no,yes,no,yes,canadian,M,70.0,canada,,North America
+2026-04-01,602,questions,product card,,phones,confused,confused,company,yes,no,yes,no,yes,canadian,M,73.0,canada,,North America
+2026-04-01,603,questions,how to set up,,phones,confused,frustrated,cst,no,no,yes,no,yes,korean,F,65.0,canada,,East Asia
+2026-04-01,604,address change,managing acc,9.0,phones,neutral,annoyed,company,no,no,no,no,yes,indian,M,39.0,czech republic,,South Asia
+2026-04-02,605,delay,transfer status,7.0,email,neutral,neutral,company,no,no,yes,no,kinda,african,F,53.0,liechtenstein,,Other / Unknown
+2026-04-02,606,questions,exceptions,7.0,email,neutral,neutral,cst,no,no,yes,no,yes,italian,F,47.0,switzerland,,Southern Europe
+2026-04-02,607,complaints,transfer status,14.0,email,angry,neutral,cst,yes,no,yes,no,no,romanian,M,42.0,uk,,Eastern Europe
+2026-04-02,608,tech issue,fraud,,email,neutral,neutral,company,no,no,yes,no,yes,french,F,26.0,france,,Western Europe
+2026-04-02,609,delay,transfer status,16.0,email,neutral,guilt,company,no,no,yes,no,kinda,chinese,M,20.0,uk,,East Asia
+2026-04-02,610,nta,disputes,5.0,email,neutral,confused,cst,no,no,no,no,no,latin,M,70.0,germany,,Other / Unknown
+2026-04-02,611,ato,logging in,,email,worried,guilt,company,yes,no,no,no,no,british,F,25.0,colombia,,Western Europe
+2026-04-02,612,reactivation,duplicate acc,5.0,email,neutral,neutral,cst,no,no,yes,no,yes,arab,M,21.0,canada,,Middle East & North Africa
+2026-04-02,613,questions,fees,10.0,email,confused,neutral,cst,no,no,yes,no,yes,german,M,67.0,switzerland,,Western Europe
+2026-04-02,614,rfi,transfer status,3.0,phones,neutral,neutral,cst,no,no,yes,no,yes,indian,M,30.0,italy,,South Asia
+2026-04-02,615,refund,transfer status,11.0,chats,angry,neutral,no one,yes,no,yes,no,yes,brazilian,F,20.0,uk,,South America
+2026-04-02,616,questions,verification,30.0,chats,neutral,impatient,cst,no,no,yes,no,yes,ukrainian,M,30.0,usa,,Post-Soviet
+2026-04-02,617,subscription,disputes,30.0,chats,worried,annoyed,no one,no,yes,yes,no,yes,brazilian,F,31.0,usa,,South America
+2026-04-02,618,questions,deactivated,,chats,confused,annoyed,cst,no,no,yes,no,yes,british,M,70.0,uk,,Western Europe
+2026-04-05,619,phone number,2fa,5.0,phones,neutral,neutral,no one,yes,no,yes,no,yes,bulgarian,F,70.0,bulgaria,,Eastern Europe
+2026-04-05,620,tech issue,duplicate acc,10.0,phones,neutral,annoyed,company,no,no,yes,no,kinda,indian,M,38.0,,,South Asia
+2026-04-05,621,delay,refund,6.0,phones,neutral,neutral,cst,no,no,yes,no,kinda,nigerian,M,32.0,uk,,Sub-Saharan Africa
+2026-04-05,622,delay,refund,6.0,phones,neutral,neutral,no one,no,no,yes,no,yes,american,M,27.0,usa,,North America
+2026-04-05,623,statements,transfer status,10.0,phones,neutral,neutral,company,no,yes,yes,no,yes,mexican,M,31.0,mexico,,North America
+2026-04-05,624,tech issue,recipients,,phones,neutral,neutral,company,no,no,yes,no,yes,malaysian,M,57.0,usa,,Southeast Asia
+2026-04-05,625,poa,verification,2.0,phones,neutral,neutral,cst,no,no,yes,no,yes,indonesian,M,35.0,malaysia,,Southeast Asia
+2026-04-05,626,tech issue,logging in,2.0,phones,neutral,neutral,cst,no,no,no,no,kinda,british,M,78.0,uk,,Western Europe
+2026-04-05,627,tech issue,ach,30.0,phones,frustrated,annoyed,cst,yes,no,no,no,no,canadian,M,60.0,canada,,North America
+2026-04-05,628,swift,fees,5.0,phones,confused,neutral,cst,no,no,yes,no,yes,nigerian,M,58.0,uk,,Sub-Saharan Africa
+2026-04-05,629,phone number,logging in,1.0,phones,neutral,neutral,cst,yes,no,yes,no,yes,unknown,M,,,,Other / Unknown
+2026-04-05,630,scam,how to set up,5.0,phones,neutral,guilt,cst,no,no,yes,no,no,malaysian,F,20.0,malaysia,,Southeast Asia
+2026-04-05,631,email address,duplicate acc,2.0,phones,neutral,neutral,cst,yes,no,yes,no,yes,unknown,F,32.0,switzerland,,Other / Unknown
+2026-04-05,632,questions,paying for transfer,2.0,phones,confused,neutral,cst,no,no,yes,no,yes,canadian,M,67.0,canada,,North America
+2026-04-05,633,questions,paying for transfer,,phones,worried,annoyed,cst,no,no,yes,no,yes,american,F,64.0,usa,,North America
+2026-04-05,634,business,duplicate acc,1.0,email,neutral,neutral,cst,no,yes,yes,no,yes,american,F,52.0,usa,,North America
+2026-04-05,635,fraud,disputes,8.0,phones,worried,annoyed,no one,no,yes,yes,no,yes,canadian,M,40.0,canada,,North America
+2026-04-05,636,phone number,logging in,8.0,phones,neutral,confused,cst,yes,no,no,no,kinda,american,M,45.0,usa,,North America
+2026-04-05,637,phone number,logging in,8.0,phones,neutral,neutral,cst,no,no,yes,no,yes,british,M,29.0,canada,,Western Europe
+2026-04-05,638,tech issue,paying for transfer,8.0,phones,neutral,neutral,company,no,no,yes,no,yes,canadian,M,,canada,,North America
+2026-04-06,639,sanctions,review,6.0,email,impatient,neutral,cst,no,no,yes,no,yes,indian,M,29.0,uk,,South Asia
+2026-04-06,640,sanctions,review,5.0,email,worried,annoyed,cst,no,no,yes,no,yes,indian,M,29.0,uk,,South Asia
+2026-04-06,641,sanctions,review,3.0,email,neutral,neutral,cst,no,no,yes,no,yes,indian,M,29.0,uk,,South Asia
+2026-04-06,642,nta,review,2.0,email,thankful,neutral,cst,no,no,yes,no,yes,indian,M,29.0,uk,,South Asia
+2026-04-06,643,phone number,logging in,4.0,email,neutral,neutral,cst,no,no,yes,no,yes,palestinian,M,29.0,greece,,Middle East & North Africa
+2026-04-06,644,questions,hvt,6.0,phones,neutral,neutral,no one,no,no,yes,no,yes,unknown,M,,usa,,Other / Unknown
+2026-04-06,645,address change,managing acc,9.0,phones,neutral,neutral,no one,no,no,yes,no,yes,brazilian,F,28.0,sweden,,South America
+2026-04-06,646,address change,managing acc,5.0,phones,neutral,neutral,no one,no,no,yes,no,yes,singaporean,M,25.0,malaysia,,Southeast Asia
+2026-04-06,647,questions,disputes,6.0,phones,neutral,dismissive,company,no,no,no,no,no,iranian,M,23.0,uk,,Middle East & North Africa
+2026-04-06,648,address change,duplicate acc,,phones,neutral,neutral,cst,no,no,yes,no,yes,turkish,M,26.0,belgium,,Middle East & North Africa
+2026-04-06,649,address change,duplicate acc,8.0,phones,confused,neutral,cst,no,no,yes,no,kinda,italian,F,24.0,usa,,Southern Europe
+2026-04-06,650,limits,deposit status,9.0,phones,confused,neutral,cst,no,no,yes,no,yes,serbian,M,24.0,germany,,Balkans
+2026-04-06,651,delay,transfer status,6.0,phones,neutral,neutral,company,no,no,yes,no,yes,australian,F,43.0,usa,,Oceania
+2026-04-06,652,questions,deposit status,,phones,confused,neutral,cst,no,no,yes,no,yes,african,M,45.0,canada,,Other / Unknown
+2026-04-06,653,questions,ach,8.0,phones,neutral,neutral,no one,no,no,yes,no,yes,mexican,M,29.0,usa,,North America
+2026-04-06,654,questions,get acc details,10.0,phones,worried,neutral,cst,no,no,no,no,yes,american,M,27.0,sweden,,North America
+2026-04-06,655,tech issue,paying for transfer,7.0,phones,neutral,confused,company,yes,no,no,no,no,british,M,29.0,uk,,Western Europe
+2026-04-06,656,delay,top up status,11.0,phones,neutral,annoyed,cst,no,no,yes,no,no,australian,F,36.0,mexico,,Oceania
+2026-04-07,657,delay,refund,17.0,email,impatient,annoyed,no one,no,no,yes,no,no,french,M,35.0,france,,Western Europe
+2026-04-07,658,business,deposit status,2.0,email,neutral,neutral,company,no,yes,yes,no,kinda,italian,M,69.0,italy,,Southern Europe
+2026-04-07,659,tech issue,transfer status,10.0,email,neutral,confused,company,no,no,yes,no,yes,indian,M,42.0,uk,,South Asia
+2026-04-07,660,name mismatch,managing acc,4.0,email,neutral,neutral,company,no,no,yes,no,yes,korean,M,43.0,turkey,,East Asia
+2026-04-07,661,nta,verification,1.0,email,thankful,neutral,no one,no,no,yes,no,yes,peruvian,M,38.0,spain,,South America
+2026-04-07,662,delay,recipient asking,12.0,phones,worried,annoyed,cst,no,no,yes,no,kinda,unknown,M,,,,Other / Unknown
+2026-04-07,663,complaints,transfer status,,phones,angry,annoyed,cst,no,no,no,no,no,american,M,66.0,usa,,North America
+2026-04-07,664,uat,disputes,6.0,phones,worried,dismissive,no one,no,yes,yes,no,no,british,F,56.0,uk,,Western Europe
+2026-04-07,665,questions,edit transfer,9.0,phones,worried,frustrated,cst,no,no,no,no,kinda,indian,F,41.0,uk,,South Asia
+2026-04-07,666,questions,edit transfer,4.0,phones,worried,neutral,cst,no,no,yes,no,kinda,british,M,71.0,uk,,Western Europe
+2026-04-07,667,questions,paying for transfer,,phones,confused,frustrated,cst,no,no,no,yes,no,british,M,43.0,uk,,Western Europe
+2026-04-07,668,fraud,fraud,10.0,phones,angry,confused,no one,yes,no,no,no,no,american,F,61.0,usa,,North America
+2026-04-07,669,email address,logging in,3.0,phones,neutral,neutral,cst,yes,no,yes,no,kinda,american,F,,usa,,North America
+2026-04-07,670,questions,verification,10.0,phones,confused,neutral,cst,no,yes,yes,no,yes,romanian,M,45.0,romania,,Eastern Europe
+2026-04-07,671,sow,verification,,phones,neutral,frustrated,company,yes,no,no,no,no,french,M,49.0,france,,Western Europe
+2026-04-07,672,nta,verification,1.0,phones,neutral,neutral,cst,no,no,no,no,no,thai,F,59.0,turkey,,Southeast Asia
+2026-04-07,673,email address,duplicate acc,,phones,confused,frustrated,cst,no,no,yes,no,yes,romanian,F,40.0,usa,,Eastern Europe
+2026-04-08,674,blocklisted,transfer status,6.0,email,neutral,neutral,no one,no,no,yes,no,yes,ukrainian,M,38.0,ukraine,,Post-Soviet
+2026-04-08,675,nta,edit transfer,2.0,email,thankful,neutral,cst,no,no,yes,no,yes,canadian,F,36.0,canada,,North America
+2026-04-08,676,questions,deactivated,6.0,email,neutral,confused,cst,no,no,yes,no,yes,turkish,unknown,34.0,belgium,,Middle East & North Africa
+2026-04-08,677,refund,transfer status,2.0,email,neutral,neutral,company,no,no,yes,no,kinda,indian,M,26.0,india,,South Asia
+2026-04-08,678,name mismatch,acc creation,6.0,email,neutral,neutral,company,no,no,yes,no,yes,turkish,F,40.0,turkey,,Middle East & North Africa
+2026-04-08,679,poa,verification,5.0,email,neutral,neutral,cst,no,no,yes,no,yes,chinese,M,73.0,greece,,East Asia
+2026-04-08,680,questions,duplicate acc,5.0,email,confused,neutral,no one,no,no,yes,no,yes,pakistani,M,24.0,pakistan,,South Asia
+2026-04-08,681,delay,deactivated,,email,frustrated,guilt,company,no,no,yes,no,kinda,algerian,M,33.0,france,,Middle East & North Africa
+2026-04-08,682,questions,duplicate acc,3.0,email,confused,neutral,no one,no,no,yes,no,yes,pakistani,M,24.0,chile,,South Asia
+2026-04-08,683,reescalation,disputes,17.0,email,neutral,annoyed,cst,no,yes,yes,no,yes,canadian,F,40.0,canada,,North America
+2026-04-08,684,questions,duplicate acc,4.0,email,confused,neutral,no one,no,no,yes,no,yes,pakistani,M,24.0,chile,,South Asia
+2026-04-08,685,statements,refund,9.0,email,neutral,neutral,cst,no,no,yes,no,yes,swedish,F,42.0,sweden,,Northern Europe
+2026-04-08,686,fraud,review,17.0,chats,frustrated,frustrated,company,no,no,no,no,no,venezuelan,F,39.0,usa,,South America
+2026-04-08,687,fraud,product card,29.0,chats,worried,annoyed,no one,no,no,yes,no,no,romanian,F,25.0,uk,,Eastern Europe
+2026-04-08,688,delay,paying for transfer,,chats,impatient,annoyed,cst,no,no,yes,no,kinda,indian,M,49.0,india,,South Asia
+2026-04-08,689,aml,review,15.0,chats,impatient,neutral,cst,no,no,yes,no,no,algerian,M,27.0,france,,Middle East & North Africa
+2026-04-08,690,statements,how to set up,15.0,chats,neutral,annoyed,company,no,no,yes,no,kinda,dutch,M,43.0,netherlands,,Western Europe
+2026-04-09,691,tech issue,verification,15.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,brazilian,M,27.0,ireland,,South America
+2026-04-09,692,delay,ach,8.0,chats,angry,neutral,company,no,no,yes,no,yes,american,M,35.0,lithuania,,North America
+2026-04-09,693,delay,product card,10.0,chats,neutral,neutral,company,no,no,yes,no,yes,australian,M,28.0,australia,,Oceania
+2026-04-09,694,questions,how to set up,18.0,chats,neutral,neutral,cst,no,no,yes,no,yes,bangladeshi,M,25.0,kuwait,,South Asia
+2026-04-09,695,delay,refund,5.0,chats,neutral,neutral,company,no,no,yes,no,yes,malaysian,F,34.0,malaysia,,Southeast Asia
+2026-04-09,696,questions,cancel a transfer,9.0,chats,neutral,neutral,cst,no,no,yes,no,yes,filipino,F,29.0,philippines,,Southeast Asia
+2026-04-09,697,business,verification,3.0,chats,impatient,neutral,cst,no,yes,yes,no,yes,belgian,M,44.0,colombia,,Western Europe
+2026-04-09,698,name mismatch,verification,11.0,chats,worried,neutral,cst,no,yes,yes,no,yes,brazilian,F,33.0,usa,,South America
+2026-04-09,699,tech issue,declined transaction,,chats,angry,confused,no one,yes,no,yes,no,no,hungarian,M,28.0,switzerland,,Eastern Europe
+2026-04-09,700,questions,product card,32.0,chats,worried,neutral,no one,no,no,yes,no,yes,czech,F,33.0,usa,,Eastern Europe
+2026-04-09,701,poa,verification,10.0,chats,neutral,neutral,cst,no,no,yes,no,yes,iranian,M,29.0,italy,,Middle East & North Africa
+2026-04-09,702,statements,how to set up,17.0,chats,neutral,neutral,no one,no,no,yes,no,yes,thai,F,47.0,usa,,Southeast Asia
+2026-04-09,703,sanctions,transfer status,6.0,chats,neutral,neutral,company,no,no,yes,no,yes,american,F,40.0,usa,,North America
+2026-04-09,704,nta,deposit status,,chats,neutral,confused,cst,no,no,no,no,no,bangladeshi,M,30.0,bangladesh,,South Asia
+2026-04-09,705,appeal,duplicate acc,13.0,chats,confused,neutral,company,no,no,yes,no,yes,chinese,F,43.0,france,,East Asia
+2026-04-09,706,sanctions,transfer status,7.0,chats,neutral,neutral,cst,no,no,yes,no,yes,polish,M,35.0,poland,,Eastern Europe
+2026-04-09,707,address change,managing acc,22.0,chats,impatient,dismissive,cst,no,yes,yes,no,yes,venezuelan,F,30.0,spain,,South America
+2026-04-09,708,tech issue,product card,,chats,confused,neutral,cst,no,no,yes,no,yes,sri lankan,F,48.0,uk,,South Asia
+2026-04-12,709,nta,product card,1.0,email,neutral,neutral,company,yes,no,yes,no,no,american,M,71.0,usa,,North America
+2026-04-12,710,aml,refund,,email,impatient,confused,company,no,yes,yes,yes,yes,peruvian,F,52.0,uk,,South America
+2026-04-12,711,address change,verification,7.0,chats,neutral,neutral,no one,no,no,yes,no,yes,argentinian,M,28.0,andorra,,South America
+2026-04-12,712,reactivation,duplicate acc,6.0,chats,neutral,neutral,cst,no,no,yes,no,kinda,belgian,M,30.0,australia,,Western Europe
+2026-04-12,713,address change,verification,7.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,argentinian,M,28.0,andorra,,South America
+2026-04-12,714,questions,deactivated,5.0,chats,neutral,neutral,cst,no,no,yes,no,kinda,belgian,M,30.0,australia,,Western Europe
+2026-04-12,715,refund,transfer status,,chats,neutral,neutral,cst,no,no,yes,no,kinda,turkish,M,27.0,france,,Middle East & North Africa
+2026-04-12,716,questions,product card,6.0,chats,neutral,neutral,company,no,no,yes,no,yes,brazilian,F,46.0,brazil,,South America
+2026-04-12,717,questions,hvt,13.0,chats,neutral,neutral,cst,no,no,yes,no,yes,danish,M,43.0,denmark,,Northern Europe
+2026-04-12,718,tech issue,paying for transfer,28.0,chats,neutral,confused,company,yes,no,yes,yes,no,indian,F,19.0,canada,,South Asia
+2026-04-12,719,sow,edit transfer,,chats,neutral,confused,cst,no,no,yes,no,yes,filipino,F,23.0,philippines,,Southeast Asia
+2026-04-12,720,email address,managing acc,5.0,chats,confused,neutral,cst,no,no,yes,no,yes,palestinian,M,55.0,iceland,,Middle East & North Africa
+2026-04-12,721,sanctions,transfer status,7.0,chats,worried,neutral,cst,no,no,yes,no,yes,brazilian,M,30.0,brazil,,South America
+2026-04-12,722,address change,managing acc,9.0,chats,neutral,annoyed,cst,no,no,yes,no,yes,swedish,F,33.0,usa,,Northern Europe
+2026-04-12,723,delay,transfer status,8.0,chats,impatient,neutral,company,no,no,yes,no,no,indian,M,38.0,poland,,South Asia
+2026-04-12,724,email address,managing acc,12.0,chats,confused,neutral,cst,no,no,yes,no,yes,palestinian,M,55.0,iceland,,Middle East & North Africa
+2026-04-12,725,delay,transfer status,7.0,chats,impatient,neutral,company,no,no,yes,no,no,indian,M,38.0,poland,,South Asia
+2026-04-12,726,questions,product card,9.0,chats,neutral,neutral,cst,no,no,yes,no,yes,argentinian,M,46.0,uk,,South America
+2026-04-12,727,fraud,review,15.0,chats,impatient,neutral,company,no,no,yes,no,no,irish,M,20.0,ireland,,Western Europe
+2026-04-12,728,tech issue,paying for transfer,,chats,confused,impatient,company,no,no,yes,yes,kinda,german,M,68.0,usa,,Western Europe
+2026-04-13,729,reescalation,refund,,email,neutral,neutral,no one,no,no,yes,no,yes,american,F,40.0,usa,,North America
+2026-04-13,730,tech issue,verification,13.0,email,confused,annoyed,company,no,yes,no,no,kinda,turkish,M,55.0,turkey,,Middle East & North Africa
+2026-04-13,731,tech issue,logging in,8.0,email,neutral,neutral,company,no,no,yes,no,no,brazilian,F,48.0,germany,,South America
+2026-04-13,732,tech issue,logging in,1.0,email,frustrated,neutral,cst,no,no,yes,no,no,brazilian,F,48.0,germany,,South America
+2026-04-13,733,tech issue,logging in,6.0,email,frustrated,annoyed,cst,no,no,yes,no,no,brazilian,F,48.0,germany,,South America
+2026-04-13,734,email address,duplicate acc,3.0,email,neutral,neutral,cst,no,no,yes,no,yes,filipino,unknown,36.0,philippines,,Southeast Asia
+2026-04-13,735,reescalation,refund,,email,neutral,neutral,company,no,no,yes,no,kinda,american,F,40.0,usa,,North America
+2026-04-13,736,delay,verification,14.0,chats,impatient,neutral,cst,no,no,yes,no,kinda,turkish,F,20.0,czech republic,,Middle East & North Africa
+2026-04-13,737,delay,cancel a transfer,16.0,chats,impatient,neutral,company,no,yes,yes,no,kinda,indian,M,22.0,australia,,South Asia
+2026-04-13,738,address change,managing acc,3.0,chats,neutral,neutral,no one,no,no,yes,no,yes,american,F,30.0,cambodia,,North America
+2026-04-13,739,questions,verification,3.0,chats,neutral,confused,cst,no,no,yes,no,kinda,russian,F,36.0,spain,,Post-Soviet
+2026-04-13,740,tech issue,deactivated,11.0,chats,impatient,annoyed,cst,no,no,yes,no,yes,tunisian,F,25.0,france,,Middle East & North Africa
+2026-04-13,741,complaints,transfer status,,chats,angry,annoyed,cst,no,no,yes,no,no,brazilian,M,53.0,brazil,,South America
+2026-04-13,742,fraud,declined transaction,25.0,chats,neutral,confused,company,no,no,no,yes,no,polish,M,63.0,poland,,Eastern Europe
+2026-04-13,743,name mismatch,managing acc,3.0,chats,offended,annoyed,cst,no,no,yes,no,no,brazilian,F,30.0,brazil,,South America
+2026-04-13,744,fraud,deactivated,7.0,chats,confused,neutral,cst,no,no,yes,no,kinda,portuguese,F,38.0,uk,,Southern Europe
+2026-04-13,745,swift,refund,,chats,impatient,neutral,no one,no,no,yes,no,kinda,turkish,M,30.0,uk,,Middle East & North Africa
+2026-04-13,746,questions,verification,,chats,angry,annoyed,cst,no,no,no,no,no,romanian,M,23.0,germany,,Eastern Europe
+2026-04-14,747,nta,refund,10.0,email,neutral,neutral,cst,no,no,no,no,no,filipino,M,28.0,philippines,,Southeast Asia
+2026-04-14,748,delay,refund,20.0,email,impatient,guilt,company,no,no,yes,no,no,british,M,60.0,uk,,Western Europe
+2026-04-14,749,total service,how to set up,3.0,email,neutral,neutral,company,no,yes,yes,no,no,american,M,43.0,usa,,North America
+2026-04-14,750,sow,verification,22.0,chats,frustrated,frustrated,company,no,no,yes,no,kinda,lithuanian,M,28.0,lithuania,,Northern Europe
+2026-04-14,751,sow,verification,8.0,chats,neutral,neutral,company,no,no,yes,no,no,lithuanian,M,28.0,lithuania,,Northern Europe
+2026-04-14,752,ato,refund,,chats,angry,frustrated,company,no,no,yes,yes,yes,filipino,M,31.0,philippines,,Southeast Asia
+2026-04-14,753,tech issue,ach,6.0,chats,neutral,annoyed,company,no,no,yes,no,no,canadian,F,,canada,,North America
+2026-04-14,754,rtr,verification,6.0,chats,confused,neutral,cst,no,no,yes,no,yes,argentinian,M,28.0,andorra,,South America
+2026-04-14,755,address change,managing acc,7.0,chats,impatient,neutral,cst,no,yes,yes,no,yes,brazilian,M,26.0,canada,,South America
+2026-04-14,756,phone number,managing acc,11.0,chats,neutral,neutral,cst,no,no,yes,no,yes,french,F,25.0,france,,Western Europe
+2026-04-14,757,sow,verification,,chats,worried,dismissive,no one,no,no,yes,no,kinda,pakistani,M,28.0,pakistan,,South Asia
+2026-04-14,758,delay,verification,6.0,chats,worried,neutral,cst,no,no,yes,no,yes,swedish,F,34.0,sweden,,Northern Europe
+2026-04-14,759,delay,top up status,20.0,chats,neutral,neutral,cst,no,no,yes,no,yes,japanese,F,33.0,new zealand,,East Asia
+2026-04-14,760,name mismatch,verification,18.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,american,M,35.0,usa,,North America
+2026-04-15,761,name mismatch,managing acc,5.0,email,neutral,neutral,no one,no,yes,yes,no,yes,french,F,69.0,france,,Western Europe
+2026-04-15,762,name mismatch,managing acc,3.0,email,neutral,neutral,company,no,no,yes,no,yes,korean,M,18.0,china,,East Asia
+2026-04-15,763,questions,duplicate acc,3.0,email,neutral,neutral,cst,no,no,yes,no,yes,pakistani,F,35.0,pakistan,,South Asia
+2026-04-15,764,tech issue,transfer status,4.0,email,neutral,confused,company,no,no,yes,no,yes,nigerian,M,50.0,usa,,Sub-Saharan Africa
+2026-04-15,765,complaints,deposit status,20.0,email,angry,confused,no one,yes,no,yes,no,no,japanese,M,47.0,japan,,East Asia
+2026-04-15,766,delay,refund,8.0,email,neutral,confused,company,no,no,no,no,kinda,arab,M,31.0,uk,,Middle East & North Africa
+2026-04-15,767,questions,exceptions,3.0,email,neutral,neutral,cst,no,no,yes,no,yes,dutch,F,53.0,belgium,,Western Europe
+2026-04-15,768,appeal,deactivated,4.0,chats,neutral,neutral,cst,no,no,yes,no,yes,croatian,M,34.0,croatia,,Balkans
+2026-04-15,769,sanctions,top up status,6.0,chats,worried,neutral,cst,no,no,yes,no,yes,venezuelan,M,28.0,spain,,South America
+2026-04-15,770,tech issue,review,19.0,chats,frustrated,guilt,company,no,yes,no,no,yes,indian,F,26.0,uk,,South Asia
+2026-04-15,771,password,how to set up,22.0,chats,frustrated,neutral,cst,no,no,yes,no,yes,american,F,58.0,usa,,North America
+2026-04-15,772,fraud,transfer status,,chats,neutral,neutral,cst,no,no,yes,no,yes,french,M,44.0,france,,Western Europe
+2026-04-15,773,tech issue,paying for transfer,11.0,chats,confused,neutral,cst,no,yes,yes,no,yes,spanish,M,26.0,new zealand,,Southern Europe
+2026-04-15,774,address change,managing acc,13.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,turkish,M,22.0,czech republic,,Middle East & North Africa
+2026-04-15,775,address change,managing acc,6.0,chats,neutral,neutral,no one,no,no,yes,no,yes,turkish,M,30.0,usa,,Middle East & North Africa
+2026-04-15,776,address change,managing acc,9.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,kosovian,M,30.0,finland,,Balkans
+2026-04-15,777,questions,product card,8.0,chats,neutral,neutral,cst,no,no,yes,no,yes,brazilian,F,31.0,brazil,,South America
+2026-04-15,778,sanctions,cancel a transfer,9.0,chats,neutral,neutral,cst,no,no,yes,no,yes,thai,F,28.0,germany,,Southeast Asia
+2026-04-15,779,delay,top up status,,chats,neutral,neutral,cst,no,no,yes,no,yes,turkish,M,26.0,germany,,Middle East & North Africa
+2026-04-16,780,reescalation,review,7.0,email,neutral,neutral,company,no,no,yes,no,yes,indian,F,26.0,uk,,South Asia
+2026-04-16,781,deactivation,managing acc,3.0,email,angry,neutral,cst,no,no,yes,no,yes,pakistani,M,21.0,spain,,South Asia
+2026-04-16,782,tech issue,deactivated,3.0,email,angry,annoyed,cst,no,no,yes,no,yes,pakistani,M,21.0,spain,,South Asia
+2026-04-16,783,phone number,duplicate acc,3.0,email,neutral,neutral,no one,no,no,yes,no,yes,unknown,unknown,,,,Other / Unknown
+2026-04-16,784,tech issue,cancel a transfer,8.0,phones,neutral,confused,no one,yes,no,no,no,kinda,american,M,59.0,,,North America
+2026-04-16,785,email address,duplicate acc,13.0,phones,neutral,confused,cst,yes,no,yes,no,yes,american,F,65.0,usa,,North America
+2026-04-16,786,tech issue,deposit status,,phones,confused,confused,company,yes,no,no,no,no,malaysian,M,57.0,malaysia,,Southeast Asia
+2026-04-16,787,questions,how to set up,5.0,phones,neutral,neutral,cst,no,no,yes,no,yes,american,F,53.0,usa,,North America
+2026-04-16,788,sow,verification,,phones,frustrated,annoyed,company,no,yes,no,no,no,arab,M,29.0,ukraine,,Middle East & North Africa
+2026-04-16,789,password,logging in,13.0,phones,confused,annoyed,cst,no,no,yes,no,yes,american,F,,,,North America
+2026-04-16,790,password,logging in,10.0,phones,confused,annoyed,cst,yes,no,yes,no,no,american,F,,,,North America
+2026-04-16,791,email address,logging in,4.0,phones,neutral,neutral,cst,yes,no,yes,no,yes,australian,F,42.0,australia,,Oceania
+2026-04-16,792,questions,paying for transfer,7.0,phones,confused,neutral,cst,no,no,yes,no,yes,american,M,32.0,usa,,North America
+2026-04-16,793,atm,declined transaction,9.0,phones,neutral,neutral,no one,no,no,yes,no,no,canadian,M,66.0,mexico,,North America
+2026-04-20,794,rfi,deposit status,17.0,email,frustrated,tired,company,no,no,no,no,no,nepali,M,42.0,norway,,South Asia
+2026-04-20,795,rfi,deposit status,10.0,email,frustrated,tired,company,no,no,no,no,no,nepali,M,42.0,norway,,South Asia
+2026-04-20,796,password,logging in,4.0,email,neutral,neutral,cst,no,no,yes,no,yes,hungarian,M,53.0,hungary,,Eastern Europe
+2026-04-20,797,delay,deposit status,27.0,chats,neutral,confused,company,no,no,no,no,kinda,portuguese,M,42.0,switzerland,,Southern Europe
+2026-04-20,798,tech issue,deposit status,10.0,chats,impatient,confused,company,no,no,no,no,no,brazilian,M,28.0,brazil,,South America
+2026-04-20,799,tech issue,ach,6.0,chats,neutral,neutral,company,no,no,yes,no,yes,colombian,F,26.0,spain,,South America
+2026-04-20,800,limits,how to set up,,chats,neutral,neutral,cst,no,no,yes,no,yes,arab,F,54.0,usa,,Middle East & North Africa
+2026-04-20,801,address change,managing acc,9.0,chats,impatient,neutral,cst,no,no,yes,no,yes,pakistani,M,38.0,philippines,,South Asia
+2026-04-20,802,rfi,transfer status,20.0,chats,frustrated,guilt,company,no,yes,yes,no,kinda,canadian,M,63.0,canada,,North America
+2026-04-20,803,refund,disputes,13.0,chats,neutral,annoyed,cst,no,no,yes,no,no,singaporean,F,53.0,singapore,,Southeast Asia
+2026-04-20,804,delay,transfer status,10.0,chats,impatient,neutral,company,no,no,yes,no,kinda,brazilian,F,57.0,belgium,,South America
+2026-04-20,805,tech issue,paying for transfer,,chats,neutral,frustrated,company,yes,no,no,yes,no,croatian,M,65.0,thailand,,Balkans
+2026-04-20,806,delay,refund,18.0,chats,neutral,neutral,company,no,yes,yes,no,yes,hungarian,M,33.0,hungary,,Eastern Europe
+2026-04-20,807,tech issue,deposit status,,chats,frustrated,confused,company,yes,no,no,yes,no,brazilian,M,24.0,brazil,,South America
+2026-04-21,808,address change,managing acc,,email,neutral,neutral,company,no,yes,yes,no,kinda,indian,F,33.0,uk,,South Asia
+2026-04-21,809,nta,transfer status,4.0,email,thankful,neutral,no one,no,no,yes,no,kinda,ukrainian,F,52.0,bulgaria,,Post-Soviet
+2026-04-21,810,fraud,deactivated,6.0,email,neutral,neutral,cst,no,no,yes,no,yes,filipino,F,30.0,philippines,,Southeast Asia
+2026-04-21,811,limits,hvt,,phones,confused,neutral,cst,no,no,yes,no,yes,american,M,58.0,usa,,North America
+2026-04-21,812,questions,product card,3.0,phones,confused,neutral,cst,no,no,yes,no,yes,american,M,65.0,usa,,North America
+2026-04-21,813,questions,fees,,phones,confused,neutral,cst,no,no,yes,no,yes,canadian,F,78.0,canada,,North America
+2026-04-21,814,nta,exceptions,1.0,phones,neutral,neutral,cst,no,no,yes,no,kinda,indian,M,25.0,spain,,South Asia
+2026-04-21,815,fraud,fraud,10.0,phones,neutral,neutral,no one,yes,no,yes,no,yes,american,F,57.0,usa,,North America
+2026-04-21,816,email address,logging in,2.0,phones,neutral,neutral,cst,yes,no,yes,no,yes,filipino,M,33.0,philippines,,Southeast Asia
+2026-04-21,817,questions,how to set up,,phones,confused,neutral,cst,no,no,yes,no,yes,chinese,M,56.0,canada,,East Asia
+2026-04-21,818,questions,product card,11.0,phones,confused,neutral,no one,no,no,no,no,yes,japanese,F,42.0,canada,,East Asia
+2026-04-21,819,name mismatch,how to set up,5.0,phones,neutral,confused,company,no,yes,no,no,yes,canadian,M,26.0,canada,,North America
+2026-04-22,820,questions,how to set up,,phones,confused,frustrated,cst,no,no,yes,no,yes,american,M,69.0,usa,,North America
+2026-04-22,821,suspended card,product card,,phones,neutral,neutral,company,no,no,yes,no,yes,spanish,M,38.0,spain,,Southern Europe
+2026-04-22,822,questions,hvt,12.0,phones,neutral,neutral,no one,no,no,yes,no,yes,british,M,65.0,portugal,,Western Europe
+2026-04-22,823,sow,verification,,phones,neutral,neutral,company,no,no,yes,no,yes,italian,M,48.0,italy,,Southern Europe
+2026-04-22,824,complaints,deactivated,10.0,phones,neutral,neutral,cst,no,no,yes,no,kinda,pakistani,M,32.0,pakistan,,South Asia
+2026-04-22,825,sanctions,review,5.0,phones,neutral,guilt,company,no,no,no,no,no,tunisian,M,26.0,germany,,Middle East & North Africa
+2026-04-22,826,aml,transfer status,3.0,phones,impatient,neutral,company,no,no,yes,no,kinda,indian,M,38.0,singapore,,South Asia
+2026-04-22,827,address change,managing acc,6.0,phones,worried,neutral,cst,no,no,yes,no,yes,canadian,M,57.0,usa,,North America
+2026-04-22,828,email address,logging in,5.0,phones,neutral,neutral,cst,no,no,yes,no,yes,indian,M,34.0,singapore,,South Asia
+2026-04-22,829,address change,managing acc,6.0,phones,neutral,neutral,no one,no,no,yes,no,yes,indian,M,33.0,uk,,South Asia
+2026-04-22,830,nta,refund,4.0,phones,worried,annoyed,no one,no,no,yes,no,no,indian,F,,,,South Asia
+2026-04-22,831,delay,recipient asking,3.0,phones,impatient,annoyed,cst,no,no,yes,no,no,indian,M,27.0,spain,,South Asia
+2026-04-22,832,complaints,review,14.0,phones,angry,frustrated,company,no,yes,yes,no,no,british,M,29.0,uk,,Western Europe
+2026-04-22,833,complaints,fraud,,phones,worried,annoyed,cst,no,no,yes,no,no,american,M,52.0,usa,,North America
+2026-04-22,834,email address,logging in,7.0,phones,neutral,confused,company,yes,no,no,no,kinda,canadian,M,,germany,,North America
+2026-04-22,835,email address,logging in,2.0,phones,neutral,dismissive,cst,yes,no,yes,no,yes,arab,M,31.0,singapore,,Middle East & North Africa
+2026-04-22,836,ato,fraud,,phones,neutral,annoyed,no one,yes,no,yes,no,yes,american,F,72.0,usa,,North America
+2026-04-22,837,questions,disputes,3.0,phones,impatient,dismissive,cst,no,no,yes,no,kinda,filipino,F,34.0,usa,,Southeast Asia
+2026-04-22,838,kinda,paying for transfer,,phones,confused,guilt,cst,no,no,yes,no,yes,british,M,75.0,usa,,Western Europe
+2026-04-22,839,delay,refund,,phones,confused,neutral,cst,no,yes,yes,no,yes,canadian,M,62.0,canada,,North America
+2026-04-22,840,questions,duplicate acc,2.0,phones,neutral,neutral,cst,yes,no,yes,no,yes,american,F,,,,North America
+2026-04-23,841,questions,duplicate acc,7.0,chats,neutral,neutral,company,no,yes,yes,no,yes,pakistani,M,24.0,uk,,South Asia
+2026-04-23,842,poa,verification,10.0,chats,neutral,neutral,cst,no,no,yes,no,yes,canadian,F,32.0,germany,,North America
+2026-04-23,843,address change,managing acc,12.0,chats,neutral,neutral,cst,no,no,yes,no,yes,indian,M,25.0,italy,,South Asia
+2026-04-23,844,sow,verification,19.0,chats,neutral,annoyed,cst,no,no,yes,no,yes,italian,F,46.0,italy,,Southern Europe
+2026-04-23,845,address change,managing acc,11.0,chats,impatient,dismissive,company,no,yes,yes,no,yes,iranian,F,27.0,canada,,Middle East & North Africa
+2026-04-23,846,uat,disputes,,chats,neutral,guilt,company,no,no,yes,no,no,georgian,M,42.0,spain,,Post-Soviet
+2026-04-23,847,address change,managing acc,4.0,chats,neutral,neutral,company,no,no,yes,no,yes,brazilian,F,32.0,italy,,South America
+2026-04-23,848,uat,disputes,9.0,chats,neutral,dismissive,no one,no,yes,yes,no,no,french,F,25.0,france,,Western Europe
+2026-04-23,849,nta,fees,8.0,chats,angry,neutral,cst,no,no,yes,no,no,greek,F,51.0,greece,,Southern Europe
+2026-04-23,850,uat,disputes,8.0,chats,impatient,annoyed,no one,no,yes,yes,no,no,french,F,25.0,france,,Western Europe
+2026-04-23,851,suspended card,product card,23.0,chats,neutral,impatient,company,no,no,yes,no,yes,algerian,M,24.0,lithuania,,Middle East & North Africa
+2026-04-23,852,questions,product card,16.0,chats,neutral,neutral,no one,no,no,yes,no,kinda,british,M,31.0,spain,,Western Europe
+2026-04-23,853,delay,verification,17.0,chats,neutral,guilt,company,no,no,yes,no,kinda,costa rican,M,31.0,costa rica,,Central America
+2026-04-23,854,sanctions,transfer status,10.0,chats,impatient,neutral,cst,no,no,yes,no,yes,pakistani,M,25.0,uk,,South Asia
+2026-04-23,855,partner platform,transfer status,12.0,chats,confused,confused,company,no,no,no,no,no,british,M,35.0,uk,,Western Europe
+2026-04-23,856,rfi,transfer status,22.0,chats,frustrated,guilt,company,no,no,yes,no,no,indian,M,35.0,new zealand,,South Asia
+2026-04-23,857,sow,verification,12.0,chats,neutral,frustrated,company,no,no,yes,no,yes,korean,M,35.0,south korea,,East Asia
+2026-04-23,858,delay,verification,5.0,chats,neutral,neutral,company,no,yes,yes,no,yes,american,M,52.0,usa,,North America
+2026-04-27,859,phone number,duplicate acc,3.0,phones,neutral,neutral,cst,yes,no,yes,no,yes,chilean,M,34.0,,,South America
+2026-04-27,860,tech issue,paying for transfer,6.0,phones,neutral,dismissive,company,no,no,yes,no,no,indian,M,33.0,luxembourg,,South Asia
+2026-04-27,861,fraud,declined transaction,28.0,phones,neutral,annoyed,no one,yes,no,yes,no,kinda,peruvian,M,39.0,italy,yes,South America
+2026-04-27,862,questions,declined transaction,4.0,phones,neutral,neutral,cst,no,no,yes,no,yes,indian,F,57.0,uk,,South Asia
+2026-04-27,863,business,managing acc,11.0,phones,neutral,annoyed,cst,no,yes,yes,no,yes,british,M,62.0,nicaragua,,Western Europe
+2026-04-27,864,address change,managing acc,3.0,phones,neutral,neutral,no one,no,no,yes,no,yes,spanish,M,34.0,uk,,Southern Europe
+2026-04-27,865,phone number,deactivated,6.0,phones,neutral,neutral,cst,no,no,yes,no,kinda,argentinian,F,26.0,italy,yes,South America
+2026-04-27,866,delay,deposit status,2.0,phones,impatient,annoyed,no one,no,no,yes,no,kinda,arab,F,55.0,uk,,Middle East & North Africa
+2026-04-27,867,delay,swift,15.0,phones,frustrated,annoyed,cst,no,no,yes,no,kinda,african,M,39.0,uk,,Other / Unknown
+2026-04-27,868,questions,ach,27.0,phones,confused,neutral,company,yes,no,yes,no,yes,american,M,24.0,usa,,North America
+2026-04-27,869,rfi,how to set up,19.0,phones,neutral,neutral,cst,no,no,yes,no,yes,american,F,45.0,usa,,North America
+2026-04-28,870,nta,verification,4.0,chats,neutral,neutral,no one,no,no,yes,no,no,french,M,39.0,france,,Western Europe
+2026-04-28,871,address change,managing acc,9.0,chats,neutral,neutral,no one,no,no,yes,no,yes,american,M,64.0,usa,,North America
+2026-04-28,872,delay,paying for transfer,13.0,chats,worried,neutral,no one,no,no,yes,no,kinda,portuguese,F,63.0,usa,,Southern Europe
+2026-04-28,873,email address,duplicate acc,16.0,chats,neutral,neutral,cst,no,no,yes,no,yes,chinese,M,31.0,china,,East Asia
+2026-04-28,874,deactivation,duplicate acc,5.0,chats,neutral,dismissive,cst,no,no,yes,no,yes,indian,M,26.0,uk,,South Asia
+2026-04-28,875,statements,how to set up,6.0,chats,neutral,annoyed,cst,no,no,yes,no,yes,indian,M,46.0,ireland,yes,South Asia
+2026-04-28,876,ccy specific,transfer status,5.0,chats,neutral,neutral,cst,no,no,yes,no,yes,indian,F,23.0,usa,,South Asia
+2026-04-28,877,uat,disputes,10.0,chats,neutral,dismissive,no one,no,no,yes,no,yes,maltese,M,46.0,malta,,Southern Europe
+2026-04-28,878,sow,verification,12.0,chats,neutral,neutral,cst,no,no,yes,no,yes,arab,M,22.0,norway,,Middle East & North Africa
+2026-04-28,879,address change,managing acc,16.0,chats,neutral,confused,no one,no,yes,yes,no,yes,romanian,M,22.0,uk,yes,Eastern Europe
+2026-04-28,880,poa,verification,17.0,chats,neutral,annoyed,cst,no,no,yes,no,yes,latvian,M,19.0,usa,,Northern Europe
+2026-04-28,881,sow,transfer status,14.0,chats,neutral,neutral,no one,no,no,yes,no,yes,pakistani,M,40.0,italy,yes,South Asia
+2026-04-28,882,suspended card,product card,12.0,chats,angry,confused,company,no,no,yes,no,yes,israeli,M,24.0,australia,yes,Middle East & North Africa
+2026-04-29,883,address change,managing acc,3.0,phones,worried,annoyed,cst,no,yes,yes,no,yes,turkish,M,62.0,canada,,Middle East & North Africa
+2026-04-29,884,questions,hvt,13.0,phones,offended,annoyed,cst,no,no,yes,no,yes,canadian,F,72.0,mexico,yes,North America
+2026-04-29,885,questions,paying for transfer,14.0,phones,confused,annoyed,cst,no,no,yes,no,yes,filipino,F,62.0,usa,yes,Southeast Asia
+2026-04-29,886,complaints,how to set up,5.0,phones,frustrated,annoyed,cst,no,no,yes,no,no,pakistani,M,36.0,canada,,South Asia
+2026-04-29,887,deactivation,duplicate acc,6.0,phones,worried,neutral,cst,no,no,yes,no,yes,chinese,M,30.0,usa,,East Asia
+2026-04-29,888,deactivation,duplicate acc,18.0,phones,worried,annoyed,cst,yes,no,yes,no,yes,vietnamese,F,21.0,usa,,Southeast Asia
+2026-04-29,889,statements,how to set up,10.0,phones,neutral,neutral,no one,no,no,yes,no,yes,indian,M,80.0,usa,,South Asia
+2026-04-29,890,email address,duplicate acc,4.0,phones,neutral,neutral,cst,yes,no,yes,no,yes,french,M,,,,Western Europe
+2026-04-29,891,tech issue,ach,3.0,phones,neutral,neutral,company,no,no,no,no,no,canadian,F,57.0,canada,,North America
+2026-04-29,892,phone number,duplicate acc,4.0,phones,frustrated,neutral,cst,yes,no,yes,no,yes,,M,49.0,spain,,Other / Unknown
+2026-04-29,893,questions,product card,8.0,phones,confused,neutral,cst,no,no,yes,no,yes,american,F,60.0,usa,yes,North America
+2026-04-30,894,delay,ach,9.0,chats,impatient,neutral,company,no,no,yes,no,yes,brazilian,F,27.0,usa,,South America
+2026-04-30,895,aml,review,6.0,chats,impatient,guilt,company,no,yes,yes,no,yes,brazilian,M,24.0,spain,yes,South America
+2026-04-30,896,swift,transfer status,15.0,chats,neutral,neutral,no one,no,no,yes,no,kinda,indian,M,42.0,switzerland,,South Asia
+2026-04-30,897,questions,paying for transfer,59.0,chats,neutral,annoyed,cst,no,no,yes,no,yes,russian,M,21.0,georgia,yes,Post-Soviet
+2026-04-30,898,questions,verification,10.0,chats,neutral,neutral,no one,no,no,no,no,no,african,M,31.0,south africa,yes,Other / Unknown
+2026-04-30,899,sanctions,transfer status,6.0,chats,neutral,neutral,cst,no,no,yes,no,yes,singaporean,F,41.0,singapore,,Southeast Asia
+2026-04-30,900,delay,transfer status,7.0,chats,impatient,neutral,company,no,no,no,no,no,pakistani,M,42.0,uk,,South Asia
+2026-04-30,901,sow,review,11.0,chats,impatient,neutral,cst,no,no,yes,no,yes,polish,F,47.0,uk,,Eastern Europe
+2026-04-30,902,tech issue,how to set up,14.0,chats,frustrated,frustrated,company,no,no,yes,no,yes,swedish,M,37.0,sweden,,Northern Europe
+2026-04-30,903,sanctions,transfer status,2.0,phones,impatient,annoyed,cst,no,no,yes,no,no,venezuelan,M,31.0,malta,,South America
+2026-04-30,904,questions,deactivated,7.0,phones,impatient,annoyed,cst,yes,no,yes,no,no,,M,,australia,,Other / Unknown
+2026-04-30,905,delay,ach,6.0,phones,worried,neutral,cst,no,no,yes,no,yes,german,F,38.0,usa,,Western Europe
+2026-04-30,906,email address,duplicate acc,5.0,phones,neutral,annoyed,cst,no,no,yes,no,no,israeli,M,47.0,usa,,Middle East & North Africa
+2026-04-30,907,questions,product card,12.0,phones,neutral,neutral,company,no,yes,yes,no,yes,indonesian,M,40.0,usa,,Southeast Asia
+2026-04-30,908,deactivation,how to set up,4.0,phones,disatisfied,annoyed,cst,no,no,yes,no,yes,american,F,55.0,usa,,North America
+2026-04-30,909,tech issue,declined transaction,3.0,phones,neutral,neutral,company,no,no,yes,no,yes,american,M,23.0,ireland,,North America
+2026-04-30,910,questions,exceptions,3.0,phones,neutral,neutral,cst,no,no,no,no,no,american,M,42.0,america,,North America
+2026-05-03,911,address change,managing acc,4.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,belgian,M,61.0,bulgaria,,Western Europe
+2026-05-03,912,appeal,deactivated,8.0,chats,neutral,confused,company,no,no,no,no,no,french,M,28.0,france,,Western Europe
+2026-05-03,913,delay,recipient asking,7.0,chats,impatient,neutral,company,no,no,yes,no,yes,indian,M,27.0,uk,,South Asia
+2026-05-03,914,questions,how to set up,13.0,chats,neutral,confused,cst,no,no,yes,no,yes,russian,M,43.0,belgium,,Post-Soviet
+2026-05-03,915,delay,transfer status,10.0,chats,impatient,dismissive,company,no,no,yes,no,no,indian,M,38.0,france,,South Asia
+2026-05-03,916,name mismatch,refund,29.0,chats,neutral,confused,company,no,no,no,yes,no,arab,M,18.0,saudi arabia,,Middle East & North Africa
+2026-05-03,917,tech issue,managing acc,5.0,chats,neutral,neutral,company,no,no,yes,no,yes,british,M,56.0,france,,Western Europe
+2026-05-03,918,tech issue,product card,8.0,chats,neutral,tired,company,yes,no,yes,no,no,italian,M,27.0,italy,,Southern Europe
+2026-05-03,919,tech issue,product card,14.0,chats,neutral,neutral,company,no,no,yes,no,kinda,british,F,51.0,japan,,Western Europe
+2026-05-03,920,limits,declined transaction,18.0,chats,neutral,annoyed,cst,no,no,yes,no,yes,indian,M,37.0,uk,,South Asia
+2026-05-03,921,questions,verification,8.0,chats,neutral,neutral,cst,no,no,yes,no,yes,italian,F,29.0,spain,,Southern Europe
+2026-05-03,922,tech issue,declined transaction,22.0,chats,neutral,annoyed,company,yes,no,no,no,no,tunisian,M,33.0,canada,yes,Middle East & North Africa
+2026-05-03,923,aml,review,8.0,chats,neutral,guilt,company,no,no,yes,no,no,irish,F,32.0,uk,yes,Western Europe
+2026-05-03,924,ccy specific,product card,17.0,chats,neutral,dismissive,cst,no,no,yes,no,yes,indian,M,29.0,india,,South Asia
+2026-05-03,925,delay,transfer status,7.0,chats,impatient,dismissive,company,no,no,yes,no,no,indian,M,36.0,uk,,South Asia
+2026-05-03,926,fraud,disputes,13.0,chats,impatient,annoyed,cst,no,no,yes,no,no,british,M,24.0,uk,yes,Western Europe
+2026-05-03,927,address change,managing acc,7.0,chats,neutral,dismissive,company,no,no,yes,no,yes,indian,F,22.0,germany,,South Asia
+2026-05-03,928,address change,managing acc,3.0,chats,neutral,neutral,no one,no,no,yes,no,yes,colombian,F,33.0,czech republic,,South America
+2026-05-03,929,statements,refund,7.0,chats,neutral,neutral,cst,no,no,yes,yes,no,arab,M,36.0,bahrain,,Middle East & North Africa
+2026-05-03,930,appeal,disputes,7.0,chats,worried,neutral,no one,no,no,yes,no,yes,american,M,29.0,usa,,North America
+2026-05-03,931,tech issue,how to set up,43.0,chats,neutral,annoyed,company,no,no,yes,no,yes,algerian,M,39.0,france,yes,Middle East & North Africa
+2026-05-04,932,nta,refund,3.0,email,neutral,guilt,company,no,no,no,no,no,arab,M,18.0,saudi arabia,,Middle East & North Africa
+2026-05-04,933,delay,transfer status,5.0,chats,neutral,neutral,company,no,no,yes,no,kinda,indian,M,36.0,germany,,South Asia
+2026-05-04,934,fraud,transfer status,16.0,chats,neutral,neutral,no one,yes,no,yes,no,yes,arab,M,24.0,egypt,,Middle East & North Africa
+2026-05-04,935,sow,review,14.0,chats,neutral,neutral,cst,no,no,yes,no,yes,brazilian,F,57.0,brazil,,South America
+2026-05-04,936,address change,managing acc,12.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,argentinian,M,40.0,usa,,South America
+2026-05-04,937,delay,transfer status,15.0,chats,impatient,neutral ,company,no,no,yes,no,kinda,venezuelan,M,53.0,spain,,South America
+2026-05-04,938,sanctions,review,15.0,chats,neutral,confused,company,no,no,yes,no,kinda,filipino,M,25.0,philipines,,Southeast Asia
+2026-05-04,939,delay,transfer status,4.0,chats,neutral,neutral,company,no,no,yes,no,yes,indian,M,30.0,uk,,South Asia
+2026-05-04,940,nta,duplicate acc,5.0,chats,impatient,neutral,cst,no,no,yes,no,no,brazilian,M,37.0,usa,,South America
+2026-05-04,941,delay,transfer status,9.0,chats,worried,neutral,company,no,no,yes,no,kinda,indonesian,F,38.0,france,,Southeast Asia
+2026-05-04,942,delay,refund,14.0,chats,impatient,neutral,company,yes,no,yes,no,yes,serbian,F,27.0,germany,yes,Balkans
+2026-05-04,943,sow,verification,6.0,chats,neutral,neutral,cst,no,no,yes,no,kinda,italian,F,29.0,spain,,Southern Europe
+2026-05-04,944,questions,managing acc,26.0,chats,neutral,confused,no one,no,no,yes,no,yes,canadian,F,49.0,spain,,North America
+2026-05-04,945,delay,recipient asking,8.0,chats,impatient,neutral,cst,no,no,yes,no,yes,filipino,M,22.0,philipines,,Southeast Asia
+2026-05-04,946,delay,transfer status,9.0,chats,disatisfied,neutral,company,no,no,yes,no,yes,indian,F,30.0,uk,,South Asia
+2026-05-04,947,questions,refund,32.0,chats,neutral,confused,company,no,no,yes,no,yes,soviet,M,26.0,uk,yes,Other / Unknown
+2026-05-04,948,address change,managing acc,7.0,chats,neutral,neutral,company,no,yes,yes,no,yes,french,M,39.0,uk,,Western Europe
+2026-05-05,949,address change,managing acc,5.0,chats,neutral,neutral,cst,no,no,yes,no,yes,syrian,F,34.0,canada,,Middle East & North Africa
+2026-05-05,950,refund,deactivated,27.0,chats,angry,annoyed,company,no,no,yes,no,yes,kazakh,M,33.0,france,yes,Post-Soviet
+2026-05-05,951,rtr,verification,22.0,chats,neutral,dismissive,cst,yes,no,yes,no,yes,ukrainian,M,32.0,germany,yes,Post-Soviet
+2026-05-05,952,nta,transfer status,6.0,chats,neutral,neutral,cst,no,no,no,no,no,brazilian,F,37.0,uk,,South America
+2026-05-05,953,delay,deposit status,22.0,chats,neutral,neutral,no one,no,no,yes,no,yes,pakistani,M,37.0,pakistan,,South Asia
+2026-05-05,954,name mismatch,managing acc,2.0,chats,neutral,neutral,cst,no,no,yes,no,yes,dutch,M,25.0,netherlands,,Western Europe
+2026-05-05,955,aml,deposit status,9.0,chats,impatient,neutral,company,no,no,yes,no,yes,colombian,M,23.0,netherlands,,South America
+2026-05-05,956,statements,how to set up,30.0,chats,neutral,confused,cst,no,no,yes,yes,yes,romanian,F,37.0,romania,yes,Eastern Europe
+2026-05-05,957,tech issue,transfer status,17.0,chats,neutral,confused,company,no,no,no,no,no,south african,M,30.0,south africa,,Sub-Saharan Africa
+2026-05-05,958,delay,transfer status,7.0,chats,neutral,dismissive,company,no,no,yes,no,yes,brazilian,M,45.0,canada,,South America
+2026-05-05,959,delay,deposit status,17.0,chats,worried,neutral,cst,no,no,yes,no,no,italian,M,44.0,saudi arabia,,Southern Europe
+2026-05-05,960,nta,portuguese trans,2.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,brazilian,M,28.0,brazil,,South America
+2026-05-05,961,uat,disputes,16.0,chats,neutral,annoyed,no one,no,yes,yes,no,yes,indian,M,20.0,uk,,South Asia
+2026-05-05,962,delay,deposit status,16.0,chats,worried,neutral,cst,no,no,yes,no,kinda,italian,M,44.0,saudi arabia,,Southern Europe
+2026-05-05,963,questions,exceptions,9.0,chats,neutral,confused,cst,no,no,no,no,kinda,indian,M,31.0,india,,South Asia
+2026-05-05,964,ccy specific,how to set up,51.0,chats,frustrated,confused,cst,no,no,yes,yes,yes,arab,M,25.0,canada,,Middle East & North Africa
+2026-05-05,965,aml,review,10.0,chats,neutral,neutral,company,no,no,yes,no,yes,laotian,F,34.0,australia,,Southeast Asia
+2026-05-06,966,delay,deceased,10.0,phones,frustrated,annoyed,company,no,yes,yes,no,yes,british,M,72.0,uk,yes,Western Europe
+2026-05-06,967,questions,transfer status,13.0,phones,confused,annoyed,cst,no,no,yes,no,yes,british,F,66.0,usa,yes,Western Europe
+2026-05-06,968,questions,how to set up,12.0,phones,worried,neutral,cst,no,no,yes,no,yes,sri lankan,M,37.0,canada,,South Asia
+2026-05-06,969,questions,product card,1.0,phones,offended,annoyed,cst,no,no,yes,no,yes,american,F,56.0,usa,,North America
+2026-05-06,970,limits,ach,20.0,phones,neutral,confused,company,yes,no,no,no,kinda,turkish,F,26.0,usa,,Middle East & North Africa
+2026-05-06,971,rfi,transfer status,18.0,phones,neutral,guilt,company,no,no,yes,no,no,chinese,M,51.0,canada,,East Asia
+2026-05-06,972,phone number,duplicate acc,14.0,phones,neutral,neutral,no one,no,no,yes,no,yes,indonesian,M,23.0,australia,,Southeast Asia
+2026-05-06,973,business,how to set up,1.0,phones,neutral,neutral,no one,no,yes,yes,no,yes,american,M,41.0,usa,,North America
+2026-05-06,974,nta,exceptions,1.0,phones,annoyed ,dismissive,no one,no,no,yes,no,no,pakistani,M,44.0,uk,yes,South Asia
+2026-05-06,975,tech issue,verification,26.0,phones,confused,annoyed,company,no,yes,yes,no,no,uruguayan,M,68.0,usa,yes,South America
+2026-05-06,976,rfi,transfer status,11.0,phones,frustrated,frustrated,company,yes,no,yes,no,yes,american,M,48.0,mexico,,North America
+2026-05-06,977,questions,managing acc,13.0,phones,neutral,neutral,no one,no,no,yes,no,yes,turkish,M,25.0,hungary,,Middle East & North Africa
+2026-05-06,978,tech issue,ach,8.0,phones,confused,confused,company,yes,no,no,no,kinda,american,F,63.0,usa,,North America
+2026-05-06,979,questions,cancel a transfer,2.0,phones,neutral,neutral,cst,no,no,yes,no,yes,,M,,uk,,Other / Unknown
+2026-05-06,980,questions,deposit status,12.0,phones,confused,annoyed,cst,no,no,yes,no,yes,canadian,F,,usa,,North America
+2026-05-06,981,aml,deactivated,5.0,phones,neutral,dismissive,cst,no,no,yes,no,no,singaporean,M,25.0,singapore,,Southeast Asia
+2026-05-06,982,appeal,deactivated,1.0,phones,neutral,neutral,cst,no,no,yes,no,no,indian,M,24.0,uk,,South Asia
+2026-05-06,983,email address,logging in,10.0,phones,confused,neutral,no one,no,no,yes,no,yes,slavic,F,58.0,usa,,Other / Unknown
+2026-05-06,984,refund,deactivated,9.0,phones,confused,neutral,company,no,yes,yes,no,yes,arab,M,36.0,brazil,,Middle East & North Africa
+2026-05-06,985,questions,fraud,4.0,phones,worried,neutral,no one,no,no,yes,no,yes,british,M,77.0,uk,,Western Europe
+2026-05-06,986,questions,logging in,4.0,phones,confused,confused,cst,no,no,yes,no,kinda,caribbean,M,,usa,,Caribbean
+2026-05-07,987,refund,fraud,10.0,email,neutral,neutral,no one,no,no,yes,no,yes,arab,M,36.0,brazil,,Middle East & North Africa
+2026-05-07,988,tech issue,paying for transfer,8.0,phones,neutral,confused,company,yes,no,no,no,no,american,M,21.0,usa,,North America
+2026-05-07,989,poa,how to set up,26.0,phones,frustrated,neutral,cst,no,no,yes,no,yes,american,M,82.0,brazil,yes,North America
+2026-05-07,990,refund,deactivated,5.0,phones,neutral,neutral,company,no,yes,yes,no,yes,indian,M,26.0,spain,,South Asia
+2026-05-07,991,questions,product card,15.0,phones,worried,neutral,cst,no,no,yes,no,yes,australian,F,80.0,uk,,Oceania
+2026-05-07,992,address change,managing acc,4.0,phones,neutral,neutral,no one,no,yes,yes,no,yes,new zealander,M,28.0,uk,yes,Oceania
+2026-05-07,993,questions,exceptions,2.0,phones,angry,offended,cst,no,no,yes,no,kinda,israeli,M,28.0,uk,,Middle East & North Africa
+2026-05-07,994,rfi,transfer status,4.0,phones,impatient,annoyed,cst,no,no,yes,no,yes,arab,M,26.0,canada,,Middle East & North Africa
+2026-05-07,995,complaints,fraud,20.0,phones,frustrated,annoyed,no one,no,yes,yes,no,no,costa rican,F,42.0,spain,yes,Central America
+2026-05-07,996,phone number,logging in,58.0,phones,confused,frustrated,cst,no,no,yes,no,yes,american,M,72.0,usa,yes,North America
+2026-05-11,997,statements,how to set up,6.0,phones,confused,neutral,no one,yes,no,no,no,kinda,brazilian,M,29.0,usa,,South America
+2026-05-11,998,delay,deposit status,4.0,phones,neutral,annoyed,no one,no,no,yes,no,kinda,latvian,M,20.0,latvia,,Northern Europe
+2026-05-11,999,questions,how to set up,3.0,phones,neutral,neutral,cst,no,no,yes,no,yes,american,F,52.0,usa,,North America
+2026-05-11,1000,delay,deposit status,8.0,phones,impatient,annoyed,company,no,no,yes,no,no,moroccan,M,22.0,france,,Middle East & North Africa
+2026-05-11,1001,questions,verification,9.0,phones,neutral,confused,cst,yes,no,no,no,kinda,american,F,55.0,usa,yes,North America
+2026-05-11,1002,name mismatch,ach,26.0,phones,neutral,confused,cst,no,yes,no,no,kinda,chinese,M,64.0,usa,,East Asia
+2026-05-11,1003,delay,ach,6.0,phones,confused,neutral,company,no,no,yes,no,yes,korean,F,27.0,usa,,East Asia
+2026-05-11,1004,tech issue,ach,18.0,phones,frustrated,confused,company,yes,no,no,no,kinda,canadian,F,71.0,usa,,North America
+2026-05-11,1005,questions,deactivated,3.0,phones,neutral,neutral,cst,no,no,yes,no,yes,nigeria,M,37.0,uk,,Other / Unknown
+2026-05-11,1006,questions,how to set up,6.0,phones,neutral,neutral,cst,no,no,yes,no,yes,canadian,F,63.0,canada,,North America
+2026-05-12,1007,delay,transfer status,2.0,phones,impatient,neutral,cst,no,no,yes,no,yes,arab,F,39.0,mauritius,,Middle East & North Africa
+2026-05-12,1008,questions,declined transaction,6.0,phones,confused,neutral,no one,no,no,yes,no,yes,filipino,F,35.0,usa,,Southeast Asia
+2026-05-12,1009,questions,paying for transfer,14.0,phones,confused,frustrated,company,no,no,yes,no,yes,filipino,F,77.0,usa,yes,Southeast Asia
+2026-05-12,1010,tech issue,verification,6.0,phones,neutral,neutral,company,no,no,yes,no,yes,indian,M,28.0,belgium,,South Asia
+2026-05-12,1011,questions,disputes,8.0,phones,angry,frustrated,cst,no,no,yes,no,no,african,M,42.0,uk,,Other / Unknown
+2026-05-12,1012,questions,duplicate acc,6.0,phones,confused,confused,company,yes,no,no,no,yes,italian,M,24.0,italy,,Southern Europe
+2026-05-12,1013,delay,ach,3.0,phones,worried,neutral,company,no,no,yes,no,yes,filipino,F,54.0,usa,,Southeast Asia
+2026-05-13,1014,delay,deposit status,7.0,phones,confused,neutral,cst,no,no,yes,no,yes,canadian,F,58.0,canada,yes,North America
+2026-05-13,1015,refund,deactivated,10.0,phones,frustrated,confused,company,no,no,yes,no,no,british,M,36.0,uk,yes,Western Europe
+2026-05-13,1016,tech issue,get acc details,12.0,phones,frustrated,confused,company,yes,no,no,no,kinda,canadian,M,44.0,usa,,North America
+2026-05-13,1017,delay,swift,17.0,chats,angry,neutral,no one,no,no,yes,no,kinda,turkish,M,46.0,france,,Middle East & North Africa
+2026-05-13,1018,delay,transfer status,5.0,chats,neutral,neutral,cst,no,no,yes,no,no,ukrainian,M,20.0,uk,,Post-Soviet
+2026-05-13,1019,delay,transfer status,10.0,chats,neutral,neutral,cst,no,no,yes,no,yes,ukrainian,M,20.0,uk,,Post-Soviet
+2026-05-13,1020,questions,managing acc,9.0,chats,neutral,neutral,no one,no,no,yes,no,yes,pakistani,M,26.0,germany,,South Asia
+2026-05-13,1021,delay,transfer status,22.0,chats,neutral,annoyed,cst,no,no,yes,no,no,ukrainian,M,20.0,uk,,Post-Soviet
+2026-05-13,1022,delay,swift,11.0,chats,neutral,neutral,cst,no,no,yes,no,yes,czech,M,54.0,czech republic,,Eastern Europe
+2026-05-13,1023,delay,swift,10.0,chats,neutral,annoyed,cst,no,no,yes,no,yes,czech,M,54.0,czech republic,,Eastern Europe
+2026-05-13,1024,phone number,how to set up,9.0,chats,neutral,confused,cst,no,no,yes,no,yes,italian,M,27.0,uk,,Southern Europe
+2026-05-13,1025,nta,verification,1.0,chats,neutral,neutral,no one,no,yes,no,no,yes,brazilian,M,23.0,germany,,South America
+2026-05-14,1026,nta,get acc details,2.0,email,frustrated,confused,company,no,no,no,no,yes,canadian,M,44.0,usa,,North America
+2026-05-14,1027,questions,paying for transfer,7.0,chats,confused,neutral,cst,no,no,yes,no,yes,indian,M,74.0,india,,South Asia
+2026-05-14,1028,sow,verification,6.0,chats,neutral,neutral,cst,no,no,yes,no,yes,romanian,M,18.0,romania,,Eastern Europe
+2026-05-14,1029,name mismatch,transfer status,11.0,chats,neutral,neutral,cst,no,no,yes,no,yes,indian,M,45.0,india,,South Asia
+2026-05-14,1030,delay,deposit status,5.0,chats,impatient,neutral,cst,no,no,yes,no,yes,cypriot,M,20.0,cyprus,,Southern Europe
+2026-05-14,1031,delay,referrals,6.0,chats,impatient,neutral,company,no,no,yes,no,yes,vietnamese,M,24.0,germany,,Southeast Asia
+2026-05-14,1032,nta,referrals,3.0,chats,neutral,neutral,company,no,no,yes,no,yes,vietnamese,M,24.0,germany,,Southeast Asia
+2026-05-14,1033,complaints,product card,21.0,chats,disatisfied,annoyed,cst,no,no,yes,no,kinda,british,M,74.0,spain,,Western Europe
+2026-05-14,1034,nta,transfer status,1.0,chats,neutral,neutral,cst,no,no,yes,no,no,african,M,27.0,france,,Other / Unknown
+2026-05-14,1035,delay,ach,5.0,chats,impatient,neutral,cst,no,no,yes,no,yes,yemeni,M,38.0,canada,,Middle East & North Africa
+2026-05-14,1036,name mismatch,managing acc,12.0,chats,neutral,neutral,no one,no,no,yes,no,yes,thai,F,35.0,usa,,Southeast Asia
+2026-05-14,1037,address change,managing acc,14.0,chats,worried,annoyed,company,no,yes,yes,no,yes,italian,M,18.0,usa,,Southern Europe
+2026-05-14,1038,nta,how to set up,2.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,brazilian,M,21.0,brazil,,South America
+2026-05-14,1039,delay,verification,5.0,chats,neutral,neutral,company,no,no,no,no,no,romanian,F,21.0,uk,,Eastern Europe
+2026-05-14,1040,sow,transfer status,7.0,chats,neutral,neutral,cst,no,no,yes,no,yes,british,M,26.0,uk,yes,Western Europe
+2026-05-14,1041,deactivation,duplicate acc,11.0,chats,neutral,confused,no one,no,no,yes,no,no,american,F,61.0,germany,,North America
+2026-05-14,1042,questions,how to set up,55.0,chats,worried,annoyed,cst,no,no,yes,no,yes,tunisian,F,45.0,france,yes,Middle East & North Africa
+2026-05-14,1043,delay,deposit status,6.0,chats,neutral,neutral,company,no,no,oyes,no,yes,swedish,M,57.0,sweden,,Northern Europe
+2026-05-14,1044,nta,managing acc,1.0,chats,neutral,neutral,no one,no,no,yes,no,no,british,M,58.0,spain,,Western Europe
+2026-05-14,1045,uat,disputes,13.0,chats,impatient,annoyed,cst,no,no,yes,no,no,vietnamese,M,19.0,usa,,Southeast Asia
+2026-05-14,1046,sow,declined transaction,15.0,chats,impatient,annoyed,cst,no,yes,yes,no,no,arab,M,19.0,france,yes,Middle East & North Africa
+2026-05-14,1047,rfi,verification,17.0,chats,neutral,tired,cst,no,no,yes,no,yes,arab,M,46.0,canada,,Middle East & North Africa
+2026-05-14,1048,delay,transfer status,8.0,chats,neutral,tired,company,no,no,yes,no,no,belgian,M,35.0,belgium,,Western Europe
+2026-05-14,1049,rfi,verification,3.0,chats,neutral,dismissive,cst,no,no,yes,no,yes,arab,M,46.0,canada,,Middle East & North Africa
+2026-05-14,1050,appeal,how to set up,21.0,chats,neutral,tired,company,no,no,yes,no,no,thai,M,35.0,singapore,,Southeast Asia
+2026-05-17,1051,ato,fraud,11.0,phones,worried,frustrated,no one,no,yes,yes,no,no,american,F,64.0,usa,yes,North America
+2026-05-17,1052,assets,how to set up,21.0,phones,frustrated,confused,company,no,no,yes,yes,yes,indian,M,42.0,germany,,South Asia
+2026-05-17,1053,fraud,duplicate acc,7.0,phones,neutral,neutral,cst,no,no,yes,no,yes,indian,M,46.0,uk,,South Asia
+2026-05-17,1054,tech issue,transfer status,3.0,phones,neutral,neutral,company,no,no,no,no,yes,mexican,M,47.0,canada,,North America
+2026-05-17,1055,uat,disputes,6.0,phones,neutral,neutral,cst,no,no,yes,no,yes,indian,M,27.0,spain,,South Asia
+2026-05-17,1056,name mismatch,transfer status,4.0,phones,frustrated,neutral,cst,yes,no,yes,no,no,american,M,76.0,usa,yes,North America
+2026-05-17,1057,tech issue,transfer status,6.0,phones,neutral,neutral,company,no,no,no,no,yes,mexican,M,39.0,canada,,North America
+2026-05-17,1058,tech issue,verification,17.0,phones,neutral,annoyed,cst,no,no,yes,no,yes,indian,M,34.0,india,,South Asia
+2026-05-17,1059,phone number,logging in,4.0,phones,neutral,neutral,company,yes,no,no,no,no,indian,M,22.0,australia,,South Asia
+2026-05-17,1060,tech issue,transfer status,6.0,phones,neutral,neutral,company,no,no,no,no,yes,american,F,52.0,usa,,North America
+2026-05-17,1061,tech issue,transfer status,2.0,phones,neutral,neutral,company,no,no,no,no,yes,mexican,M,32.0,mexico,,North America
+2026-05-17,1062,sanctions,review,24.0,phones,neutral,dismissive,cst,no,yes,yes,no,yes,sri lankan,M,68.0,australia,,South Asia
+2026-05-18,1063,statements,how to set up,12.0,chats,neutral,confused,cst,no,no,yes,no,kinda,french,F,32.0,denmark,,Western Europe
+2026-05-18,1064,questions,exceptions,9.0,chats,neutral,neutral,cst,no,no,yes,no,yes,german,M,36.0,germany,,Western Europe
+2026-05-18,1065,tech issue,transfer status,4.0,chats,neutral,neutral,company,no,no,yes,no,yes,mexican,M,44.0,usa,,North America
+2026-05-18,1066,delay,transfer status,4.0,chats,impatient,neutral,company,no,no,yes,no,yes,indian,M,23.0,canada,,South Asia
+2026-05-18,1067,address change,managing acc,20.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,pakistani,M,20.0,hungary,,South Asia
+2026-05-18,1068,limits,declined transaction,10.0,chats,confused,neutral,cst,no,no,yes,no,yes,indonesian,F,55.0,australia,,Southeast Asia
+2026-05-18,1069,sanctions,transfer status,32.0,chats,angry,neutral,company,no,no,yes,no,yes,south african,M,18.0,uk,,Sub-Saharan Africa
+2026-05-18,1070,delay,transfer status,13.0,chats,impatient,neutral,company,yes,no,yes,no,yes,indian,F,28.0,uk,,South Asia
+2026-05-18,1071,tech issue,deposit status,14.0,chats,neutral,confused,company,no,yes,no,no,yes,american,F,49.0,usa,,North America
+2026-05-18,1072,fraud,review,31.0,chats,confused,neutral,cst,no,no,yes,no,yes,british,M,69.0,uk,yes,Western Europe
+2026-05-18,1073,sow,verification,2.0,chats,frustrated,neutral,no one,no,yes,yes,no,yes,brazilian,M,24.0,brazil,,South America
+2026-05-18,1074,questions,transfer status,8.0,chats,neutral,confused,cst,no,no,yes,no,kinda,african,M,33.0,south africa,,Other / Unknown
+2026-05-18,1075,complaints,transfer status,9.0,chats,frustrated,neutral,company,yes,no,yes,no,kinda,mexican,F,45.0,usa,,North America
+2026-05-18,1076,address change,managing acc,13.0,chats,neutral,neutral,cst,no,no,yes,no,yes,brazilian,F,37.0,uae,,South America
+2026-05-18,1077,address change,managing acc,16.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,kenyan,M,32.0,germany,,Sub-Saharan Africa
+2026-05-18,1078,questions,exceptions,5.0,chats,frustrated,dismissive,cst,no,no,yes,no,no,arab,M,24.0,uk,yes,Middle East & North Africa
+2026-05-18,1079,questions,product card,10.0,chats,neutral,neutral,no one,yes,no,yes,no,yes,afghan,M,53.0,uk,,Other / Unknown
+2026-05-18,1080,tech issue,transfer status,3.0,chats,neutral,neutral,company,no,no,yes,no,yes,german,M,58.0,germany,,Western Europe
+2026-05-18,1081,fraud,paying for transfer,7.0,chats,neutral,neutral,no one,no,no,yes,no,yes,filipino,M,44.0,philipines,,Southeast Asia
+2026-05-18,1082,delay,transfer status,5.0,chats,neutral,neutral,company,no,no,yes,no,no,canadian,M,40.0,canada,,North America
+2026-05-18,1083,tech issue,transfer status,7.0,chats,neutral,neutral,company,no,no,yes,no,yes,dutch,F,29.0,netherlands,,Western Europe
+2026-05-18,1084,tech issue,transfer status,6.0,chats,impatient,neutral,company,no,no,yes,no,kinda,mexican,F,65.0,usa,,North America
+2026-05-18,1085,ccy specific,verification,28.0,chats,angry,confused,cst,no,no,yes,no,kinda,israeli,M,41.0,israel,,Middle East & North Africa
+2026-05-18,1086,questions,disputes,5.0,chats,neutral,neutral,no one,no,yes,no,no,yes,british,F,29.0,uk,,Western Europe
+2026-05-18,1087,tech issue,transfer status,11.0,chats,neutral,neutral,company,no,no,yes,no,kinda,mexican,M,33.0,uk,,North America
+2026-05-18,1088,fraud,declined transaction,19.0,chats,frustrated,confused,company,yes,no,no,no,no,hungarian,F,46.0,uk,,Eastern Europe
+2026-05-18,1089,tech issue,transfer status,5.0,chats,neutral,neutral,company,no,no,yes,no,yes,american,M,40.0,usa,,North America
+2026-05-18,1090,tech issue,transfer status,5.0,chats,impatient,neutral,company,no,no,yes,no,kinda,mexican,F,32.0,germany,,North America
+2026-05-18,1091,swift,transfer status,8.0,chats,angry,guilt,company,no,yes,no,no,kinda,argentinian,F,37.0,peru,,South America
+2026-05-19,1092,delay,deposit status,5.0,phones,worried,guilt,company,no,no,yes,no,yes,turkish,F,23.0,lithuania,,Middle East & North Africa
+2026-05-19,1093,rfi,transfer status,13.0,phones,angry,confused,company,yes,no,no,no,no,canadian,M,76.0,canada,yes,North America
+2026-05-19,1094,uat,disputes,6.0,phones,frustrated,neutral,cst,no,no,yes,no,yes,indian,M,64.0,uk,,South Asia
+2026-05-19,1095,tech issue,refund,9.0,phones,neutral,neutral,company,no,yes,no,no,yes,filipino,M,18.0,philipines,,Southeast Asia
+2026-05-19,1096,fraud,product card,12.0,phones,frustrated,frustrated,company,yes,no,yes,no,no,british,M,62.0,uk,,Western Europe
+2026-05-19,1097,tech issue,ach,14.0,phones,neutral,confused,company,no,no,no,no,yes,brazilian,M,34.0,usa,,South America
+2026-05-19,1098,total service,how to set up,6.0,phones,neutral,neutral,company,no,yes,yes,no,yes,venezuelan,F,50.0,sweden,yes,South America
+2026-05-19,1099,sanctions,transfer status,25.0,phones,frustrated,guilt,company,no,yes,no,no,yes,german,M,25.0,germany,,Western Europe
+2026-05-19,1100,questions,paying for transfer,10.0,phones,confused,neutral,cst,no,no,yes,no,yes,american,M,65.0,usa,,North America
+2026-05-19,1101,phone number,logging in,2.0,phones,neutral,neutral,company,yes,no,no,no,no,american,F,,usa,,North America
+2026-05-19,1102,questions,product card,7.0,phones,neutral,neutral,no one,no,no,yes,no,yes,indian,M,73.0,usa,,South Asia
+2026-05-19,1103,tech issue,get acc details,8.0,phones,neutral,confused,company,yes,no,no,no,kinda,swedish,F,62.0,uk,,Northern Europe
+2026-05-19,1104,refund,transfer status,13.0,phones,neutral,confused,cst,no,yes,no,no,kinda,american,M,23.0,usa,,North America
+2026-05-19,1105,nta,exceptions,1.0,phones,neutral,neutral,cst,no,no,yes,no,yes,pacific islander,F,46.0,new zealand,,Other / Unknown
+2026-05-19,1106,delay,refund,8.0,phones,neutral,guilt,company,no,no,yes,no,yes,australian,M,47.0,new zealand,,Oceania
+2026-05-19,1107,ccy specific,how to set up,5.0,phones,disatisfied,neutral,company,no,no,yes,no,kinda,american,F,59.0,mexico,,North America
+2026-05-20,1108,suspended card,product card,8.0,email,neutral,neutral,cst,no,no,yes,no,yes,hungarian,M,49.0,hungary,,Eastern Europe
+2026-05-20,1109,questions,verification,4.0,phones,angry,annoyed,cst,no,no,yes,no,yes,pakistani,M,25.0,uk,yes,South Asia
+2026-05-20,1110,nta,disputes,1.0,phones,neutral,dismissive,company,no,no,no,no,no,nigerian,F,23.0,austria,,Sub-Saharan Africa
+2026-05-20,1111,delay,deposit status,2.0,phones,impatient,confused,cst,no,no,yes,no,yes,ecuadorian,M,37.0,spain,,South America
+2026-05-20,1112,scam,disputes,19.0,chats,neutral,confused,cst,no,no,yes,no,kinda,swedish,M,22.0,sweden,,Northern Europe
+2026-05-20,1113,questions,verification,15.0,chats,frustrated,confused,company,no,yes,no,no,yes,nigerian,M,50.0,saudi arabia,,Sub-Saharan Africa
+2026-05-20,1114,refund,swift,15.0,chats,frustrated,neutral,company,no,yes,no,no,kinda,algerian,F,43.0,canada,,Middle East & North Africa
+2026-05-20,1115,sow,verification,32.0,chats,impatient,frustrated,cst,no,no,yes,no,kinda,soviet,F,22.0,italy,,Other / Unknown
+2026-05-20,1116,scam,fraud,17.0,chats,neutral,neutral,no one,no,no,yes,no,yes,american,M,25.0,usa,yes,North America
+2026-05-21,1117,sanctions,recipient asking,12.0,phones,impatient,neutral,cst,yes,no,yes,no,yes,italian,M,28.0,italy,yes,Southern Europe
+2026-05-21,1118,questions,how to set up,4.0,phones,confused,annoyed,cst,no,no,yes,no,yes,moroccan,M,44.0,france,,Middle East & North Africa
+2026-05-21,1119,questions,how to set up,21.0,phones,confused,frustrated,cst,no,no,yes,no,yes,canadian,F,67.0,canada,yes,North America
+2026-05-21,1120,address change,managing acc,7.0,phones,disatisfied,neutral,cst,no,no,yes,no,yes,british,F,19.0,usa,,Western Europe
+2026-05-21,1121,suspended card,review,3.0,phones,frustrated,guilt,company,no,yes,no,no,yes,british,M,72.0,france,,Western Europe
+2026-05-21,1122,questions,get acc details,8.0,phones,neutral,neutral,no one,no,no,yes,no,yes,canadian,F,45.0,canada,,North America
+2026-05-21,1123,nta,exceptions,1.0,phones,neutral,confused,cst,no,no,yes,no,no,caribbean,M,19.0,canada,,Caribbean
+2026-05-21,1124,sow,verification,13.0,phones,angry,frustrated,cst,no,no,yes,no,kinda,bulgarian,M,47.0,uk,yes,Eastern Europe
+2026-05-21,1125,email address,duplicate acc,23.0,phones,neutral,confused,cst,no,no,yes,no,yes,filipino,M,28.0,usa,yes,Southeast Asia
+2026-05-21,1126,sanctions,cancel a transfer,3.0,phones,impatient,neutral,cst,no,no,yes,no,yes,ukrainian,M,33.0,usa,,Post-Soviet
+2026-05-24,1127,delay,paying for transfer,10.0,phones,neutral,neutral,no one,no,no,yes,no,yes,canadian,M,43.0,canada,,North America
+2026-05-24,1128,email address,duplicate acc,11.0,phones,neutral,neutral,cst,no,no,yes,no,yes,kenyan,M,36.0,usa,,Sub-Saharan Africa
+2026-05-24,1129,tech issue,transfer status,11.0,phones,neutral,confused,company,yes,no,no,no,kinda,indian,M,39.0,netherlands,,South Asia
+2026-05-24,1130,tech issue,logging in,12.0,phones,confused,annoyed,company,yes,no,yes,no,kinda,canadian,M,53.0,canada,,North America
+2026-05-24,1131,blocklisted,transfer status,7.0,phones,neutral,annoyed,cst,no,no,yes,no,yes,algerian,M,26.0,canada,,Middle East & North Africa
+2026-05-25,1132,delay,ach,9.0,phones,worried,neutral,company,no,no,yes,no,yes,american,M,52.0,usa,,North America
+2026-05-25,1133,delay,deposit status,12.0,phones,angry,annoyed,company,no,no,yes,no,kinda,ukrainian,F,23.0,portugal,yes,Post-Soviet
+2026-05-25,1134,rfi,review,15.0,phones,worried,confused,cst,no,no,yes,no,yes,african,M,50.0,canada,yes,Other / Unknown
+2026-05-25,1135,email address,duplicate acc,7.0,phones,neutral,neutral,cst,no,no,yes,no,yes,nepali,M,30.0,uk,,South Asia
+2026-05-25,1136,tech issue,how to set up,11.0,phones,confused,confused,company,no,no,yes,no,yes,filipino,M,47.0,usa,,Southeast Asia
+2026-05-25,1137,delay,deposit status,13.0,phones,frustrated,frustrated,cst,no,no,yes,no,kinda,arab,M,44.0,sweden,,Middle East & North Africa
+2026-05-25,1138,uat,disputes,7.0,chats,worried,confused,cst,no,no,yes,no,yes,american,F,52.0,mexico,,North America
+2026-05-25,1139,uat,disputes,12.0,chats,disatisfied,annoyed,cst,no,no,yes,no,no,american,F,52.0,mexico,,North America
+2026-05-25,1140,sanctions,transfer status,10.0,chats,neutral,annoyed,cst,no,no,yes,no,yes,south african,M,28.0,italy,,Sub-Saharan Africa
+2026-05-25,1141,tech issue,managing acc,7.0,chats,neutral,neutral,company,no,no,yes,no,yes,ukrainian,F,38.0,poland,,Post-Soviet
+2026-05-25,1142,address change,managing acc,16.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,german,M,22.0,uk,,Western Europe
+2026-05-25,1143,rtr,verification,10.0,chats,impatient,neutral,company,yes,no,yes,no,yes,african,M,28.0,usa,,Other / Unknown
+2026-05-25,1144,delay,transfer status,8.0,chats,neutral,confused,company,no,no,yes,no,no,african,M,32.0,africa,,Other / Unknown
+2026-05-25,1145,address change,managing acc,13.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,mexican,M,29.0,japan,,North America
+2026-05-25,1146,questions,referrals,13.0,chats,neutral,offended,cst,no,no,yes,no,no,turkish,M,39.0,uk,,Middle East & North Africa
+2026-05-25,1147,nta,disputes,9.0,chats,neutral,neutral,cst,no,no,yes,no,no,american,F,52.0,mexico,,North America
+2026-05-25,1148,rtr,verification,32.0,chats,angry,annoyed,cst,no,no,yes,no,no,arab,M,20.0,usa,,Middle East & North Africa
+2026-05-26,1149,questions,product card,11.0,phones,confused,annoyed,cst,no,no,yes,no,yes,nigerian,M,36.0,uk,yes,Sub-Saharan Africa
+2026-05-26,1150,delay,deposit status,8.0,chats,neutral,neutral,no one,no,no,yes,no,yes,nicaraguan,F,43.0,usa,,Central America
+2026-05-26,1151,sow,deactivated,26.0,chats,angry,neutral,cst,no,no,yes,no,kinda,thai,M,26.0,thailand,,Southeast Asia
+2026-05-26,1152,sow,deactivated,13.0,chats,angry,annoyed,cst,no,no,yes,no,kinda,thai,M,26.0,thailand,,Southeast Asia
+2026-05-26,1153,nta,deposit status,7.0,chats,neutral,confused,no one,no,no,no,no,no,indian,M,30.0,italy,,South Asia
+2026-05-26,1154,refund,deposit status,15.0,chats,neutral,annoyed,no one,no,no,no,no,no,indian,M,30.0,italy,,South Asia
+2026-05-26,1155,address change,managing acc,7.0,chats,neutral,neutral,cst,no,no,yes,no,yes,indian,M,26.0,usa,,South Asia
+2026-05-26,1156,tech issue,product card,15.0,chats,neutral,neutral,no one,no,no,yes,no,yes,nigerian,M,21.0,netherlands,,Sub-Saharan Africa
+2026-05-26,1157,address change,managing acc,12.0,chats,neutral,confused,cst,no,no,yes,no,yes,african,F,32.0,usa,,Other / Unknown
+2026-05-26,1158,address change,managing acc,1.0,chats,neutral,confused,cst,no,yes,yes,no,yes,african,F,32.0,usa,,Other / Unknown
+2026-05-26,1159,questions,exceptions,6.0,chats,neutral,neutral,no one,yes,no,yes,no,yes,german,M,51.0,germany,,Western Europe
+2026-05-26,1160,questions,exceptions,6.0,chats,neutral,neutral,company,no,no,yes,no,yes,african,F,32.0,usa,,Other / Unknown
+2026-05-26,1161,complaints,verification,9.0,chats,disatisfied,annoyed,cst,no,no,tes,no,kinda,romanian,M,30.0,romania,,Eastern Europe
+2026-05-26,1162,sanctions,review,6.0,chats,disatisfied,annoyed,company,no,yes,no,no,yes,venezuelan,F,54.0,spain,,South America
+2026-05-26,1163,sanctions,review,5.0,chats,neutral,neutral,no one,no,no,yes,no,yes,russian,M,36.0,poland,,Post-Soviet
+2026-05-26,1164,address change,managing acc,13.0,chats,neutral,neutral,cst,no,no,yes,no,yes,mexican,M,88.0,usa,,North America
+2026-05-26,1165,statements,how to set up,12.0,chats,neutral,impatient,no one,no,no,no,no,yes,pakistani,M,42.0,germany,,South Asia
+2026-05-27,1166,phone number,logging in,2.0,email,neutral,neutral,cst,no,no,yes,no,yes,hungarian,,,,,Eastern Europe
+2026-05-27,1167,nta,verification,3.0,email,neutral,confused,no one,no,no,yes,no,kinda,chinese,F,24.0,france,,East Asia
+2026-05-27,1168,questions,cancel a transfer,15.0,email,neutral,confused,company,no,no,no,no,kinda,chinese,F,40.0,japan,,East Asia
+2026-05-27,1169,ccy specific,transfer status,5.0,email,neutral,confused,no one,yes,no,yes,no,no,chinese,M,51.0,china,,East Asia
+2026-05-27,1170,questions,fees,13.0,email,disatisfied,annoyed,company,yes,no,no,no,no,french,F,50.0,france,,Western Europe
+2026-05-27,1171,name mismatch,managing acc,2.0,email,neutral,neutral,no one,yes,no,yes,no,kinda,chinese,M,39.0,china,,East Asia
+2026-05-27,1172,nta,review,17.0,email,impatient,neutral,cst,no,no,yes,no,no,turkish,M,23.0,france,yes,Middle East & North Africa
+2026-05-27,1173,refund,product card,4.0,phones,neutral,neutral,no one,no,no,yes,no,yes,african,M,39.0,belgium,,Other / Unknown
+2026-05-27,1174,email address,duplicate acc,17.0,phones,neutral,frustrated,company,yes,no,no,no,no,mexican,M,32.0,usa,,North America
+2026-05-27,1175,questions,hvt,8.0,phones,neutral,worried,no one,no,no,yes,no,yes,french,M,35.0,spain,,Western Europe
+2026-05-27,1176,address change,managing acc,7.0,phones,impatient,worried,no one,no,yes,yes,no,yes,american,M,27.0,belgium,,North America
+2026-05-27,1177,email address,duplicate acc,3.0,phones,neutral,neutral,cst,yes,no,yes,no,yes,pakistani,M,32.0,uk,,South Asia
+2026-05-27,1178,ato,logging in,17.0,phones,neutral,worried,company,yes,no,yes,no,yes,venezuelan,F,35.0,usa,,South America
+2026-05-27,1179,questions,fees,5.0,phones,neutral,confused,no one,no,no,yes,no,yes,korean,F,,usa,,East Asia
+2026-05-27,1180,scam,fraud,16.0,phones,neutral,confused,cst,no,no,yes,no,yes,american,F,72.0,usa,yes,North America
+2026-05-27,1181,sanctions,review,5.0,phones,neutral,neutral,cst,no,no,yes,no,yes,south african,M,37.0,uk,,Sub-Saharan Africa
+2026-05-27,1182,questions,exceptions,10.0,phones,impatient,neutral,no one,yes,no,no,no,kinda,american,M,48.0,france,,North America
+2026-05-27,1183,sow,verification,10.0,phones,neutral,frustrated,company,no,no,yes,no,no,polish,M,45.0,netherlands,yes,Eastern Europe
+2026-05-27,1184,questions,how to set up,22.0,phones,confused,annoyed,cst,no,no,yes,no,no,american,M,61.0,philipines,yes,North America
+2026-05-27,1185,questions,referrals,11.0,phones,neutral,confused,company,yes,no,no,no,kinda,american,M,64.0,usa,,North America
+2026-05-27,1186,tech issue,logging in,14.0,phones,frustrated,frustrated,cst,yes,no,yes,no,kinda,british,M,69.0,kenya,yes,Western Europe
+2026-05-28,1187,questions,deposit status,15.0,chats,neutral,neutral,no one,no,no,yes,no,yes,filipino,M,23.0,philipines,,Southeast Asia
+2026-05-28,1188,tech issue,get acc details,19.0,chats,neutral,neutral,no one,no,no,yes,no,yes,israeli,F,22.0,uk,,Middle East & North Africa
+2026-05-28,1189,address change,managing acc,12.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,arab,M,29.0,hungary,,Middle East & North Africa
+2026-05-28,1190,rtr,verification,7.0,email,neutral,neutral,company,no,yes,yes,no,yes,ukrainian,F,34.0,portugal,,Post-Soviet
+2026-05-28,1191,tech issue,logging in,7.0,email,neutral,neutral,cst,no,no,yes,no,yes,chinese,M,63.0,china,,East Asia
+2026-05-28,1192,phone number,logging in,4.0,email,neutral,neutral,cst,no,no,yes,no,yes,,,,,,Other / Unknown
+2026-05-28,1193,phone number,acc creation,6.0,email,frustrated,neutral,company,yes,no,yes,no,yes,norwegian,F,26.0,,,Northern Europe
+2026-05-28,1194,appeal,deactivated,12.0,email,neutral,guilt,company,no,no,yes,no,kinda,romanian,M,27.0,romania,,Eastern Europe
+2026-05-31,1195,delay,transfer status,7.0,chats,neutral,neutral,company,no,no,yes,no,no,indian,M,42.0,india,,South Asia
+2026-05-31,1196,sanctions,transfer status,5.0,chats,neutral,neutral,company,no,yes,yes,no,yes,filipino,M,32.0,philipines,,Southeast Asia
+2026-05-31,1197,scam,how to set up,6.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,indian,M,33.0,gibralta,,South Asia
+2026-05-31,1198,suspended card,declined transaction,10.0,chats,neutral,neutral,company,yes,no,yes,no,kinda,romanian,F,42.0,spain,,Eastern Europe
+2026-05-31,1199,deactivation,refund,13.0,chats,neutral,annoyed,cst,no,yes,yes,no,yes,romanian,F,46.0,denmark,yes,Eastern Europe
+2026-05-31,1200,questions,top up status,13.0,chats,confused,neutral,cst,no,no,yes,no,yes,australian,F,59.0,australia,,Oceania
+2026-05-31,1201,uat,disputes,15.0,phones,neutral,annoyed,no one,no,no,yes,no,yes,ukrainian,F,40.0,usa,,Post-Soviet
+2026-05-31,1202,rfi,transfer status,7.0,phones,neutral,neutral,cst,no,no,yes,no,yes,afghan,M,24.0,german,yes,Other / Unknown
+2026-05-31,1203,name mismatch,top up status,5.0,phones,confused,annoyed,cst,no,no,yes,no,yes,american,M,78.0,usa,yes,North America
+2026-05-31,1204,questions,exceptions,7.0,phones,worried,neutral,no one,no,no,yes,no,yes,american,M,63.0,france,,North America
+2026-05-31,1205,aml,review,1.0,phones,neutral,annoyed,cst,no,no,yes,no,yes,romanian,F,46.0,uk,,Eastern Europe
+2026-05-31,1206,fraud,logging in,25.0,phones,neutral,suspicious,cst,yes,no,no,no,no,indian,M,33.0,singapore,,South Asia
+2026-05-31,1207,sow,verification,4.0,phones,neutral,dismissive,no one,no,no,yes,no,no,filipino,F,31.0,philipines,,Southeast Asia
+2026-06-01,1208,aml,transfer status,7.0,chats,neutral,guilt,company,no,yes,no,no,yes,indian,M,52.0,switzerland,,South Asia
+2026-06-01,1209,address change,managing acc,9.0,chats,neutral,neutral,no one,no,no,yes,no,yes,indonesian,F,32.0,usa,,Southeast Asia
+2026-06-01,1210,address change,managing acc,5.0,chats,neutral,neutral,company,no,no,yes,no,yes,american,F,32.0,usa,,North America
+2026-06-01,1211,tech issue,verification,7.0,chats,impatient,neutral,company,no,no,yes,no,kinda,brazilian,M,29.0,uk,,South America
+2026-06-01,1212,business,acc creation,4.0,chats,neutral,confused,cst,no,yes,no,no,yes,indian,M,42.0,india,,South Asia
+2026-06-01,1213,tech issue,deposit status,14.0,chats,impatient,annoyed,company,no,no,yes,no,yes,somali,F,29.0,germany,,Sub-Saharan Africa
+2026-06-01,1214,address change,managing acc,21.0,chats,neutral,impatient,company,no,no,no,no,no,german,M,71.0,spain,yes,Western Europe
+2026-06-01,1215,scam,disputes,9.0,phones,impatient,annoyed,no one,no,no,yes,no,no,israeli,M,61.0,uk,,Middle East & North Africa
+2026-06-01,1216,delay,recipient asking,9.0,phones,angry,frustrated,cst,no,no,tes,no,kinda,chinese,M,35.0,china,,East Asia
+2026-06-01,1217,delay,verification,6.0,phones,neutral,frustrated,cst,no,no,yes,no,no,indian,F,24.0,india,,South Asia
+2026-06-01,1218,questions,how to set up,3.0,phones,confused,confused,cst,no,no,yes,no,yes,italian,M,49.0,spain,,Southern Europe
+2026-06-01,1219,nta,exceptions,1.0,phones,neutral,neutral,cst,no,no,yes,no,yes,american,M,69.0,uk,yes,North America
+2026-06-01,1220,tech issue,verification,3.0,phones,impatient,annoyed,company,no,no,tes,no,no,filipino,F,21.0,philipines,,Southeast Asia
+2026-06-01,1221,fraud,verification,9.0,phones,neutral,neutral,company,yes,no,no,no,yes,indian,M,25.0,netherlands,,South Asia
+2026-06-01,1222,email address,logging in,6.0,phones,neutral,neutral,no one,yes,no,yes,no,kinda,british,M,,,,Western Europe
+2026-06-01,1223,tech issue,ach,36.0,phones,frustrated,frustrated,company,yes,no,no,no,kinda,american,M,70.0,usa,yes,North America
+2026-06-01,1224,email address,logging in,10.0,phones,confused,annoyed,cst,no,no,yes,no,yes,turkish,M,39.0,netherlands,yes,Middle East & North Africa
+2026-06-01,1225,questions,paying for transfer,20.0,phones,confused,frustrated,cst,no,no,yes,no,no,indian,M,37.0,spain,yes,South Asia
+2026-06-01,1226,email address,duplicate acc,7.0,phones,neutral,neutral,cst,yes,no,yes,no,yes,american,M,73.0,usa,yes,North America
+2026-06-01,1227,appeal,deactivated,9.0,phones,confused,neutral,cst,no,no,yes,no,yes,israeli,M,35.0,usa,,Middle East & North Africa
+2026-06-01,1228,aml,review,3.0,phones,neutral,neutral,cst,no,no,yes,no,yes,indian,M,22.0,germany,,South Asia
+2026-06-01,1229,tech issue,product card,15.0,phones,neutral,guilt,company,no,no,yes,no,yes,british,F,60.0,uk,yes,Western Europe
+2026-06-01,1230,refund,transfer status,7.0,phones,worried,neutral,cst,no,yes,yes,no,yes,french,M,47.0,uk,,Western Europe
+2026-06-01,1231,phone number,logging in,37.0,phones,frustrated,guilt,cst,no,yes,yes,no,yes,colombian,M,28.0,spain,,South America
+2026-06-02,1232,questions,exceptions,6.0,chats,neutral,neutral,cst,no,no,yes,no,yes,indonesian,M,21.0,japan,,Southeast Asia
+2026-06-02,1233,name mismatch,managing acc,4.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,chinese,M,43.0,china,,East Asia
+2026-06-02,1234,aml,transfer status,8.0,chats,impatient,neutral,company,no,no,yes,no,no,colombian,F,36.0,australia,,South America
+2026-06-02,1235,sanctions,review,16.0,chats,frustrated,neutral,company,yes,no,no,no,kinda,russian,M,36.0,poland,yes,Post-Soviet
+2026-06-02,1236,rtr,verification,11.0,chats,impatient,neutral,company,no,no,yes,no,no,hungarian,M,59.0,thailand,yes,Eastern Europe
+2026-06-02,1237,nta,verification,4.0,chats,angry,neutral,cst,no,no,yes,no,no,filipino,F,31.0,philipines,,Southeast Asia
+2026-06-02,1238,name mismatch,managing acc,2.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,chinese,M,32.0,china,,East Asia
+2026-06-02,1239,questions,verification,6.0,chats,angry,confused,cst,no,no,yes,no,kinda,filipino,F,31.0,philipines,,Southeast Asia
+2026-06-02,1240,uat,disputes,40.0,chats,worried,suspicious,no one,no,no,yes,no,kinda,nigerian,M,35.0,malta,,Sub-Saharan Africa
+2026-06-02,1241,refund,product card,14.0,chats,impatient,neutral,cst,no,no,yes,no,yes,filipino,F,31.0,philipines,,Southeast Asia
+2026-06-02,1242,uat,disputes,7.0,chats,neutral,suspicious,no one,no,yes,yes,no,kinda,nigerian,M,35.0,malta,,Sub-Saharan Africa
+2026-06-02,1243,tech issue,refund,7.0,chats,worried,dismissive,no one,yes,no,no,no,no,nigerian,F,30.0,uk,,Sub-Saharan Africa
+2026-06-02,1244,aml,review,11.0,chats,neutral,annoyed,cst,no,no,yes,no,no,romanian,F,46.0,uk,,Eastern Europe
+2026-06-02,1245,deactivation,refund,7.0,chats,worried,annoyed,cst,no,no,yes,no,kinda,filipino,F,31.0,philipines,,Southeast Asia
+2026-06-02,1246,fraud,logging in,43.0,chats,angry,neutral,company,yes,no,yes,no,yes,canadian,M,24.0,canada,,North America
+2026-06-02,1247,questions,disputes,25.0,chats,confused,tired,cst,no,no,yes,no,yes,american,M,39.0,japan,,North America
+2026-06-02,1248,name mismatch,managing acc,2.0,chats,neutral,neutral,cst,no,no,yes,no,yes,korean,F,61.0,new zealand,,East Asia
+2026-06-02,1249,address change,managing acc,20.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,chilean,F,23.0,france,,South America
+2026-06-02,1250,name mismatch,transfer status,8.0,chats,neutral,annoyed,cst,no,no,yes,no,kinda,argentinian,M,35.0,argentina,,South America
+2026-06-02,1251,address change,managing acc,6.0,chats,neutral,annoyed,cst,no,yes,yes,no,yes,chilean,F,23.0,france,,South America
+2026-06-02,1252,sanctions,deposit status,17.0,chats,angry,annoyed,company,no,yes,yes,no,kinda,pakistani,M,31.0,portugal,yes,South Asia
+2026-06-02,1253,delay,recipient asking,7.0,chats,impatient,annoyed,cst,no,no,yes,no,no,filipino,F,33.0,philipines,,Southeast Asia
+2026-06-02,1254,sanctions,transfer status,12.0,chats,impatient,frustrated,company,yes,no,yes,no,no,british,M,23.0,uk,yes,Western Europe
+2026-06-02,1255,address change,managing acc,11.0,chats,neutral,impatient,no one,no,no,yes,no,kinda,indian,M,35.0,uae,,South Asia
+2026-06-03,1256,complaints,deposit status,8.0,phones,neutral,annoyed,cst,no,no,yes,no,no,chinese,M,39.0,uk,,East Asia
+2026-06-03,1257,delay,deceased,8.0,phones,neutral,guilt,company,yes,no,no,no,no,canadian,M,45.0,canada,yes,North America
+2026-06-03,1258,tech issue,logging in,13.0,phones,confused,neutral,cst,no,no,yes,no,yes,american,F,67.0,usa,yes,North America
+2026-06-03,1259,questions,product card,1.0,phones,neutral,neutral,no one,no,no,yes,no,yes,canadian,M,,thailand,,North America
+2026-06-03,1260,questions,exceptions,11.0,phones,frustrated,neutral,cst,no,no,yes,no,yes,israeli,F,50.0,israel,,Middle East & North Africa
+2026-06-03,1261,refund,product card,11.0,phones,neutral,neutral,no one,no,no,yes,no,yes,new zealander,M,20.0,new zealand,,Oceania
+2026-06-03,1262,questions,ach,25.0,phones,neutral,neutral,no one,no,no,yes,no,yes,african,M,57.0,usa,yes,Other / Unknown
+2026-06-03,1263,name mismatch,how to set up,1.0,phones,frustrated,offended,cst,no,no,yes,no,kinda,american,F,,,,North America
+2026-06-03,1264,questions,review,10.0,phones,confused,impatient,cst,no,no,yes,no,kinda,american,M,79.0,american,yes,North America
+2026-06-04,1265,limits,how to set up,2.0,chats,neutral,neutral,cst,no,no,yes,no,kinda,indian,F,33.0,uk,,South Asia
+2026-06-04,1266,questions,fees,10.0,chats,neutral,neutral,no one,no,no,yes,no,yes,indian,F,33.0,uk,,South Asia
+2026-06-04,1267,questions,fees,9.0,chats,neutral,annoyed,company,no,no,yes,no,yes,indian,F,33.0,uk,,South Asia
+2026-06-04,1268,deactivation,verification,6.0,chats,neutral,neutral,cst,no,no,yes,no,yes,filipino,M,32.0,uk,,Southeast Asia
+2026-06-04,1269,appeal,deactivated,42.0,chats,angry,frustrated,company,yes,no,no,yes,no,filipino,M,32.0,uk,,Southeast Asia
+2026-06-04,1270,tech issue,duplicate acc,12.0,phones,neutral,neutral,company,no,no,yes,no,yes,british,M,28.0,uk,,Western Europe
+2026-06-04,1271,email address,logging in,10.0,phones,neutral,guilt,no one,no,no,yes,no,no,sri lankan,F,32.0,denmark,,South Asia
+2026-06-04,1272,questions,disputes,21.0,phones,neutral,neutral,no one,no,no,yes,no,yes,american,M,21.0,japan,,North America
+2026-06-04,1273,aml,direct debit,18.0,phones,neutral,neutral,company,no,no,yes,no,yes,south african,F,27.0,canada,yes,Sub-Saharan Africa
+2026-06-04,1274,uat,fraud,9.0,phones,neutral,neutral,no one,no,yes,yes,no,yes,caribbean,M,58.0,canada,yes,Caribbean
+2026-06-04,1275,refund,deactivated,8.0,phones,offended,annoyed,cst,no,no,yes,no,yes,venezuelan,M,66.0,usa,,South America
+2026-06-04,1276,suspended card,product card,10.0,phones,neutral,neutral,no one,no,no,yes,no,yes,korean,M,32.0,uk,,East Asia
+2026-06-04,1277,fraud,review,2.0,phones,worried,neutral,company,no,yes,no,no,yes,brazilian,M,30.0,portugal,,South America
+2026-06-04,1278,complaints,transfer status,3.0,phones,angry,annoyed,no one,no,no,yes,no,no,peruvian,M,45.0,peru,,South America
+2026-06-04,1279,questions,exceptions,1.0,phones,neutral,neutral,cst,no,no,yes,no,yes,latin,F,52.0,usa,,Other / Unknown
+2026-06-04,1280,phone number,logging in,7.0,phones,neutral,neutral,cst,no,no,yes,no,yes,american,F,62.0,usa,,North America
+2026-06-04,1281,reactivation,acc creation,6.0,phones,neutral,neutral,cst,yes,no,yes,no,yes,,F,58.0,,,Other / Unknown
+2026-06-04,1282,complaints,deactivated,18.0,phones,angry,offended,company,yes,no,no,no,no,indonesian,F,27.0,uk,,Southeast Asia
+2026-06-07,1283,delay,refund,13.0,chats,neutral,neutral,company,no,yes,no,no,yes,iranian,M,43.0,brazil,,Middle East & North Africa
+2026-06-07,1284,deactivation,how to set up,2.0,chats,neutral,neutral,company,no,no,yes,no,yes,,F,32.0,australia,,Other / Unknown
+2026-06-07,1285,sow,deactivated,15.0,chats,impatient,neutral,no one,no,no,yes,no,no,arab,F,25.0,ukraine,yes,Middle East & North Africa
+2026-06-07,1286,uat,disputes,14.0,chats,neutral,neutral,no one,no,no,yes,no,yes,moroccan,F,27.0,hungary,,Middle East & North Africa
+2026-06-07,1287,questions,disputes,15.0,chats,neutral,confused,cst,no,no,yes,no,yes,venezuelan,F,33.0,argentina,,South America
+2026-06-07,1288,nta,deactivated,1.0,chats,neutral,neutral,cst,no,no,yes,no,no,arab,F,25.0,ukraine,yes,Middle East & North Africa
+2026-06-07,1289,address change,managing acc,6.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,chinese,F,28.0,canada,,East Asia
+2026-06-07,1290,sow,verification,11.0,chats,impatient,annoyed,cst,no,no,yes,no,kinda,nigerian,M,23.0,nigeria,,Sub-Saharan Africa
+2026-06-07,1291,scam,disputes,4.0,chats,impatient,dismissive,no one,no,no,yes,no,kinda,chilean,F,45.0,spain,yes,South America
+2026-06-07,1292,uat,disputes,27.0,chats,neutral,impatient,no one,no,no,yes,no,yes,moroccan,F,27.0,hungary,,Middle East & North Africa
+2026-06-07,1293,delay,transfer status,29.0,chats,confused,frustrated,cst,no,no,yes,no,yes,filipino,F,38.0,philipines,,Southeast Asia
+2026-06-07,1294,questions,declined transaction,8.0,chats,neutral,neutral,cst,no,no,yes,no,yes,nepali,M,32.0,netherlands,,South Asia
+2026-06-07,1295,sow,verification,8.0,chats,neutral,neutral,cst,no,no,yes,no,no,dutch,F,78.0,portugal,,Western Europe
+2026-06-07,1296,sow,cancel a transfer,8.0,chats,angry,neutral,cst,no,no,yes,no,kinda,lithuanian,M,26.0,lithuania,,Northern Europe
+2026-06-07,1297,complaints,verification,9.0,chats,angry,neutral,cst,no,no,yes,no,no,dutch,F,78.0,portugal,,Western Europe
+2026-06-07,1298,nta,verification,4.0,chats,neutral,neutral,cst,no,no,yes,no,kinda,lithuanian,M,26.0,lithuania,,Northern Europe
+2026-06-07,1299,sow,verification,8.0,chats,frustrated,dismissive,cst,no,no,yes,no,no,nigerian,F,20.0,nigeria,,Sub-Saharan Africa
+2026-06-07,1300,delay,recipient asking,9.0,chats,neutral,annoyed,cst,no,no,yes,no,yes,filipino,M,32.0,philipines,,Southeast Asia
+2026-06-08,1301,questions,cancel a transfer,2.0,chats,neutral,neutral,no one,no,no,yes,no,kinda,indian,F,26.0,usa,,South Asia
+2026-06-08,1302,questions,product card,9.0,chats,neutral,neutral,no one,no,no,no,no,kinda,indian,M,20.0,italy,,South Asia
+2026-06-08,1303,address change,managing acc,9.0,chats,neutral,neutral,no one,no,no,yes,no,no,ukrainian,M,22.0,greece,,Post-Soviet
+2026-06-08,1304,address change,managing acc,4.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,brazilian,F,38.0,spain,,South America
+2026-06-08,1305,questions,how to set up,18.0,chats,worried,annoyed,cst,no,no,yes,no,yes,arab,F,30.0,sweden,yes,Middle East & North Africa
+2026-06-08,1306,nta,verification,7.0,chats,neutral,neutral,cst,no,no,yes,no,no,british,M,37.0,hungary,,Western Europe
+2026-06-08,1307,sow,verification,19.0,chats,neutral,annoyed,cst,no,yes,yes,yes,yes,british,M,37.0,hungary,,Western Europe
+2026-06-08,1308,questions,exceptions,2.0,chats,neutral,neutral,cst,no,no,yes,no,yes,irish,F,31.0,ireland,,Western Europe
+2026-06-08,1309,name mismatch,managing acc,6.0,chats,neutral,neutral,no one,no,no,yes,no,yes,filipino,F,36.0,falkland,,Southeast Asia
+2026-06-08,1310,delay,recipient asking,15.0,chats,neutral,neutral,company,no,no,yes,no,yes,indian,M,21.0,india,yes,South Asia
+2026-06-08,1311,delay,transfer status,18.0,chats,impatient,annoyed,no one,no,no,yes,no,yes,kenyan,M,28.0,kenya,,Sub-Saharan Africa
+2026-06-08,1312,refund,deactivated,8.0,chats,impatient,neutral,cst,no,no,yes,no,yes,romanian,M,58.0,romania,,Eastern Europe
+2026-06-08,1313,delay,swift,24.0,chats,neutral,neutral,cst,no,no,yes,no,yes,portuguese,M,52.0,portugal,,Southern Europe
+2026-06-08,1314,questions,ach,21.0,chats,confused,neutral,company,no,no,yes,no,yes,american,F,61.0,spain,,North America
+2026-06-08,1315,address change,managing acc,7.0,chats,neutral,neutral,no one,no,no,yes,no,yes,colombian,F,25.0,spain,,South America
+2026-06-08,1316,tech issue,top up status,11.0,chats,neutral,neutral,company,no,no,yes,no,yes,syrian,M,48.0,sweden,,Middle East & North Africa
+2026-06-09,1317,tech issue,how to set up,20.0,email,neutral,neutral,company,no,no,yes,no,yes,american,M,70.0,usa,yes,North America
+2026-06-09,1318,questions,transfer status,2.0,phones,confused,dismissive,no one,no,no,yes,no,no,ukrainian,F,33.0,usa,,Post-Soviet
+2026-06-09,1319,questions,exceptions,2.0,phones,neutral,neutral,no one,yes,no,yes,no,no,moldovian,M,31.0,france,,Other / Unknown
+2026-06-09,1320,rtr,how to set up,16.0,chats,neutral,guilt,cst,no,yes,yes,no,no,azerbaijani,M,33.0,poland,,Other / Unknown
+2026-06-09,1321,nta,managing acc,2.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,brazilian,F,33.0,ireland,,South America
+2026-06-09,1322,questions,exceptions,3.0,chats,impatient,neutral,cst,no,no,yes,no,yes,israeli,F,30.0,israel,,Middle East & North Africa
+2026-06-09,1323,statements,managing acc,12.0,chats,neutral,neutral,no one,no,yes,yes,no,yes,british,M,31.0,spain,,Western Europe
+2026-06-09,1324,ccy specific,paying for transfer,22.0,chats,neutral,confused,cst,no,no,yes,no,kinda,canadian,M,,,,North America
+2026-06-09,1325,questions,ach,33.0,phones,frustrated,neutral,cst,no,no,yes,no,yes,jewish,M,68.0,canada,yes,Other / Unknown
+2026-06-09,1326,delay,deposit status,20.0,phones,neutral,neutral,cst,no,no,yes,no,yes,new zealander,M,75.0,new zealand,yes,Oceania
+2026-06-09,1327,email address,logging in,5.0,phones,neutral,neutral,no one,no,no,yes,no,yes,,M,21.0,canada,,Other / Unknown
+2026-06-10,1328,delay,referrals,3.0,phones,neutral,neutral,company,no,no,yes,no,yes,canadian,M,23.0,germany,,North America
+2026-06-10,1329,tech issue,transfer status,9.0,phones,neutral,frustrated,company,no,no,no,no,no,algerian,M,25.0,uk,,Middle East & North Africa
+2026-06-10,1330,delay,swift,1.0,phones,neutral,neutral,no one,no,no,yes,no,yes,indian,M,55.0,uk,,South Asia
+2026-06-10,1331,questions,disputes,5.0,phones,neutral,suspicious,no one,no,no,yes,no,no,romanian,M,39.0,uk,,Eastern Europe
+2026-06-10,1332,questions,duplicate acc,5.0,phones,neutral,neutral,cst,no,no,yes,no,yes,moroccan,M,27.0,italy,yes,Middle East & North Africa
+2026-06-10,1333,delay,transfer status,5.0,phones,neutral,neutral,company,no,no,yes,no,kinda,canadian,M,23.0,canada,,North America
+2026-06-10,1334,nta,exceptions,1.0,phones,neutral,dismissive,no one,yes,no,yes,no,no,spanish,M,23.0,usa,yes,Southern Europe
+2026-06-10,1335,name mismatch,ach,16.0,phones,neutral,neutral,no one,yes,no,no,no,no,canadian,F,58.0,canada,,North America
+2026-06-10,1336,questions,product card,5.0,phones,neutral,neutral,no one,no,no,yes,no,yes,american,M,23.0,america,,North America
+2026-06-10,1337,tech issue,verification,9.0,phones,neutral,dismissive,company,no,yes,no,no,kinda,indian,F,23.0,india,,South Asia
+2026-06-11,1338,questions,disputes,35.0,phones,neutral,confused,no one,yes,no,yes,yes,yes,british,M,68.0,uk,yes,Western Europe
+2026-06-11,1339,complaints,duplicate acc,5.0,phones,frustrated,annoyed,cst,no,no,yes,no,no,chinese,M,25.0,usa,,East Asia
+2026-06-11,1340,questions,paying for transfer,18.0,phones,confused,annoyed,cst,no,no,yes,no,yes,jewish,F,51.0,usa,yes,Other / Unknown
+2026-06-11,1341,questions,top up status,14.0,phones,neutral,neutral,cst,no,no,yes,no,yes,malaysian,F,32.0,australia,,Southeast Asia
+2026-06-11,1342,rtr,verification,16.0,phones,neutral,neutral,cst,no,yes,yes,no,yes,arab,F,35.0,saudi arabia,,Middle East & North Africa
+2026-06-11,1343,questions,duplicate acc,12.0,phones,confused,neutral,cst,no,no,yes,no,yes,filipino,F,24.0,philipines,,Southeast Asia
+2026-06-11,1344,delay,transfer status,4.0,phones,neutral,neutral,company,no,no,yes,no,yes,filipino,M,24.0,philipines,,Southeast Asia
+2026-06-11,1345,questions,fees,20.0,phones,neutral,annoyed,cst,no,no,yes,no,yes,american,F,,netherlands,yes,North America
+2026-06-11,1346,questions,disputes,25.0,phones,confused,neutral,cst,no,no,yes,no,yes,american,M,74.0,mexico,yes,North America
+2026-06-11,1347,tech issue,logging in,10.0,phones,neutral,neutral,cst,no,no,yes,no,yes,filipino,F,57.0,canada,,Southeast Asia
+2026-06-11,1348,phone number,logging in,3.0,phones,worried,annoyed,cst,no,no,yes,no,yes,arab,M,26.0,canada,,Middle East & North Africa
+2026-06-14,1349,delay,transfer status,8.0,chats,impatient,annoyed,no one,yes,no,yes,no,yes,turkish,M,29.0,usa,,Middle East & North Africa
+2026-06-14,1350,sow,verification,11.0,chats,impatient,neutral,company,no,yes,no,no,kinda,swiss,M,38.0,switzerland,,Western Europe
+2026-06-14,1351,questions,declined transaction,9.0,chats,neutral,neutral,no one,no,no,yes,no,kinda,german,M,29.0,uk,,Western Europe
+2026-06-14,1352,poa,deposit status,17.0,chats,neutral,neutral,cst,no,no,yes,no,yes,romanian,M,44.0,uk,,Eastern Europe
+2026-06-14,1353,poa,deposit status,5.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,romanian,M,44.0,uk,,Eastern Europe
+2026-06-14,1354,questions,managing acc,10.0,chats,neutral,neutral,cst,no,no,yes,no,yes,vietnamese,,36.0,vietnam,yes,Southeast Asia
+2026-06-14,1355,address change,managing acc,8.0,chats,neutral,neutral,no one,yes,no,yes,no,yes,danish,M,24.0,thailand,,Northern Europe
+2026-06-14,1356,tech issue,ach,16.0,chats,frustrated,neutral,no one,no,no,yes,no,kinda,canadian,M,61.0,canada,,North America
+2026-06-14,1357,limits,how to set up,7.0,chats,neutral,neutral,cst,no,no,yes,no,yes,vietnamese,,36.0,vietnam,yes,Southeast Asia
+2026-06-14,1358,fraud,how to set up,28.0,chats,neutral,neutral,no one,no,no,yes,no,yes,hungarian,M,22.0,hungary,yes,Eastern Europe
+2026-06-14,1359,delay,deposit status,9.0,chats,neutral,neutral,company,no,no,yes,no,kinda,nepali,M,28.0,uk,,South Asia
+2026-06-14,1360,delay,deposit status,8.0,chats,disatisfied,neutral,company,yes,no,no,no,kinda,nepali,M,28.0,uk,,South Asia
+2026-06-14,1361,suspended card,product card,13.0,chats,neutral,neutral,company,no,no,yes,no,yes,portuguese,M,29.0,uk,,Southern Europe
+2026-06-14,1362,deactivation,duplicate acc,9.0,chats,worried,annoyed,cst,no,no,yes,no,yes,soviet,M,22.0,germany,,Other / Unknown
+2026-06-14,1363,delay,deposit status,11.0,email,neutral,frustrated,cst,no,no,yes,no,yes,new zealander,M,75.0,new zealand,yes,Oceania
+2026-06-14,1364,complaints,exceptions,4.0,email,neutral,neutral,no one,no,no,yes,no,kinda,,,,,,Other / Unknown
+2026-06-15,1365,reescalation,transfer status,6.0,email,neutral,neutral,no one,no,yes,yes,no,yes,pakistani,M,34.0,uk,,South Asia
+2026-06-15,1366,refund,transfer status,2.0,email,neutral,neutral,no one,no,yes,yes,no,yes,pakistani,M,34.0,uk,,South Asia
+2026-06-15,1367,business,transfer status,3.0,email,offended,neutral,cst,no,yes,yes,no,yes,american,F,38.0,usa,,North America
+2026-06-15,1368,nta,duplicate acc,2.0,phones,neutral,neutral,cst,no,yes,yes,no,yes,brazilian,M,35.0,brazil,,South America
+2026-06-15,1369,delay,transfer status,16.0,phones,neutral,guilt,no one,yes,no,yes,no,no,american,M,31.0,usa,,North America
+2026-06-15,1370,refund,deactivated,12.0,phones,impatient,neutral,no one,no,no,yes,no,no,french,F,22.0,france,,Western Europe
+2026-06-15,1371,nta,exceptions,1.0,phones,frustrated,neutral,cst,no,no,yes,no,no,,M,,,,Other / Unknown
+2026-06-15,1372,nta,exceptions,1.0,phones,neutral,neutral,no one,no,no,yes,no,no,hungarian,F,33.0,denmark,,Eastern Europe
+2026-06-15,1373,questions,get acc details,7.0,phones,neutral,neutral,no one,no,no,yes,no,yes,,M,55.0,usa,,Other / Unknown
+2026-06-15,1374,tech issue,transfer status,21.0,phones,confused,confused,company,no,yes,no,no,yes,american,M,70.0,usa,yes,North America
+2026-06-15,1375,email address,duplicate acc,5.0,phones,neutral,neutral,cst,no,no,yes,no,yes,latin,F,37.0,canada,,Other / Unknown
+2026-06-15,1376,questions,product card,10.0,phones,neutral,neutral,no one,no,no,yes,no,yes,,M,64.0,new zealand,,Other / Unknown
+2026-06-15,1377,tech issue,ach,20.0,phones,frustrated,neutral,company,no,no,yes,no,no,canadian,M,58.0,usa,,North America
+2026-06-15,1378,questions,how to set up,9.0,phones,confused,neutral,cst,no,no,yes,no,yes,american,M,,,,North America
+2026-06-15,1379,questions,hvt,10.0,phones,neutral,neutral,no one,no,no,yes,no,yes,jewish,F,67.0,usa,,Other / Unknown
+2026-06-16,1380,questions,exceptions,4.0,phones,confused,annoyed,cst,no,no,yes,no,kinda,american,M,56.0,france,,North America
+2026-06-16,1381,questions,hvt,5.0,phones,neutral,neutral,no one,no,no,yes,no,yes,indian,M,55.0,usa,,South Asia
+2026-06-16,1382,aml,deactivated,1.0,phones,neutral,neutral,cst,no,yes,yes,no,yes,brazilian,M,21.0,switzerland,,South America
+2026-06-16,1383,sow,verification,13.0,phones,worried,neutral,cst,no,no,yes,no,yes,american,M,68.0,brazil,,North America
+2026-06-16,1384,delay,ach,4.0,phones,neutral,neutral,no one,no,no,yes,no,yes,indian,F,26.0,usa,,South Asia
+2026-06-16,1385,delay,deposit status,3.0,phones,neutral,neutral,no one,no,no,yes,no,kinda,moroccan,M,32.0,morocco,,Middle East & North Africa
+2026-06-16,1386,tech issue,paying for transfer,7.0,phones,frustrated,offended,cst,no,no,yes,no,yes,american,M,44.0,usa,,North America
+2026-06-16,1387,delay,recipient asking,3.0,phones,neutral,neutral,no one,no,no,yes,no,yes,arab,M,24.0,canada,yes,Middle East & North Africa
+2026-06-16,1388,appeal,refund,15.0,phones,confused,frustrated,company,no,no,yes,no,yes,indian,M,30.0,germany,yes,South Asia
+2026-06-16,1389,questions,get acc details,4.0,phones,neutral,neutral,cst,no,no,yes,no,yes,indian,F,67.0,ireland,yes,South Asia
+2026-06-16,1390,tech issue,how to set up,7.0,phones,frustrated,annoyed,cst,yes,no,no,no,no,american,M,77.0,usa,yes,North America
+2026-06-16,1391,delay,paying for transfer,4.0,phones,offended,neutral,no one,no,no,yes,no,yes,american,F,65.0,usa,,North America
+2026-06-16,1392,questions,declined transaction,4.0,phones,neutral,neutral,cst,no,no,yes,no,yes,australian,F,45.0,usa,,Oceania
+2026-06-17,1393,questions,deceased,16.0,phones,neutral,neutral,cst,no,yes,yes,no,yes,american,M,65.0,vietnam,yes,North America
+2026-06-17,1394,ccy specific,how to set up,19.0,phones,neutral,confused,no one,no,no,yes,no,yes,korean,M,,canada,,East Asia
+2026-06-17,1395,aml,deactivated,4.0,phones,disatisfied,neutral,no one,no,no,yes,no,kinda,arab,M,52.0,usa,,Middle East & North Africa
+2026-06-17,1396,questions,paying for transfer,20.0,phones,confused,frustrated,cst,no,no,yes,no,yes,german,M,79.0,germany,yes,Western Europe
+2026-06-17,1397,questions,deactivated,23.0,phones,worried,stressed,cst,no,no,yes,no,yes,american,F,44.0,usa,,North America
+2026-06-17,1398,delay,transfer status,13.0,phones,neutral,suspicious,no one,no,no,yes,no,kinda,french,M,46.0,france,yes,Western Europe
+2026-06-17,1399,delay,ach,5.0,phones,confused,neutral,no one,no,no,yes,no,yes,korean,M,26.0,usa,,East Asia
+2026-06-17,1400,email address,duplicate acc,7.0,phones,neutral,annoyed,cst,no,no,yes,no,yes,romanian,F,51.0,uk,,Eastern Europe
+2026-06-17,1401,email address,logging in,10.0,phones,neutral,neutral,cst,yes,no,yes,no,kinda,american,F,46.0,usa,,North America
+2026-06-18,1402,questions,exceptions,1.0,phones,neutral,neutral,no one,no,no,yes,no,yes,american,F,,usa,,North America
+2026-06-18,1403,complaints,refund,11.0,phones,angry,annoyed,company,yes,no,no,no,no,indian,F,79.0,india,,South Asia
+2026-06-18,1404,ccy specific,verification,13.0,phones,impatient,confused,company,no,yes,no,no,kinda,indian,M,29.0,india,,South Asia
+2026-06-18,1405,sow,verification,8.0,phones,frustrated,frustrated,company,yes,no,no,no,no,british,M,55.0,spain,yes,Western Europe
+2026-06-18,1406,total service,refund,5.0,phones,neutral,confused,no one,no,yes,yes,no,yes,australian,F,31.0,pacific,,Oceania
+2026-06-18,1407,rtr,verification,4.0,email,disatisfied,neutral,cst,no,no,yes,no,yes,african,F,31.0,germany,,Other / Unknown
+2026-06-18,1408,rtr,verification,4.0,email,neutral,neutral,cst,no,no,yes,no,yes,african,F,31.0,germany,,Other / Unknown
+2026-06-21,1409,sanctions,exceptions,7.0,chats,neutral,neutral,company,no,no,no,no,kinda,malaysian,F,29.0,malaysia,,Southeast Asia
+2026-06-21,1410,delay,disputes,37.0,chats,neutral,annoyed,cst,no,no,yes,no,no,british,F,31.0,uk,yes,Western Europe
+2026-06-21,1411,address change,managing acc,10.0,chats,neutral,neutral,no one,no,no,yes,no,yes,japanese,M,30.0,netherlands,,East Asia
+2026-06-21,1412,scam,fraud,12.0,chats,neutral,neutral,no one,no,no,yes,no,yes,australian,M,25.0,australia,,Oceania
+2026-06-21,1413,questions,fraud,5.0,chats,neutral,neutral,no one,no,no,yes,no,yes,australian,M,25.0,australia,,Oceania
+2026-06-21,1414,questions,get acc details,21.0,chats,confused,neutral,no one,no,no,yes,no,yes,danish,M,60.0,denmark,,Northern Europe
+2026-06-21,1415,complaints,ach,6.0,chats,disatisfied,annoyed,company,no,no,yes,no,no,jewish,M,70.0,usa,,Other / Unknown
+2026-06-21,1416,appeal,deactivated,21.0,chats,neutral,frustrated,company,no,no,yes,no,yes,filipino,M,27.0,philippines,,Southeast Asia
+2026-06-21,1417,fraud,review,8.0,chats,neutral,frustrated,no one,no,no,no,no,no,indian,M,26.0,france,yes,South Asia
+2026-06-21,1418,address change,managing acc,5.0,chats,neutral,neutral,no one,no,no,yes,no,yes,american,M,45.0,usa,,North America
+2026-06-22,1419,questions,product card,20.0,phones,neutral,neutral,cst,no,no,yes,no,yes,canadian,M,78.0,canada,yes,North America
+2026-06-22,1420,tech issue,verification,13.0,phones,neutral,neutral,company,no,yes,yes,no,yes,arab,M,39.0,canada,,Middle East & North Africa
+2026-06-22,1421,sow,verification,15.0,phones,impatient,neutral,company,no,no,yes,no,yes,filipino,M,44.0,philippines,,Southeast Asia
+2026-06-22,1422,questions,transfer status,10.0,phones,neutral,neutral,company,no,no,yes,no,yes,american,F,61.0,usa,,North America
+2026-06-22,1423,questions,product card,8.0,phones,confused,neutral,no one,no,no,yes,no,yes,canadian,M,40.0,canada,,North America
+2026-06-22,1424,delay,transfer status,7.0,phones,angry,dismissive,company,yes,no,yes,no,no,american,M,53.0,usa,,North America
+2026-06-22,1425,tech issue,verification,11.0,phones,angry,frustrated,company,yes,no,no,no,no,american,M,65.0,usa,yes,North America
+2026-06-22,1426,questions,how to set up,18.0,phones,confused,stressed,company,no,no,yes,no,yes,portuguese,F,71.0,usa,yes,Southern Europe
+2026-06-22,1427,delay,deposit status,2.0,phones,impatient,neutral,no one,no,no,yes,no,yes,malaysian,F,20.0,uk,,Southeast Asia
+2026-06-22,1428,questions,exceptions,2.0,phones,confused,neutral,cst,no,no,yes,no,yes,american,M,,,,North America
+2026-06-22,1429,questions,exceptions,3.0,phones,confused,annoyed,cst,no,no,yes,no,yes,african,M,,,,Other / Unknown
+2026-06-22,1430,refund,deactivated,6.0,phones,neutral,frustrated,company,no,yes,yes,no,yes,iranian,M,47.0,uk,,Middle East & North Africa
+2026-06-22,1431,questions,product card,2.0,phones,neutral,neutral,no one,no,no,yes,no,yes,canadian,F,,,,North America
+2026-06-22,1432,questions,disputes,5.0,phones,neutral,dismissive,no one,no,no,yes,no,no,african,F,29.0,germany,,Other / Unknown
+2026-06-22,1433,questions,how to set up,18.0,phones,confused,frustrated,cst,no,no,yes,no,yes,brazilian,F,62.0,usa,,South America
+2026-06-23,1434,statements,how to set up,8.0,email,neutral,neutral,cst,no,no,yes,no,kinda,georgian,F,27.0,italy,,Post-Soviet
+2026-06-23,1435,scam,disputes,11.0,chats,neutral,neutral,no one,no,no,yes,no,kinda,italian,M,40.0,uk,,Southern Europe
+2026-06-23,1436,tech issue,ach,20.0,chats,impatient,annoyed,company,no,no,no,no,no,american,M,79.0,uk,yes,North America
+2026-06-23,1437,tech issue,2fa,16.0,chats,neutral,neutral,company,yes,no,yes,no,kinda,romanian,M,28.0,romania,,Eastern Europe
+2026-06-23,1438,delay,ach,16.0,chats,confused,neutral,company,no,no,yes,no,kinda,american,F,42.0,usa,,North America
+2026-06-23,1439,questions,exceptions,11.0,chats,worried,neutral,no one,no,no,yes,no,kinda,turkish,F,27.0,poland,,Middle East & North Africa
+2026-06-23,1440,delay,verification,15.0,chats,worried,neutral,company,no,yes,no,no,yes,pakistani,M,32.0,uk,,South Asia
+2026-06-23,1441,address change,managing acc,12.0,chats,neutral,neutral,cst,no,yes,yes,no,yes,japanese,M,43.0,uk,,East Asia
+2026-06-23,1442,questions,verification,12.0,chats,neutral,neutral,no one,no,no,yes,no,yes,russian,F,27.0,spain,,Post-Soviet
